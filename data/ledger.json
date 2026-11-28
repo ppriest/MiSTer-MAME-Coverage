@@ -4,15 +4,6 @@
 "updated": "2026-11-28",
 "runs": [
 {
-"date": "2026-10-25",
-"note": "alamone 2026-10-19",
-"cores": 9,
-"sets": 1,
-"pairs": 82,
-"dates_improved": 0,
-"cores_removed": 7
-},
-{
 "date": "2026-10-26",
 "note": "alamone 2026-10-19",
 "cores": 26,
@@ -459,6 +450,15 @@
 "cores": 2,
 "sets": 5,
 "pairs": 6,
+"dates_improved": 0,
+"cores_removed": 0
+},
+{
+"date": "2026-11-28",
+"note": "alamone 2026-11-23",
+"cores": 0,
+"sets": 1,
+"pairs": 1,
 "dates_improved": 0,
 "cores_removed": 0
 }
@@ -18897,6 +18897,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-11-28",
+"aliases": [],
 "last_seen": "2026-11-28"
 },
 "ongo:rainbow_islands_b02": {
@@ -19427,6 +19428,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-11-28",
+"aliases": [],
 "last_seen": "2026-11-28"
 },
 "ongo:superdodgeball": {

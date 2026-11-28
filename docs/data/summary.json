@@ -1,21 +1,12 @@
 {
  "meta": {
-  "generated": "2026-11-28T11:00:49+00:00",
+  "generated": "2026-11-28T14:01:42+00:00",
   "mame_version": "0289",
   "mame_build": "0.289 (mame0289)",
-  "mister_generated": "2026-11-28T11:00:29+00:00",
+  "mister_generated": "2026-11-28T14:01:22+00:00",
   "alamone_generated": "2026-11-23T13:09:00+00:00",
   "ledger_updated": "2026-11-28",
   "ledger_runs": [
-   {
-    "date": "2026-11-23",
-    "note": "alamone 2026-11-23",
-    "cores": 11,
-    "sets": 5,
-    "pairs": 58,
-    "dates_improved": 0,
-    "cores_removed": 0
-   },
    {
     "date": "2026-11-24",
     "note": "alamone 2026-11-23",
@@ -49,6 +40,15 @@
     "cores": 2,
     "sets": 5,
     "pairs": 6,
+    "dates_improved": 0,
+    "cores_removed": 0
+   },
+   {
+    "date": "2026-11-28",
+    "note": "alamone 2026-11-23",
+    "cores": 0,
+    "sets": 1,
+    "pairs": 1,
     "dates_improved": 0,
     "cores_removed": 0
    }
@@ -22411,6 +22411,7 @@
    "mame_drivers": [],
    "note": null,
    "first_recorded": "2026-11-28",
+   "aliases": [],
    "last_seen": "2026-11-28",
    "binary_only": true,
    "nsets": 4,
