@@ -2854,6 +2854,9 @@
  "ongo:gm0rk_midway-t-unit": [
   "OngoGablogian/MiSTer_Ongo"
  ],
+ "ongo:gm0rk_midway-wolf-unit": [
+  "OngoGablogian/MiSTer_Ongo"
+ ],
  "ongo:gm0rk_midway-y-unit": [
   "OngoGablogian/MiSTer_Ongo"
  ],
@@ -3061,6 +3064,7 @@
   "Gm0rk/Gm0rkCores"
  ],
  "ongo:midway-wolf-unit": [
+  "Gm0rk/Arcade-Midway-Wolf-Unit_MiSTer",
   "Gm0rk/Gm0rkCores"
  ],
  "ongo:midway-y-unit": [
