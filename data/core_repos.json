@@ -232,6 +232,7 @@
  ],
  "coinop:prehisle": [
   "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "va7deo/PrehistoricIsle",
   "zakk4223/Distribution-MiSTerFPGA"
  ],
  "coinop:qad": [
@@ -263,6 +264,7 @@
   "Coin-OpCollection/Distribution-MiSTerFPGA",
   "MiSTer-devel/Arcade-SNK68_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
+  "va7deo/SNK68",
   "zakk4223/Distribution-MiSTerFPGA"
  ],
  "coinop:snowbro2": [
@@ -1369,6 +1371,10 @@
   "MiSTer-devel/Distribution_MiSTer",
   "RodimusFVC/Arcade-SNK6502_MiSTer",
   "Usquebagh/MiSTer_misc"
+ ],
+ "dist:snk68md": [
+  "MiSTer-devel/Arcade-SNK68_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer"
  ],
  "dist:snk_triplez80": [
   "MiSTer-devel/Arcade-SNK_TripleZ80_MiSTer",
@@ -3617,10 +3623,16 @@
  ],
  "repo:metamorphicforce": [
   "decoryah/Arcade-MetamorphicForce_MiSTer",
+  "king1720/Arcade-MetamorphicForce_MiSTer",
   "meathax/meatcores"
  ],
  "repo:midway-t-unit": [
   "Gm0rk/Arcade-Midway-T-Unit_MiSTer",
+  "Gm0rk/Gm0rkCores",
+  "OngoGablogian/MiSTer_Ongo"
+ ],
+ "repo:midway-wolf-unit": [
+  "Gm0rk/Arcade-Midway-Wolf-Unit_MiSTer",
   "Gm0rk/Gm0rkCores",
   "OngoGablogian/MiSTer_Ongo"
  ],
@@ -3647,6 +3659,7 @@
   "alphanu1/sega-model2-mister"
  ],
  "repo:model2b": [
+  "OngoGablogian/MiSTer_Ongo",
   "alphanu1/sega-model2-mister"
  ],
  "repo:model2c": [
@@ -3815,6 +3828,9 @@
  ],
  "repo:snk68": [
   "va7deo/SNK68"
+ ],
+ "repo:spaceduel": [
+  "Videodr0me/Arcade-SpaceDuel_MiSTer"
  ],
  "repo:srd": [
   "Eggsecutioner528/SRD-Super_Real_Darvin"

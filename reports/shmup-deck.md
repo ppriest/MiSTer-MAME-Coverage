@@ -1,6 +1,6 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-11-29 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-11-30 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
@@ -75,7 +75,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `heatbrl` | Heated Barrel (World version 3) | 1992 | Shooter / Walking (catver) | HeatedBarrel |
 | `hbarrel` | Heavy Barrel (World) | 1987 | Shooter / Walking (catver) | jtninja, HeavyBarrelTwinStick |
 | `hvyunit` | Heavy Unit (World) | 1988 | Shooter / Flying Horizontal (catver) | heavyunit (decoryah), HeavyUnit |
-| `ikari3` | Ikari III - The Rescue (World version 1, 8-Way Joystick) | 1989 | Shooter / Walking (catver) | SNK68, IkariIIITwinStick, SNK68 (va7deo) |
+| `ikari3` | Ikari III - The Rescue (World version 1, 8-Way Joystick) | 1989 | Shooter / Walking (catver) | SNK68, SNK68MD, IkariIIITwinStick, SNK68 (va7deo) |
 | `ikari` | Ikari Warriors (US JAMMA) | 1986 | Shooter / Walking (catver) | IkariWarriors, SNKTripleZ80 |
 | `kikikai` | KiKi KaiKai | 1986 | Shooter / Walking (catver) | kikikai, Kikikaikai (alpuy) |
 | `lasthope` | Last Hope (bootleg AES to MVS conversion, no coin support) | 2005 | Shooter / Flying Horizontal (catver) | NeoGeo |
@@ -102,14 +102,14 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `opaopa` | Opa Opa (MC-8123, 317-0042) | 1987 | Shooter / Flying Horizontal (catver) | SMS |
 | `orbitron` | Orbitron | 1982 | Shooter / Command (catver) | Galaxian, Galaxian_TestBuild (RodimusFVC) |
 | `phantom2` | Phantom II | 1979 | Shooter / Flying Vertical (catver) | SpaceInvaders, SpaceInvaders_TestBuild (RodimusFVC) |
-| `pltkids` | Pilot Kids (Model 2B, Revision A) | 1998 | Shooter / Flying Horizontal (catver) | Model2A (alphanu1), Model2A (alphanu1), Model2B |
+| `pltkids` | Pilot Kids (Model 2B, Revision A) | 1998 | Shooter / Flying Horizontal (catver) | Model2A (alphanu1), Model2A (alphanu1), Model2B (alphanu1) |
 | `pballoon` | Pioneer Balloon | 1982 | Shooter / Flying Horizontal (catver) | SNK6502 |
 | `porky` | Porky | 1985 | Shooter / Driving Horizontal (catver) | Pacman |
 | `rabiolep` | Rabio Lepus (Japan) | 1987 | Shooter / Flying Horizontal (catver) | RabbitPunch (mlc4050) |
 | `rampart` | Rampart (Trackball) | 1990 | Shooter / Command (catver) | Rampart |
 | `redclash` | Red Clash | 1981 | Shooter / Flying Vertical (catver) | Universal_TestBuild (RodimusFVC) |
 | `rescue` | Rescue | 1982 | Shooter / Flying (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
-| `searchar` | SAR - Search And Rescue (World) | 1989 | Shooter / Walking (catver) | SNK68, SARTwinStick, SNK68 (va7deo) |
+| `searchar` | SAR - Search And Rescue (World) | 1989 | Shooter / Walking (catver) | SNK68, SNK68MD, SARTwinStick, SNK68 (va7deo) |
 | `sauro` | Sauro (set 1) | 1987 | Shooter / Flying Horizontal (catver) | ffsauro, Sauro (shimian5) |
 | `scion` | Scion | 1984 | Shooter / Flying Vertical (catver) | Scion |
 | `scotrsht` | Scooter Shooter | 1985 | Shooter / Flying (catver) | ScooterShooter |
