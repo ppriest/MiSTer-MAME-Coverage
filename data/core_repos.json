@@ -357,6 +357,9 @@
  "decoryah:atarigx2_20261031b": [
   "decoryah/Arcade-AtariGX2_MiSTer"
  ],
+ "decoryah:atomiswavedv1": [
+  "decoryah/Arcade-Atomiswave_MiSTer"
+ ],
  "decoryah:blockhl": [
   "decoryah/Arcade-BlockHole_MiSTer"
  ],
@@ -2854,6 +2857,9 @@
  "ongo:galmedes_bazset": [
   "bazset/MiSTer_BAZSET"
  ],
+ "ongo:galspanic2": [
+  "bazset/MiSTer_BAZSET"
+ ],
  "ongo:gigandes_bazset": [
   "bazset/MiSTer_BAZSET"
  ],
@@ -3942,6 +3948,9 @@
  ],
  "repo:zerowing": [
   "va7deo/zerowing"
+ ],
+ "rodimus:atari68k": [
+  "RodimusFVC/Arcade-Atari68K_MiSTer"
  ],
  "rodimus:ballymidwaymcr": [
   "RodimusFVC/Arcade-BallyMidwayMCR_MiSTer"
