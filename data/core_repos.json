@@ -135,6 +135,9 @@
  "coinop:dietgo": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:dino": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:dynwar": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
@@ -176,6 +179,9 @@
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:matmania": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:mbombrd": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:megaman": [
@@ -235,6 +241,9 @@
   "va7deo/PrehistoricIsle",
   "zakk4223/Distribution-MiSTerFPGA"
  ],
+ "coinop:punisher": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:qad": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
@@ -258,6 +267,9 @@
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:sf2hf": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:slammast": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:snk68": [
@@ -335,6 +347,9 @@
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:wizdfire": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:wof": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:zerowing": [
@@ -949,6 +964,10 @@
   "MiSTer-devel/Arcade-IremM72_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
   "MiSTer-devel/MRA-Alternatives_MiSTer"
+ ],
+ "dist:iremm84": [
+  "MiSTer-devel/Arcade-IremM84_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer"
  ],
  "dist:iremm90": [
   "MiSTer-devel/Arcade-IremM90_MiSTer",
