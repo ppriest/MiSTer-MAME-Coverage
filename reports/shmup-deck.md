@@ -1,14 +1,12 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-12-03 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-12-04 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
 ## New since the previous report
 
-**1 title(s) we deem Shmup that the deck does not list** (check each: add to the deck, or fix our genre):
-
-- `moonwarp` Moon War (prototype on Frenzy hardware) (1981; Shooter / Flying)
+Nothing new: the same titles disagree as before.
 
 ## A. Deck games our data does not call Shmup (2)
 
@@ -25,7 +23,6 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 
 | Set | Title | Year | Raw category (source) | Cores |
 |---|---|---|---|---|
-| **NEW** `moonwarp` | Moon War (prototype on Frenzy hardware) | 1981 | Shooter / Flying (catver) | Exidy_TestBuild (RodimusFVC) |
 | `pc_1942` | 1942 (PlayChoice-10) | 1987 | Shooter / Flying Vertical (catver) | PlayChoice10 |
 | `1943mii` | 1943: The Battle of Midway Mark II (US) | 1987 | Shooter / Flying Vertical (catver) | jt1943 |
 | `afighter` | Action Fighter (FD1089A 317-0018) | 1986 | Shooter / Misc. Vertical (catver) | jts16, jts16b |
@@ -97,6 +94,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `mrviking` | Mister Viking (315-5041) | 1984 | Shooter / Walking (catver) | SEGASYS1, SegaSystem1-2, SegaSystem1-2_TestBuild (RodimusFVC) |
 | `mpatrol` | Moon Patrol | 1982 | Shooter / Driving Horizontal (catver) | MoonPatrol, Irem1, Irem1_TestBuild (RodimusFVC) |
 | `mshuttle` | Moon Shuttle (US? set 1) | 1981 | Shooter / Flying Horizontal (catver) | Galaxian, Galaxian_TestBuild (RodimusFVC) |
+| `moonwarp` | Moon War (prototype on Frenzy hardware) | 1981 | Shooter / Flying (catver) | Exidy_TestBuild (RodimusFVC) |
 | `moonwar` | Moonwar | 1981 | Shooter / Flying (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
 | `cnightst` | Night Star (DECO Cassette) (US) (set 1) | 1983 | Shooter / Flying Vertical (catver) | DECOCassette |
 | `ncommand` | Ninja Commando | 1992 | Shooter / Walking (catver) | NeoGeo |

@@ -1018,6 +1018,10 @@
   "MiSTer-devel/Arcade-KickAndRun_MiSTer",
   "MiSTer-devel/Distribution_MiSTer"
  ],
+ "dist:killerinstinct": [
+  "MiSTer-devel/Arcade-KillerInstinct_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer"
+ ],
  "dist:klax": [
   "MiSTer-devel/Arcade-Klax_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
@@ -2201,18 +2205,22 @@
   "kuzearcade/kuzecores"
  ],
  "kuze:nmk16_afega": [
+  "MiSTer-devel/Arcade-NMK16_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
  "kuze:nmk16_gunnail": [
+  "MiSTer-devel/Arcade-NMK16_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
  "kuze:nmk16_macross2": [
+  "MiSTer-devel/Arcade-NMK16_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
  "kuze:nmk16_raphero": [
+  "MiSTer-devel/Arcade-NMK16_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
@@ -3993,7 +4001,8 @@
   "RodimusFVC/Arcade-Irem1_MiSTer"
  ],
  "rodimus:irem1_testbuild": [
-  "RodimusFVC/Arcade-Irem1_MiSTer"
+  "RodimusFVC/Arcade-Irem1_MiSTer",
+  "RodimusFVC/Arcade-IremM52_MiSTer"
  ],
  "rodimus:konami82": [
   "RodimusFVC/Arcade-Konami82_MiSTer"
