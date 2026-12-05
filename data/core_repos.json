@@ -61,6 +61,12 @@
  "coinop:1941": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:1944": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:19xx": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:3wonders": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
@@ -76,6 +82,15 @@
   "Coin-OpCollection/Distribution-MiSTerFPGA",
   "va7deo/ArmedF",
   "zakk4223/Distribution-MiSTerFPGA"
+ ],
+ "coinop:armwar": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:avsp": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:batcir": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:batrider": [
   "Coin-OpCollection/Distribution-MiSTerFPGA",
@@ -108,13 +123,22 @@
  "coinop:cbuster": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:choko": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:cninja": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:cobracom": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:csclub": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:cworld2j": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:cybots": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:darkmist": [
@@ -128,6 +152,12 @@
  "coinop:dblewing": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:ddsom": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:ddtod": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:demonwld": [
   "Coin-OpCollection/Distribution-MiSTerFPGA",
   "zakk4223/Distribution-MiSTerFPGA"
@@ -135,10 +165,19 @@
  "coinop:dietgo": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:dimahoo": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:dino": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:dstlk": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:dynwar": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:ecofghtr": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:edrandy": [
@@ -157,7 +196,16 @@
  "coinop:ghouls": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:gigawing": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:gijoe": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:hsf2": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:jyangoku": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:kikikai": [
@@ -187,6 +235,9 @@
  "coinop:megaman": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:megaman2": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:megasys1_a": [
   "Coin-OpCollection/Distribution-MiSTerFPGA",
   "va7deo/MegaSys1_A",
@@ -198,6 +249,21 @@
  "coinop:metamrph": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:mmancp2u": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:mmatrix": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:mpang": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:msh": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:mshvsf": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:msword": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
@@ -205,6 +271,9 @@
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:mutantf": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:mvsc": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:mystwarr": [
@@ -221,6 +290,9 @@
   "zakk4223/Distribution-MiSTerFPGA"
  ],
  "coinop:nitrobal": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:nwarr": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:oscar": [
@@ -241,10 +313,19 @@
   "va7deo/PrehistoricIsle",
   "zakk4223/Distribution-MiSTerFPGA"
  ],
+ "coinop:progear": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:punisher": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:pzloop2": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:qad": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:qndream": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:qtono2j": [
@@ -253,6 +334,9 @@
  "coinop:rallybike": [
   "Coin-OpCollection/Distribution-MiSTerFPGA",
   "zakk4223/Distribution-MiSTerFPGA"
+ ],
+ "coinop:ringdest": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:robocop2": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
@@ -267,6 +351,21 @@
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:sf2hf": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:sfa": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:sfa2": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:sfa3": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:sfz2al": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:sgemf": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:slammast": [
@@ -284,6 +383,15 @@
   "zakk4223/Distribution-MiSTerFPGA"
  ],
  "coinop:snowbros": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:spf2t": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:ssf2": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:ssf2t": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:sstriker": [
@@ -336,9 +444,18 @@
  "coinop:varth": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
+ "coinop:vhunt2": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
  "coinop:vimana": [
   "Coin-OpCollection/Distribution-MiSTerFPGA",
   "zakk4223/Distribution-MiSTerFPGA"
+ ],
+ "coinop:vsav": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:vsav2": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:wardner": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
@@ -350,6 +467,12 @@
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:wof": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:xmcota": [
+  "Coin-OpCollection/Distribution-MiSTerFPGA"
+ ],
+ "coinop:xmvsf": [
   "Coin-OpCollection/Distribution-MiSTerFPGA"
  ],
  "coinop:zerowing": [
@@ -1849,6 +1972,9 @@
  "jt:jtblkout": [
   "jotego/jtbin"
  ],
+ "jt:jtbombjack": [
+  "jotego/jtbin"
+ ],
  "jt:jtbtiger": [
   "jotego/jtbin",
   "zakk4223/Mister-MRA"
@@ -1982,6 +2108,9 @@
  "jt:jtnarc": [
   "jotego/jtbin"
  ],
+ "jt:jtnemsis": [
+  "jotego/jtbin"
+ ],
  "jt:jtngp": [
   "jotego/jtbin"
  ],
@@ -2008,6 +2137,9 @@
   "jotego/jtbin"
  ],
  "jt:jtpktgal": [
+  "jotego/jtbin"
+ ],
+ "jt:jtpole": [
   "jotego/jtbin"
  ],
  "jt:jtprmr": [
@@ -2206,21 +2338,25 @@
  ],
  "kuze:nmk16_afega": [
   "MiSTer-devel/Arcade-NMK16_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
  "kuze:nmk16_gunnail": [
   "MiSTer-devel/Arcade-NMK16_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
  "kuze:nmk16_macross2": [
   "MiSTer-devel/Arcade-NMK16_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
  "kuze:nmk16_raphero": [
   "MiSTer-devel/Arcade-NMK16_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
@@ -2784,6 +2920,10 @@
  "ongo:ddragon3": [
   "OngoGablogian/MiSTer_Ongo"
  ],
+ "ongo:deco156simple": [
+  "MiSTer-devel/Arcade-Deco156Simple_Mister",
+  "OngoGablogian/MiSTer_Ongo"
+ ],
  "ongo:decomlc": [
   "ppriest/Arcade-DecoMLC_MiSTer"
  ],
@@ -2806,6 +2946,9 @@
   "kyledlester/Konami_Bemani_DJ-Main_MiSTer_FPGA"
  ],
  "ongo:double_axle": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "ongo:dragongunb01": [
   "bazset/MiSTer_BAZSET"
  ],
  "ongo:earthjoker_bazset": [
@@ -2930,6 +3073,21 @@
   "bazset/MiSTer_BAZSET"
  ],
  "ongo:jvmomoko": [
+  "OngoGablogian/MiSTer_Ongo"
+ ],
+ "ongo:ka_aquajack": [
+  "OngoGablogian/MiSTer_Ongo"
+ ],
+ "ongo:ka_chasehq": [
+  "OngoGablogian/MiSTer_Ongo"
+ ],
+ "ongo:ka_continentalcircus": [
+  "OngoGablogian/MiSTer_Ongo"
+ ],
+ "ongo:ka_nightstriker": [
+  "OngoGablogian/MiSTer_Ongo"
+ ],
+ "ongo:ka_sci": [
   "OngoGablogian/MiSTer_Ongo"
  ],
  "ongo:kaneko16": [
@@ -4004,6 +4162,10 @@
   "RodimusFVC/Arcade-Irem1_MiSTer",
   "RodimusFVC/Arcade-IremM52_MiSTer"
  ],
+ "rodimus:iremm52": [
+  "RodimusFVC/Arcade-Irem1_MiSTer",
+  "RodimusFVC/Arcade-IremM52_MiSTer"
+ ],
  "rodimus:konami82": [
   "RodimusFVC/Arcade-Konami82_MiSTer"
  ],
@@ -4012,6 +4174,9 @@
  ],
  "rodimus:namco6809_testbuild": [
   "RodimusFVC/Arcade-Namco6809_MiSTer"
+ ],
+ "rodimus:namcosystem1": [
+  "RodimusFVC/Arcade-NamcoSystem1_MiSTer"
  ],
  "rodimus:nintendo": [
   "RodimusFVC/Arcade-Nintendo_MiSTer"
