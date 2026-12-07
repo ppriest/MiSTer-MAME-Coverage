@@ -589,6 +589,9 @@
  "decoryah:mysticwarriors": [
   "decoryah/Arcade-MysticWarriors_MiSTer"
  ],
+ "decoryah:naomidv1": [
+  "decoryah/Arcade-Naomi_MiSTer"
+ ],
  "decoryah:ohmygod": [
   "decoryah/Arcade-OhMyGod_MiSTer"
  ],
@@ -2342,7 +2345,19 @@
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
+ "kuze:nmk16_afegamd": [
+  "MiSTer-devel/Arcade-NMK16_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
+  "kuzearcade/Arcade-NMK16_MiSTer",
+  "kuzearcade/kuzecores"
+ ],
  "kuze:nmk16_gunnail": [
+  "MiSTer-devel/Arcade-NMK16_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
+  "kuzearcade/Arcade-NMK16_MiSTer",
+  "kuzearcade/kuzecores"
+ ],
+ "kuze:nmk16_gunnailmd": [
   "MiSTer-devel/Arcade-NMK16_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
@@ -2354,7 +2369,19 @@
   "kuzearcade/Arcade-NMK16_MiSTer",
   "kuzearcade/kuzecores"
  ],
+ "kuze:nmk16_macross2md": [
+  "MiSTer-devel/Arcade-NMK16_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
+  "kuzearcade/Arcade-NMK16_MiSTer",
+  "kuzearcade/kuzecores"
+ ],
  "kuze:nmk16_raphero": [
+  "MiSTer-devel/Arcade-NMK16_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
+  "kuzearcade/Arcade-NMK16_MiSTer",
+  "kuzearcade/kuzecores"
+ ],
+ "kuze:nmk16_rapheromd": [
   "MiSTer-devel/Arcade-NMK16_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
   "kuzearcade/Arcade-NMK16_MiSTer",
@@ -3087,6 +3114,9 @@
  "ongo:ka_nightstriker": [
   "OngoGablogian/MiSTer_Ongo"
  ],
+ "ongo:ka_racingbeat": [
+  "OngoGablogian/MiSTer_Ongo"
+ ],
  "ongo:ka_sci": [
   "OngoGablogian/MiSTer_Ongo"
  ],
@@ -3615,6 +3645,9 @@
   "meathax/meatcores",
   "shmupfan/Arcade-DEC8_MiSTer"
  ],
+ "repo:deco16": [
+  "yankaihero/gamebub-deco16"
+ ],
  "repo:decomlc": [
   "OngoGablogian/MiSTer_Ongo",
   "ppriest/Arcade-DecoMLC_MiSTer"
@@ -4137,6 +4170,9 @@
  "rodimus:atari68k": [
   "RodimusFVC/Arcade-Atari68K_MiSTer"
  ],
+ "rodimus:atari68k_testbuild": [
+  "RodimusFVC/Arcade-Atari68K_MiSTer"
+ ],
  "rodimus:ballymidwaymcr": [
   "RodimusFVC/Arcade-BallyMidwayMCR_MiSTer"
  ],
@@ -4166,6 +4202,9 @@
   "RodimusFVC/Arcade-Irem1_MiSTer",
   "RodimusFVC/Arcade-IremM52_MiSTer"
  ],
+ "rodimus:iremm52_testbuild": [
+  "RodimusFVC/Arcade-IremM52_MiSTer"
+ ],
  "rodimus:konami82": [
   "RodimusFVC/Arcade-Konami82_MiSTer"
  ],
@@ -4176,6 +4215,9 @@
   "RodimusFVC/Arcade-Namco6809_MiSTer"
  ],
  "rodimus:namcosystem1": [
+  "RodimusFVC/Arcade-NamcoSystem1_MiSTer"
+ ],
+ "rodimus:namcosystem1_testbuild": [
   "RodimusFVC/Arcade-NamcoSystem1_MiSTer"
  ],
  "rodimus:nintendo": [
