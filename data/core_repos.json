@@ -3173,6 +3173,9 @@
  "ongo:limenko": [
   "OngoGablogian/MiSTer_Ongo"
  ],
+ "ongo:lockednloadedb01": [
+  "bazset/MiSTer_BAZSET"
+ ],
  "ongo:madgear": [
   "OngoGablogian/MiSTer_Ongo",
   "fiermanb/LastDuel-MadGear_MiSTer"
