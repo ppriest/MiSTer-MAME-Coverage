@@ -1089,7 +1089,8 @@
  "dist:iremm72": [
   "MiSTer-devel/Arcade-IremM72_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
-  "MiSTer-devel/MRA-Alternatives_MiSTer"
+  "MiSTer-devel/MRA-Alternatives_MiSTer",
+  "RodimusFVC/Arcade-IremM72_MiSTer"
  ],
  "dist:iremm84": [
   "MiSTer-devel/Arcade-IremM84_MiSTer",
@@ -1619,6 +1620,7 @@
   "MiSTer-devel/Arcade-TaitoSystemSJ_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
   "MiSTer-devel/MRA-Alternatives_MiSTer",
+  "RodimusFVC/Arcade-TaitoSJ_MiSTer",
   "Usquebagh/MiSTer_misc"
  ],
  "dist:tank": [
@@ -4210,12 +4212,21 @@
   "RodimusFVC/Arcade-Irem1_MiSTer",
   "RodimusFVC/Arcade-IremM52_MiSTer"
  ],
+ "rodimus:iremm10": [
+  "RodimusFVC/Arcade-IremM10_MiSTer"
+ ],
  "rodimus:iremm52": [
   "RodimusFVC/Arcade-Irem1_MiSTer",
   "RodimusFVC/Arcade-IremM52_MiSTer"
  ],
  "rodimus:iremm52_testbuild": [
   "RodimusFVC/Arcade-IremM52_MiSTer"
+ ],
+ "rodimus:iremm75": [
+  "RodimusFVC/Arcade-IremM75_MiSTer"
+ ],
+ "rodimus:iremm78": [
+  "RodimusFVC/Arcade-IremM78_MiSTer"
  ],
  "rodimus:konami82": [
   "RodimusFVC/Arcade-Konami82_MiSTer"
@@ -4248,6 +4259,9 @@
  "rodimus:robots": [
   "RodimusFVC/VCR_Robots"
  ],
+ "rodimus:sega82": [
+  "RodimusFVC/Arcade-Sega82_MiSTer"
+ ],
  "rodimus:segag80": [
   "RodimusFVC/Arcade-SegaG80_MiSTer"
  ],
@@ -4257,11 +4271,20 @@
  "rodimus:segasystem1-2_testbuild": [
   "RodimusFVC/Arcade-SegaSystem1-2_MiSTer"
  ],
+ "rodimus:segasystem16": [
+  "RodimusFVC/Arcade-SegaSystem16_MiSTer"
+ ],
  "rodimus:segavicdual": [
   "RodimusFVC/Arcade-SegaVICDual_MiSTer"
  ],
  "rodimus:segavicdual_testbuild": [
   "RodimusFVC/Arcade-SegaVICDual_MiSTer"
+ ],
+ "rodimus:taitoz80": [
+  "RodimusFVC/Arcade-TaitoZ80_MiSTer"
+ ],
+ "rodimus:technos6502": [
+  "RodimusFVC/Arcade-Technos6502_MiSTer"
  ],
  "rodimus:universal_testbuild": [
   "RodimusFVC/Arcade-Universal_MiSTer"

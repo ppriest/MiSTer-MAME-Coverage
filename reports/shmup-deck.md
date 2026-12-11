@@ -1,12 +1,19 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-12-10 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-12-11 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
 ## New since the previous report
 
-Nothing new: the same titles disagree as before.
+**6 title(s) we deem Shmup that the deck does not list** (check each: add to the deck, or fix our genre):
+
+- `dogfgt` Acrobatic Dog-Fight (1984; Shooter / Flying)
+- `bygone` Bygone (prototype) (1985; Shooter / Misc. Horizontal)
+- `lsasquad` Land Sea Air Squad / Riku Kai Kuu Saizensen (1986; Shooter / Misc. Vertical)
+- `lockonph` Lock On (Philko) (1991; Shooter / Flying Horizontal)
+- `msisaac` Metal Soldier Isaac II (1985; Shooter / Misc. Vertical)
+- `wyvernf0` Wyvern F-0 (Rev 1) (1985; Shooter / Flying Vertical)
 
 ## A. Deck games our data does not call Shmup (2)
 
@@ -17,15 +24,21 @@ Grouped by the raw category our genre came from. Rows marked *kept* are vehicle 
 | `lastduel` | Last Duel (US New Ver.) | Shooter | Shooter / Driving Vertical (catver) | Last Duel |  |
 | `tndrcade` | Thundercade / Twin Formation | Shooter | Shooter / Driving Vertical (catver) | Thundercade |  |
 
-## B. Titles we call Shmup, on MiSTer, that the deck does not list (135)
+## B. Titles we call Shmup, on MiSTer, that the deck does not list (141)
 
 Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiSTer cores with an MRA for any set of the title.
 
 | Set | Title | Year | Raw category (source) | Cores |
 |---|---|---|---|---|
+| **NEW** `dogfgt` | Acrobatic Dog-Fight | 1984 | Shooter / Flying (catver) | Technos6502 |
+| **NEW** `bygone` | Bygone (prototype) | 1985 | Shooter / Misc. Horizontal (catver) | TaitoZ80 |
+| **NEW** `lsasquad` | Land Sea Air Squad / Riku Kai Kuu Saizensen | 1986 | Shooter / Misc. Vertical (catver) | TaitoZ80 |
+| **NEW** `lockonph` | Lock On (Philko) | 1991 | Shooter / Flying Horizontal (catver) | SegaSystem16 |
+| **NEW** `msisaac` | Metal Soldier Isaac II | 1985 | Shooter / Misc. Vertical (catver) | TaitoZ80 |
+| **NEW** `wyvernf0` | Wyvern F-0 (Rev 1) | 1985 | Shooter / Flying Vertical (catver) | TaitoZ80 |
 | `pc_1942` | 1942 (PlayChoice-10) | 1987 | Shooter / Flying Vertical (catver) | PlayChoice10 |
 | `1943mii` | 1943: The Battle of Midway Mark II (US) | 1987 | Shooter / Flying Vertical (catver) | jt1943 |
-| `afighter` | Action Fighter (FD1089A 317-0018) | 1986 | Shooter / Misc. Vertical (catver) | jts16, jts16b |
+| `afighter` | Action Fighter (FD1089A 317-0018) | 1986 | Shooter / Misc. Vertical (catver) | jts16, jts16b, SegaSystem16 |
 | `airbustr` | Air Buster: Trouble Specialty Raid Unit (World) | 1990 | Shooter / Flying Horizontal (catver) | AirBuster, TomSVR_djboy |
 | `aliensec` | Alien Sector | 1985 | Shooter / Flying Horizontal (catver) | jtthundr |
 | `alpha1v` | Alpha One (Vision Electronics) | 1988 | Shooter / Flying Horizontal (catver) | Irem1, Irem1_TestBuild (RodimusFVC), IremM52, IremM52_TestBuild (RodimusFVC) |
@@ -40,7 +53,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `boomrang` | Boomer Rang'r / Genesis (set 1) | 1983 | Shooter / Walking (catver) | DataEastLiberation |
 | `brkthru` | Break Thru (World) | 1986 | Shooter / Driving Horizontal (catver) | xnbrkthru (XelaNotPu) |
 | `bucky` | Bucky O'Hare (ver EAB) | 1992 | Shooter / Walking (catver) | Bucky |
-| `bullet` | Bullet (FD1094 317-0041) | 1987 | Shooter / Walking (catver) | jts16b |
+| `bullet` | Bullet (FD1094 317-0041) | 1987 | Shooter / Walking (catver) | jts16b, SegaSystem16 |
 | `butasan` | Butasan - Pig's & Bomber's (Japan, English) | 1987 | Shooter / Walking (catver) | jtargus, Argus |
 | `calibr50` | Caliber 50 (Ver. 1.01) | 1989 | Shooter / Walking (catver) | jtcal50, Caliber50TwinStick, SetaDowntown |
 | `pc_cshwk` | Captain Sky Hawk (PlayChoice-10) | 1989 | Shooter / Flying Vertical (catver) | PlayChoice10 |
