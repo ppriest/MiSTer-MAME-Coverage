@@ -265,5 +265,21 @@
   ],
   "sets_auto": true,
   "merged": true
+ },
+ {
+  "name": "jttokipcb",
+  "game": "Add PCB-derived Toki core (tokipcb)",
+  "pr": 1730,
+  "date": "2026-12-12",
+  "sets": [
+   "juju",
+   "toki",
+   "tokia",
+   "tokip",
+   "tokiu",
+   "tokiua"
+  ],
+  "sets_auto": true,
+  "merged": false
  }
 ]

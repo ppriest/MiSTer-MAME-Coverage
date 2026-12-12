@@ -1,19 +1,16 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-12-11 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-12-12 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
 ## New since the previous report
 
-**6 title(s) we deem Shmup that the deck does not list** (check each: add to the deck, or fix our genre):
+**3 title(s) we deem Shmup that the deck does not list** (check each: add to the deck, or fix our genre):
 
-- `dogfgt` Acrobatic Dog-Fight (1984; Shooter / Flying)
-- `bygone` Bygone (prototype) (1985; Shooter / Misc. Horizontal)
-- `lsasquad` Land Sea Air Squad / Riku Kai Kuu Saizensen (1986; Shooter / Misc. Vertical)
-- `lockonph` Lock On (Philko) (1991; Shooter / Flying Horizontal)
-- `msisaac` Metal Soldier Isaac II (1985; Shooter / Misc. Vertical)
-- `wyvernf0` Wyvern F-0 (Rev 1) (1985; Shooter / Flying Vertical)
+- `espial` Espial (Europe) (1983; Shooter / Flying Vertical)
+- `funkybee` Funky Bee (1982; Shooter / Flying Vertical)
+- `marineb` Marine Boy (1982; Shooter / Flying)
 
 ## A. Deck games our data does not call Shmup (2)
 
@@ -24,20 +21,18 @@ Grouped by the raw category our genre came from. Rows marked *kept* are vehicle 
 | `lastduel` | Last Duel (US New Ver.) | Shooter | Shooter / Driving Vertical (catver) | Last Duel |  |
 | `tndrcade` | Thundercade / Twin Formation | Shooter | Shooter / Driving Vertical (catver) | Thundercade |  |
 
-## B. Titles we call Shmup, on MiSTer, that the deck does not list (141)
+## B. Titles we call Shmup, on MiSTer, that the deck does not list (144)
 
 Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiSTer cores with an MRA for any set of the title.
 
 | Set | Title | Year | Raw category (source) | Cores |
 |---|---|---|---|---|
-| **NEW** `dogfgt` | Acrobatic Dog-Fight | 1984 | Shooter / Flying (catver) | Technos6502 |
-| **NEW** `bygone` | Bygone (prototype) | 1985 | Shooter / Misc. Horizontal (catver) | TaitoZ80 |
-| **NEW** `lsasquad` | Land Sea Air Squad / Riku Kai Kuu Saizensen | 1986 | Shooter / Misc. Vertical (catver) | TaitoZ80 |
-| **NEW** `lockonph` | Lock On (Philko) | 1991 | Shooter / Flying Horizontal (catver) | SegaSystem16 |
-| **NEW** `msisaac` | Metal Soldier Isaac II | 1985 | Shooter / Misc. Vertical (catver) | TaitoZ80 |
-| **NEW** `wyvernf0` | Wyvern F-0 (Rev 1) | 1985 | Shooter / Flying Vertical (catver) | TaitoZ80 |
+| **NEW** `espial` | Espial (Europe) | 1983 | Shooter / Flying Vertical (catver) | Vastar |
+| **NEW** `funkybee` | Funky Bee | 1982 | Shooter / Flying Vertical (catver) | Vastar |
+| **NEW** `marineb` | Marine Boy | 1982 | Shooter / Flying (catver) | Vastar |
 | `pc_1942` | 1942 (PlayChoice-10) | 1987 | Shooter / Flying Vertical (catver) | PlayChoice10 |
 | `1943mii` | 1943: The Battle of Midway Mark II (US) | 1987 | Shooter / Flying Vertical (catver) | jt1943 |
+| `dogfgt` | Acrobatic Dog-Fight | 1984 | Shooter / Flying (catver) | Technos6502 |
 | `afighter` | Action Fighter (FD1089A 317-0018) | 1986 | Shooter / Misc. Vertical (catver) | jts16, jts16b, SegaSystem16 |
 | `airbustr` | Air Buster: Trouble Specialty Raid Unit (World) | 1990 | Shooter / Flying Horizontal (catver) | AirBuster, TomSVR_djboy |
 | `aliensec` | Alien Sector | 1985 | Shooter / Flying Horizontal (catver) | jtthundr |
@@ -55,6 +50,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `bucky` | Bucky O'Hare (ver EAB) | 1992 | Shooter / Walking (catver) | Bucky |
 | `bullet` | Bullet (FD1094 317-0041) | 1987 | Shooter / Walking (catver) | jts16b, SegaSystem16 |
 | `butasan` | Butasan - Pig's & Bomber's (Japan, English) | 1987 | Shooter / Walking (catver) | jtargus, Argus |
+| `bygone` | Bygone (prototype) | 1985 | Shooter / Misc. Horizontal (catver) | TaitoZ80 |
 | `calibr50` | Caliber 50 (Ver. 1.01) | 1989 | Shooter / Walking (catver) | jtcal50, Caliber50TwinStick, SetaDowntown |
 | `pc_cshwk` | Captain Sky Hawk (PlayChoice-10) | 1989 | Shooter / Flying Vertical (catver) | PlayChoice10 |
 | `choplift` | Choplifter (8751 315-5151) | 1985 | Shooter / Flying Horizontal (catver) | SEGASYS1_B23_FULL, Blackwine-SegaSystem1-2, SegaSys1+2 (TheJesusFish), SegaSystem1-2, SegaSystem1-2_TestBuild (RodimusFVC) |
@@ -91,15 +87,18 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `ikari3` | Ikari III - The Rescue (World version 1, 8-Way Joystick) | 1989 | Shooter / Walking (catver) | SNK68, SNK68MD, IkariIIITwinStick, SNK68 (va7deo) |
 | `ikari` | Ikari Warriors (US JAMMA) | 1986 | Shooter / Walking (catver) | IkariWarriors, SNKTripleZ80 |
 | `kikikai` | KiKi KaiKai | 1986 | Shooter / Walking (catver) | kikikai, Kikikaikai (alpuy) |
+| `lsasquad` | Land Sea Air Squad / Riku Kai Kuu Saizensen | 1986 | Shooter / Misc. Vertical (catver) | TaitoZ80 |
 | `lasthope` | Last Hope (bootleg AES to MVS conversion, no coin support) | 2005 | Shooter / Flying Horizontal (catver) | NeoGeo |
 | `liberate` | Liberation | 1984 | Shooter / Flying (catver) | DataEastLiberation |
+| `lockonph` | Lock On (Philko) | 1991 | Shooter / Flying Horizontal (catver) | SegaSystem16 |
 | `mariner` | Mariner | 1981 | Shooter / Misc. Horizontal (catver) | Galaxian, Galaxian_TestBuild (RodimusFVC) |
-| `markham` | Markham | 1983 | Shooter / Flying Horizontal (catver) | IkkiSunsoft |
+| `markham` | Markham | 1983 | Shooter / Flying Horizontal (catver) | Kangaroo, IkkiSunsoft |
 | `mayday` | Mayday (set 1) | 1980 | Shooter / Flying Horizontal (catver) | Defender, Williams_TestBuild (RodimusFVC) |
 | `megaphx` | Mega Phoenix | 1991 | Shooter / Flying Vertical (catver) | ffmegaphx |
 | `meikyuh` | Meikyuu Hunter G (Japan) | 1987 | Shooter / Walking (catver) | DEC8 |
 | `mercs` | Mercs (World 900302) | 1990 | Shooter / Walking (catver) | mercs, jtcps1 |
 | `metlhawk` | Metal Hawk (Rev C) | 1988 | Shooter / Flying (catver) | NamcoS2_MH |
+| `msisaac` | Metal Soldier Isaac II | 1985 | Shooter / Misc. Vertical (catver) | TaitoZ80 |
 | `mimonkey` | Mighty Monkey | 1982 | Shooter / Flying Horizontal (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
 | `minefld` | Minefield | 1983 | Shooter / Driving Horizontal (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
 | `missile` | Missile Command (rev 3, A035467-02/04 PCBs) | 1980 | Shooter / Command (catver) | MissileCommand |
@@ -167,6 +166,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `wwestern` | Wild Western (set 1) | 1982 | Shooter / Misc. Vertical (catver) | TaitoSJ |
 | `wivernwg` | Wivern Wings | 2001 | Shooter / Flying Vertical (catver) | Vamphalf |
 | `worldwar` | World Wars (World?) | 1987 | Shooter / Flying Vertical (catver) | SNKTripleZ80 |
+| `wyvernf0` | Wyvern F-0 (Rev 1) | 1985 | Shooter / Flying Vertical (catver) | TaitoZ80 |
 | `ar_xeon` | Xenon (Arcadia, V 2.3) | 1988 | Shooter / Misc. Vertical (catver) | arcadiasystems (decoryah) |
 | `xxmissio` | XX Mission | 1986 | Shooter / Flying Vertical (catver) | UPLFramebuffer |
 | `zaviga` | Zaviga | 1984 | Shooter / Misc. Vertical (catver) | DataEastLiberation |
