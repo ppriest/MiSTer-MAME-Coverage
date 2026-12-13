@@ -1,16 +1,12 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-12-12 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-12-13 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
 ## New since the previous report
 
-**3 title(s) we deem Shmup that the deck does not list** (check each: add to the deck, or fix our genre):
-
-- `espial` Espial (Europe) (1983; Shooter / Flying Vertical)
-- `funkybee` Funky Bee (1982; Shooter / Flying Vertical)
-- `marineb` Marine Boy (1982; Shooter / Flying)
+Nothing new: the same titles disagree as before.
 
 ## A. Deck games our data does not call Shmup (2)
 
@@ -27,9 +23,6 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 
 | Set | Title | Year | Raw category (source) | Cores |
 |---|---|---|---|---|
-| **NEW** `espial` | Espial (Europe) | 1983 | Shooter / Flying Vertical (catver) | Vastar |
-| **NEW** `funkybee` | Funky Bee | 1982 | Shooter / Flying Vertical (catver) | Vastar |
-| **NEW** `marineb` | Marine Boy | 1982 | Shooter / Flying (catver) | Vastar |
 | `pc_1942` | 1942 (PlayChoice-10) | 1987 | Shooter / Flying Vertical (catver) | PlayChoice10 |
 | `1943mii` | 1943: The Battle of Midway Mark II (US) | 1987 | Shooter / Flying Vertical (catver) | jt1943 |
 | `dogfgt` | Acrobatic Dog-Fight | 1984 | Shooter / Flying (catver) | Technos6502 |
@@ -65,10 +58,12 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `desertbr` | Desert Breaker (World) (FD1094 317-0196) | 1992 | Shooter / Walking (catver) | jts18 |
 | `devilw` | Devil World | 1987 | Shooter / Walking (catver) | jttwin16 |
 | `dogfight` | Dog Fight (Thunderbolt) | 1983 | Shooter / Flying (catver) | Vastar |
+| `espial` | Espial (Europe) | 1983 | Shooter / Flying Vertical (catver) | Vastar |
 | `cexplore` | Explorer (DECO Cassette) (US) | 1982 | Shooter / Flying Vertical (catver) | DECOCassette |
 | `fhawk` | Fighting Hawk (World) | 1988 | Shooter / Flying Vertical (catver) | taitol (decoryah) |
 | `fort2b` | Fortress 2 Blue Arcade (World) (ver 1.01 / pcb ver 3.05) | 2001 | Shooter / Command (catver) | Eolith |
 | `frontlin` | Front Line (AA1, 4 PCB version) | 1982 | Shooter / Walking (catver) | TaitoSJ |
+| `funkybee` | Funky Bee | 1982 | Shooter / Flying Vertical (catver) | Vastar |
 | `fnkyfish` | Funky Fish | 1981 | Shooter / Misc. Horizontal (catver) | Kangaroo |
 | `gstream` | G-Stream G2020 | 2002 | Shooter / Flying Vertical (catver) | GStream |
 | `gaialast` | Gaia - The Last Choice of Earth | 1999 | Shooter / Flying Vertical (catver) | DreamWorld |
@@ -91,6 +86,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `lasthope` | Last Hope (bootleg AES to MVS conversion, no coin support) | 2005 | Shooter / Flying Horizontal (catver) | NeoGeo |
 | `liberate` | Liberation | 1984 | Shooter / Flying (catver) | DataEastLiberation |
 | `lockonph` | Lock On (Philko) | 1991 | Shooter / Flying Horizontal (catver) | SegaSystem16 |
+| `marineb` | Marine Boy | 1982 | Shooter / Flying (catver) | Vastar |
 | `mariner` | Mariner | 1981 | Shooter / Misc. Horizontal (catver) | Galaxian, Galaxian_TestBuild (RodimusFVC) |
 | `markham` | Markham | 1983 | Shooter / Flying Horizontal (catver) | Kangaroo, IkkiSunsoft |
 | `mayday` | Mayday (set 1) | 1980 | Shooter / Flying Horizontal (catver) | Defender, Williams_TestBuild (RodimusFVC) |
@@ -110,7 +106,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `moonwar` | Moonwar | 1981 | Shooter / Flying (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
 | `cnightst` | Night Star (DECO Cassette) (US) (set 1) | 1983 | Shooter / Flying Vertical (catver) | DECOCassette |
 | `ncommand` | Ninja Commando | 1992 | Shooter / Walking (catver) | NeoGeo |
-| `ninjemak` | Ninja Emaki (US) | 1986 | Shooter / Misc. Vertical (catver) | rmGalivan |
+| `ninjemak` | Ninja Emaki (US) | 1986 | Shooter / Misc. Vertical (catver) | jtnnjema, rmGalivan |
 | `nitrobal` | Nitro Ball (World, set 1) | 1992 | Shooter / Walking (catver) | nitrobal |
 | `opaopa` | Opa Opa (MC-8123, 317-0042) | 1987 | Shooter / Flying Horizontal (catver) | SMS |
 | `orbitron` | Orbitron | 1982 | Shooter / Command (catver) | Galaxian, Galaxian_TestBuild (RodimusFVC) |
