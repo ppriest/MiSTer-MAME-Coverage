@@ -1562,6 +1562,8 @@
   "MiSTer-devel/Distribution_MiSTer"
  ],
  "dist:spaceduel": [
+  "MiSTer-devel/Arcade-SpaceDuel_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
   "Videodr0me/Arcade-SpaceDuel_MiSTer"
  ],
  "dist:spacefirebird": [
@@ -4239,6 +4241,9 @@
  "rodimus:iremm10": [
   "RodimusFVC/Arcade-IremM10_MiSTer"
  ],
+ "rodimus:iremm10_testbuild": [
+  "RodimusFVC/Arcade-IremM10_MiSTer"
+ ],
  "rodimus:iremm52": [
   "RodimusFVC/Arcade-Irem1_MiSTer",
   "RodimusFVC/Arcade-IremM52_MiSTer"
@@ -4249,7 +4254,13 @@
  "rodimus:iremm75": [
   "RodimusFVC/Arcade-IremM75_MiSTer"
  ],
+ "rodimus:iremm75_testbuild": [
+  "RodimusFVC/Arcade-IremM75_MiSTer"
+ ],
  "rodimus:iremm78": [
+  "RodimusFVC/Arcade-IremM78_MiSTer"
+ ],
+ "rodimus:iremm78_testbuild": [
   "RodimusFVC/Arcade-IremM78_MiSTer"
  ],
  "rodimus:konami82": [
@@ -4286,6 +4297,9 @@
  "rodimus:sega82": [
   "RodimusFVC/Arcade-Sega82_MiSTer"
  ],
+ "rodimus:sega82_testbuild": [
+  "RodimusFVC/Arcade-Sega82_MiSTer"
+ ],
  "rodimus:segag80": [
   "RodimusFVC/Arcade-SegaG80_MiSTer"
  ],
@@ -4298,6 +4312,9 @@
  "rodimus:segasystem16": [
   "RodimusFVC/Arcade-SegaSystem16_MiSTer"
  ],
+ "rodimus:segasystem16_testbuild": [
+  "RodimusFVC/Arcade-SegaSystem16_MiSTer"
+ ],
  "rodimus:segavicdual": [
   "RodimusFVC/Arcade-SegaVICDual_MiSTer"
  ],
@@ -4307,7 +4324,13 @@
  "rodimus:taitoz80": [
   "RodimusFVC/Arcade-TaitoZ80_MiSTer"
  ],
+ "rodimus:taitoz80_testbuild": [
+  "RodimusFVC/Arcade-TaitoZ80_MiSTer"
+ ],
  "rodimus:technos6502": [
+  "RodimusFVC/Arcade-Technos6502_MiSTer"
+ ],
+ "rodimus:technos6502_testbuild": [
   "RodimusFVC/Arcade-Technos6502_MiSTer"
  ],
  "rodimus:universal_testbuild": [
