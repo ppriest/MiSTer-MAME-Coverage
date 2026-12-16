@@ -1,4 +1,220 @@
 {
+ "bazset:?": [
+  "bazset/OpenFPGA_BAZSET"
+ ],
+ "bazset:agress": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:aqua_jack": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:arcade_enforce": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:asuka_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:bazbirdtry": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:bazdiamrun": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:bazset_cvs": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:bazsetpushman": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:bazturtship": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:berlinwall": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:bombjackcrt": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:bonzeadventure_bazset": [
+  "bazset/MiSTer_BAZSET",
+  "bazset/OpenFPGA_BAZSET"
+ ],
+ "bazset:brapboys_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:brapboysspecial": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:buccaneers": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:buggyboyjunior": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:cadash_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:chacknpop": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:chase_hq_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:commandocrt": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:continental_circus": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:donkeykong3crt": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:donkeykongcrt": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:donkeykongjuniorcrt": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:double_axle": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:dragongunb01": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:earthjoker_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:expro02_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:galmedes_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:galspanic2": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:galspanicii_b06_bg_test": [
+  "bazset/OpenFPGA_BAZSET"
+ ],
+ "bazset:gigandes_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:kanekofamily": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:kickle": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:knucklejoe": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:krull_bazset": [
+  "bazset/MiSTer_BAZSET",
+  "bazset/OpenFPGA_BAZSET"
+ ],
+ "bazset:kungfutaikun": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:lockednloadedb01": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:mastkin": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:mazeofflott_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:millemiglia2_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:mugsmashers": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:mustacheboy": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:night_striker_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:operation_thunderbolt_b01": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:ordyne_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:packnbangbang": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:plumppop_bazset_b01": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:rainbow_islands_b02": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:reaktor_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:roundup5": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:sauro": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:sci_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:scion": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:segasys1_b23_full": [
+  "bazset/MiSTer_BAZSET",
+  "bazset/OpenFPGA_BAZSET"
+ ],
+ "bazset:shogunwarriors_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:space_gun": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:stinger": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:suck_my_bouncing_balls": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:superman_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:tee_d_off_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:timepilot84crt": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:twinhawk_bazset": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:tx1": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:wiz": [
+  "OngoGablogian/MiSTer_Ongo",
+  "bazset/MiSTer_BAZSET"
+ ],
  "blahm1d:blahm1d_exidy440": [
   "OngoGablogian/MiSTer_Ongo",
   "blahm1d/MiSTer-cores"
@@ -1263,7 +1479,8 @@
  "dist:mrdo": [
   "MiSTer-devel/Arcade-MrDo_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
-  "MiSTer-devel/MRA-Alternatives_MiSTer"
+  "MiSTer-devel/MRA-Alternatives_MiSTer",
+  "bazset/OpenFPGA_BAZSET"
  ],
  "dist:mrjong": [
   "MiSTer-devel/Arcade-MrJong_MiSTer",
@@ -1629,12 +1846,14 @@
  "dist:taitoasuka": [
   "MiSTer-devel/Arcade-TaitoAsuka_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
+  "bazset/OpenFPGA_BAZSET",
   "rmonic79/rmcores"
  ],
  "dist:taitof2": [
   "MiSTer-devel/Arcade-TaitoF2_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
-  "MiSTer-devel/MRA-Alternatives_MiSTer"
+  "MiSTer-devel/MRA-Alternatives_MiSTer",
+  "bazset/OpenFPGA_BAZSET"
  ],
  "dist:taitosj": [
   "MiSTer-devel/Arcade-TaitoSystemSJ_MiSTer",
@@ -2562,6 +2781,7 @@
  "meat:docastle": [
   "OngoGablogian/MiSTer_Ongo",
   "Usquebagh/MiSTer_misc",
+  "bazset/OpenFPGA_BAZSET",
   "meathax/meatcores"
  ],
  "meat:downtowntwinstick": [
@@ -3663,6 +3883,9 @@
  ],
  "repo:breakout": [
   "KrishRVH/faithful-breakout-rust"
+ ],
+ "repo:cinecolor": [
+  "Videodr0me/Arcade-CinematronicsColor_MiSTer"
  ],
  "repo:cinematronics": [
   "Usquebagh/Arcade-Cinematronics_MiSTer"
