@@ -147,6 +147,9 @@
  "bazset:night_striker_bazset": [
   "bazset/MiSTer_BAZSET"
  ],
+ "bazset:not_a_launchable_core": [
+  "bazset/OpenFPGA_BAZSET"
+ ],
  "bazset:operation_thunderbolt_b01": [
   "bazset/MiSTer_BAZSET"
  ],
@@ -4292,6 +4295,7 @@
  ],
  "repo:seta": [
   "OngoGablogian/MiSTer_Ongo",
+  "bazset/OpenFPGA_BAZSET",
   "ppriest/Arcade-Seta_MiSTer"
  ],
  "repo:setadowntown": [

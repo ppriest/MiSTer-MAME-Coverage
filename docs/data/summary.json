@@ -1,21 +1,12 @@
 {
  "meta": {
-  "generated": "2026-12-16T01:01:28+00:00",
+  "generated": "2026-12-16T15:56:27+00:00",
   "mame_version": "0289",
   "mame_build": "0.289 (mame0289)",
-  "mister_generated": "2026-12-16T01:01:05+00:00",
+  "mister_generated": "2026-12-16T15:55:59+00:00",
   "alamone_generated": "2026-12-15T08:14:15+00:00",
   "ledger_updated": "2026-12-16",
   "ledger_runs": [
-   {
-    "date": "2026-12-11",
-    "note": "alamone 2026-12-07",
-    "cores": 8,
-    "sets": 175,
-    "pairs": 335,
-    "dates_improved": 0,
-    "cores_removed": 0
-   },
    {
     "date": "2026-12-12",
     "note": "alamone 2026-12-07",
@@ -49,6 +40,15 @@
     "cores": 13,
     "sets": 15,
     "pairs": 356,
+    "dates_improved": 0,
+    "cores_removed": 0
+   },
+   {
+    "date": "2026-12-16",
+    "note": "alamone 2026-12-15",
+    "cores": 1,
+    "sets": 1,
+    "pairs": 3,
     "dates_improved": 0,
     "cores_removed": 0
    }
@@ -1804,7 +1804,7 @@
     "source": "bazset",
     "repo": "bazset/OpenFPGA_BAZSET",
     "dirs": null,
-    "mras": 448
+    "mras": 532
    },
    {
     "source": "repo",
@@ -4087,9 +4087,9 @@
    "working_arcade_titles_covered": 2752,
    "working_arcade_sets": 9981,
    "working_arcade_sets_covered": 7297,
-   "working_arcade_titles_source": 2545,
-   "working_arcade_titles_binary_only": 207,
-   "cores": 1087,
+   "working_arcade_titles_source": 2546,
+   "working_arcade_titles_binary_only": 206,
+   "cores": 1088,
    "binary_only_cores": 473,
    "unmatched_sets": 559
   }
@@ -4579,6 +4579,7 @@
    "mame_drivers": [],
    "note": null,
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": false,
    "nsets": 284,
@@ -4866,6 +4867,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": true,
    "nsets": 1,
@@ -5182,6 +5184,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": false,
    "nsets": 1,
@@ -5207,6 +5210,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": true,
    "nsets": 1,
@@ -5232,6 +5236,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": false,
    "nsets": 1,
@@ -5436,6 +5441,7 @@
    "mame_drivers": [],
    "note": null,
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": false,
    "nsets": 0,
@@ -5513,6 +5519,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": true,
    "nsets": 0,
@@ -5641,6 +5648,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": true,
    "nsets": 0,
@@ -5884,6 +5892,31 @@
    ]
   },
   {
+   "id": "bazset:not_a_launchable_core",
+   "name": "NOT_A_LAUNCHABLE_CORE",
+   "source": "bazset",
+   "source_title": "bazset (MiSTer_BAZSET)",
+   "channel": null,
+   "rbf": "NOT_A_LAUNCHABLE_CORE.rbf",
+   "repo": "bazset/OpenFPGA_BAZSET",
+   "url": "https://github.com/bazset/OpenFPGA_BAZSET",
+   "build_date": null,
+   "status": null,
+   "reading": null,
+   "score": null,
+   "mame_drivers": [],
+   "note": null,
+   "first_recorded": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "binary_only": false,
+   "nsets": 1,
+   "ntitles": 1,
+   "first_date": "2026-12-16",
+   "drivers_loaded": [
+    "dataeast/dragngun.cpp"
+   ]
+  },
+  {
    "id": "bazset:operation_thunderbolt_b01",
    "name": "Operation_Thunderbolt_b01",
    "source": "bazset",
@@ -6107,6 +6140,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": false,
    "nsets": 1,
@@ -6132,6 +6166,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": true,
    "nsets": 0,
@@ -6391,6 +6426,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": false,
    "nsets": 1,
@@ -6494,6 +6530,7 @@
    "mame_drivers": [],
    "note": "",
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": true,
    "nsets": 0,
@@ -26147,6 +26184,7 @@
    ],
    "note": null,
    "first_recorded": "2026-12-16",
+   "aliases": [],
    "last_seen": "2026-12-16",
    "binary_only": false,
    "nsets": 2,
@@ -34406,7 +34444,8 @@
    "sets": 2,
    "sets_covered": 1,
    "cores": [
-    "bazset:dragongunb01"
+    "bazset:dragongunb01",
+    "bazset:not_a_launchable_core"
    ],
    "first": "2026-12-04"
   },

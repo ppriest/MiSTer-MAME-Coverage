@@ -6,15 +6,6 @@
 {
 "date": "2026-11-01",
 "note": "alamone 2026-10-26",
-"cores": 30,
-"sets": 8,
-"pairs": 146,
-"dates_improved": 0,
-"cores_removed": 0
-},
-{
-"date": "2026-11-01",
-"note": "alamone 2026-10-26",
 "cores": 8,
 "sets": 17,
 "pairs": 22,
@@ -461,6 +452,15 @@
 "pairs": 356,
 "dates_improved": 0,
 "cores_removed": 0
+},
+{
+"date": "2026-12-16",
+"note": "alamone 2026-12-15",
+"cores": 1,
+"sets": 1,
+"pairs": 3,
+"dates_improved": 0,
+"cores_removed": 0
 }
 ]
 },
@@ -825,6 +825,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:agress": {
@@ -1047,6 +1048,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:bonksadventure": {
@@ -1288,6 +1290,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:donkeykongcrt": {
@@ -1306,6 +1309,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:donkeykongjuniorcrt": {
@@ -1324,6 +1328,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:double_axle": {
@@ -1462,6 +1467,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:gigandes_bazset": {
@@ -1518,6 +1524,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:juezhan_tianhuang_b03": {
@@ -1620,6 +1627,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:krull_bazset": {
@@ -1807,6 +1815,24 @@
 "aliases": [],
 "last_seen": "2026-12-16"
 },
+"bazset:not_a_launchable_core": {
+"id": "bazset:not_a_launchable_core",
+"name": "NOT_A_LAUNCHABLE_CORE",
+"source": "bazset",
+"source_title": "bazset (MiSTer_BAZSET)",
+"channel": null,
+"rbf": "NOT_A_LAUNCHABLE_CORE.rbf",
+"repo": "bazset/OpenFPGA_BAZSET",
+"url": "https://github.com/bazset/OpenFPGA_BAZSET",
+"build_date": null,
+"status": null,
+"reading": null,
+"score": null,
+"mame_drivers": [],
+"note": null,
+"first_recorded": "2026-12-16",
+"last_seen": "2026-12-16"
+},
 "bazset:operation_thunderbolt_b01": {
 "id": "bazset:operation_thunderbolt_b01",
 "name": "Operation_Thunderbolt_b01",
@@ -1981,6 +2007,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:sauro_20261029": {
@@ -1999,6 +2026,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:sci_bazset": {
@@ -2194,6 +2222,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:twinhawk_bazset": {
@@ -2269,6 +2298,7 @@
 "mame_drivers": [],
 "note": "",
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "bazset:wiz": {
@@ -22876,6 +22906,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-16",
+"aliases": [],
 "last_seen": "2026-12-16"
 },
 "repo:cloakanddagger": {
@@ -72275,6 +72306,19 @@
 "first_recorded": "2026-12-09",
 "last_seen": "2026-12-16"
 },
+"bazset:not_a_launchable_core": {
+"core": "bazset:not_a_launchable_core",
+"date": "2026-12-16",
+"date_quality": "git",
+"via": "bazset",
+"wip": false,
+"alt": false,
+"first_repo": "bazset/MiSTer_BAZSET",
+"first_path": "_Arcade/_BAZSET/Dragon Gun (US).mra",
+"mra": "_Arcade/Dragon Gun (builder input only).mra",
+"first_recorded": "2026-12-16",
+"last_seen": "2026-12-16"
+},
 "ongo:dragongunb01": {
 "core": "ongo:dragongunb01",
 "date": "2026-12-04",
@@ -117922,6 +117966,19 @@
 "first_path": "_Arcade/_BAZSET/Locked n Loaded (US).mra",
 "mra": "_Arcade/_BAZSET/Locked n Loaded (US).mra",
 "first_recorded": "2026-12-09",
+"last_seen": "2026-12-16"
+},
+"bazset:not_a_launchable_core": {
+"core": "bazset:not_a_launchable_core",
+"date": "2026-12-16",
+"date_quality": "git",
+"via": "bazset",
+"wip": false,
+"alt": false,
+"first_repo": "bazset/MiSTer_BAZSET",
+"first_path": "_Arcade/_BAZSET/Locked n Loaded (US).mra",
+"mra": "_Arcade/Locked n Loaded (builder input only).mra",
+"first_recorded": "2026-12-16",
 "last_seen": "2026-12-16"
 },
 "ongo:lockednloadedb01": {
@@ -232274,7 +232331,8 @@
 "atehate": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "atetris": {
 "dist": "Puzzle"
@@ -232963,7 +233021,8 @@
 "blandia": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "blandiap": {
 "ongo": "Arcade",
@@ -233047,7 +233106,8 @@
 "blockcar": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "blocken": {
 "repo": "Puzzle",
@@ -235170,7 +235230,8 @@
 "daioh": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "daioha": {
 "ongo": "Arcade",
@@ -236323,7 +236384,8 @@
 "drgnunit": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "drivfrcb": {
 "repo": "Shooter",
@@ -236572,7 +236634,8 @@
 "eightfrc": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "einning": {
 "dist": "Sports / Baseball",
@@ -236841,7 +236904,8 @@
 "extdwnhl": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "exterm": {
 "ongo": "Shooter",
@@ -238792,7 +238856,8 @@
 "gundhara": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "gundharac": {
 "ongo": "Arcade",
@@ -239986,7 +240051,8 @@
 "jjsquawk": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "jjsquawko": {
 "ongo": "Arcade",
@@ -240200,7 +240266,8 @@
 "kamenrid": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "kamikazesp": {
 "dist": "Platform - Climb",
@@ -241069,12 +241136,14 @@
 "madshark": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "magspeed": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "magspot": {
 "dist": "Garden",
@@ -242202,7 +242271,8 @@
 "msgundam": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "msgundam1": {
 "ongo": "Arcade",
@@ -242924,7 +242994,8 @@
 "neobattl": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "netmerc": {
 "ongo": "Shooter",
@@ -243315,7 +243386,8 @@
 "oisipuzl": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "olibochu": {
 "rodimus": "Maze"
@@ -243811,7 +243883,8 @@
 "pairlove": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "pairs": {
 "slop": "Puzzle",
@@ -245310,12 +245383,14 @@
 "qzkklgy2": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "qzkklogy": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "raccoon": {
 "repo": "Platform",
@@ -246027,7 +246102,8 @@
 "rezon": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "rezono": {
 "ongo": "Arcade",
@@ -248367,7 +248443,8 @@
 "sokonuke": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "solarfox": {
 "dist": "Shooter - Multidirectional",
@@ -249286,7 +249363,8 @@
 "stg": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "stinger": {
 "ongo": "Arcade",
@@ -250308,7 +250386,8 @@
 "thunderl": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "thunderla": {
 "ongo": "Arcade",
@@ -251069,7 +251148,8 @@
 "umanclub": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "umk3": {
 "ongo": "Fighter / Versus",
@@ -252066,7 +252146,8 @@
 "wits": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "wivernwg": {
 "ppriest": "Shooter",
@@ -252176,7 +252257,8 @@
 "wrofaero": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "ws": {
 "rodimus": "Maze"
@@ -252702,7 +252784,8 @@
 "zingzip": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "zipzap": {
 "bazset": "Puzzle / Adult",
@@ -252725,7 +252808,8 @@
 "zombraid": {
 "ongo": "Arcade",
 "repo": "Arcade",
-"ppriest": "Arcade"
+"ppriest": "Arcade",
+"bazset": "Arcade"
 },
 "zookeep": {
 "dist": "Action",

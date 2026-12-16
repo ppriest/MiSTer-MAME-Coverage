@@ -6,9 +6,7 @@ Generated 2026-12-16 by `tools/reconcile_shmups.py` from MAME 0289 data and [shm
 
 ## New since the previous report
 
-**1 title(s) we deem Shmup that the deck does not list** (check each: add to the deck, or fix our genre):
-
-- `dyger` Dyger (Korea set 1) (1989; Shooter / Flying Vertical)
+Nothing new: the same titles disagree as before.
 
 ## A. Deck games our data does not call Shmup (2)
 
@@ -25,7 +23,6 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 
 | Set | Title | Year | Raw category (source) | Cores |
 |---|---|---|---|---|
-| **NEW** `dyger` | Dyger (Korea set 1) | 1989 | Shooter / Flying Vertical (catver) | ? |
 | `pc_1942` | 1942 (PlayChoice-10) | 1987 | Shooter / Flying Vertical (catver) | PlayChoice10 |
 | `1943mii` | 1943: The Battle of Midway Mark II (US) | 1987 | Shooter / Flying Vertical (catver) | jt1943 |
 | `dogfgt` | Acrobatic Dog-Fight | 1984 | Shooter / Flying (catver) | Technos6502, Technos6502_TestBuild (RodimusFVC) |
@@ -61,6 +58,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `desertbr` | Desert Breaker (World) (FD1094 317-0196) | 1992 | Shooter / Walking (catver) | jts18 |
 | `devilw` | Devil World | 1987 | Shooter / Walking (catver) | jttwin16 |
 | `dogfight` | Dog Fight (Thunderbolt) | 1983 | Shooter / Flying (catver) | Vastar |
+| `dyger` | Dyger (Korea set 1) | 1989 | Shooter / Flying Vertical (catver) | ? |
 | `espial` | Espial (Europe) | 1983 | Shooter / Flying Vertical (catver) | Vastar |
 | `cexplore` | Explorer (DECO Cassette) (US) | 1982 | Shooter / Flying Vertical (catver) | DECOCassette |
 | `fhawk` | Fighting Hawk (World) | 1988 | Shooter / Flying Vertical (catver) | ?, taitol (decoryah) |
