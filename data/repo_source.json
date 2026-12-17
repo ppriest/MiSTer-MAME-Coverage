@@ -447,7 +447,7 @@
  "javi-ivaj/momoko120-fpga": true,
  "jlrh/cidelsa-fpga": true,
  "jlrh/gaelco-fpga": true,
- "jlrh/inder-dinamic-fpga": false,
+ "jlrh/inder-dinamic-fpga": true,
  "jlrh/irem-fpga": false,
  "jlrh/jlrh-misterfpga-db": false,
  "jlrh/konami-fpga": true,
