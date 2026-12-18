@@ -2465,6 +2465,7 @@
   "jotego/jtbin"
  ],
  "jt:jttoki": [
+  "bazset/MiSTer_BAZSET",
   "jotego/jtbin"
  ],
  "jt:jttora": [
@@ -4553,6 +4554,9 @@
  ],
  "rodimus:segavicdual_testbuild": [
   "RodimusFVC/Arcade-SegaVICDual_MiSTer"
+ ],
+ "rodimus:snkz80": [
+  "RodimusFVC/Arcade-SNKZ80_MiSTer"
  ],
  "rodimus:taitoz80": [
   "RodimusFVC/Arcade-TaitoZ80_MiSTer"
