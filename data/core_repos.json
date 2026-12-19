@@ -2455,6 +2455,9 @@
  "jt:jtslyspy": [
   "jotego/jtbin"
  ],
+ "jt:jtsys1": [
+  "jotego/jtbin"
+ ],
  "jt:jttaitox": [
   "jotego/jtbin"
  ],
@@ -3872,6 +3875,7 @@
  ],
  "repo:ballysente": [
   "OngoGablogian/MiSTer_Ongo",
+  "RodimusFVC/Arcade-BallySenteSAC1_MiSTer",
   "ppriest/Arcade-BallySente_MiSTer"
  ],
  "repo:batrider": [
@@ -4021,6 +4025,9 @@
  ],
  "repo:hyperng64": [
   "ppriest/Arcade-HyperNG64_MiSTer"
+ ],
+ "repo:ikacore_cv1k": [
+  "ika-musume/ikacore_CV1k"
  ],
  "repo:intrepid": [
   "OngoGablogian/MiSTer_Ongo",
@@ -4569,6 +4576,9 @@
  ],
  "rodimus:technos6502_testbuild": [
   "RodimusFVC/Arcade-Technos6502_MiSTer"
+ ],
+ "rodimus:tehkanz80": [
+  "RodimusFVC/Arcade-TehkanZ80_MiSTer"
  ],
  "rodimus:universal_testbuild": [
   "RodimusFVC/Arcade-Universal_MiSTer"
