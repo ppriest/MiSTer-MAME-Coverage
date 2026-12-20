@@ -4460,6 +4460,12 @@
  "rodimus:ballymidwaymcr_testbuild": [
   "RodimusFVC/Arcade-BallyMidwayMCR_MiSTer"
  ],
+ "rodimus:capcom6809": [
+  "RodimusFVC/Arcade-Capcom6809_MiSTer"
+ ],
+ "rodimus:capcomz80": [
+  "RodimusFVC/Arcade-CapcomZ80_MiSTer"
+ ],
  "rodimus:crazyclimber": [
   "RodimusFVC/Arcade-CrazyClimber_MiSTer"
  ],
