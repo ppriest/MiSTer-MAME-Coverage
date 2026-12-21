@@ -638,3 +638,6 @@ label.themepick select option { color: #111; background: #fff; }
 
 #drivers-table tbody tr:not(.hw) { cursor: pointer; }
 #drivers-table tbody tr:not(.hw) a { cursor: pointer; }
+
+.gallery.pn-thumb { display: block; width: 96px; }
+.pn-thumb figure img { width: 96px; height: auto; border-radius: 4px; display: block; }

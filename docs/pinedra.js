@@ -69,6 +69,9 @@
       + [p[0][0], today].map((d, i) => `<text x="${X(d)}" y="${H - 8}" text-anchor="${i ? "end" : "start"}" font-size="10" fill="var(--muted)">${d}</text>`).join("") + "</svg>";
   }
 
+  // the attributes app.js's click-to-zoom reads from a ".gallery figure": the shot, its kind, the other kind (T flips to it), a caption
+  const zoomAttrs = (r, k) => { const a = k === "title" ? r.title : r.img, o = k === "title" ? r.img : r.title, u = a || o; return u ? `data-src="${esc(u)}" data-kind="${a ? k : (k === "title" ? "ingame" : "title")}" data-desc="${esc(r.name)}" data-n="1"${a && o && a !== o ? ` data-alt="${esc(o)}"` : ""}` : ""; };
+
   function render() {
     const f = filtered(), k = KEYS[sort.k];
     f.sort((a, b) => (k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : a.name.localeCompare(b.name)) * sort.d);
@@ -77,12 +80,12 @@
     document.querySelectorAll("#pn-view button").forEach(b => { const on = b.dataset.view === view; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
     document.querySelectorAll("#pn-kind button").forEach(b => { const on = b.dataset.kind === kind; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); b.disabled = !g; });
     $("#pn-table").closest(".tablewrap").hidden = g; $("#pn-gallery").hidden = !g;
-    $("#pn-gallery").innerHTML = g ? `<div class="gallery tiles">${f.map(r => { const u = (kind === "title" ? r.title : r.img) || r.img || r.title; return u ? `<figure class="tile ${r.sup ? "covered" : "uncovered"}" title="${esc(r.name)}">
+    $("#pn-gallery").innerHTML = g ? `<div class="gallery tiles">${f.map(r => { const u = (kind === "title" ? r.title : r.img) || r.img || r.title; return u ? `<figure class="tile ${r.sup ? "covered" : "uncovered"}" title="${esc(r.name)}" ${zoomAttrs(r, kind)}>
       <img loading="lazy" src="${esc(u)}" alt="${esc(r.name)}" onerror="this.closest('figure').remove()">
       <figcaption class="tt">${r.link ? `<a href="${esc(r.link)}">${esc(r.name)}</a>` : esc(r.name)}</figcaption>
       <div class="pub">${esc(r.type)} · ${esc(r.platform)}${r.year ? ` · ${r.year}` : ""}</div>
       <div class="sys set">${r.sup ? esc(r.coreName) : "not supported yet"}</div></figure>` : ""; }).join("")}</div>` : "";
-    $("#pn-table tbody").innerHTML = g ? "" : f.map(r => `<tr><td>${r.img ? `<img src="${esc(r.img)}" alt="" loading="lazy" width="96" style="border-radius:4px;display:block" onerror="this.remove()">` : ""}</td>`
+    $("#pn-table tbody").innerHTML = g ? "" : f.map(r => `<tr><td>${r.img || r.title ? `<div class="gallery pn-thumb"><figure ${zoomAttrs(r, "ingame")}><img src="${esc(r.img || r.title)}" alt="${esc(r.name)}" loading="lazy" width="96" onerror="this.closest('.pn-thumb').remove()"></figure></div>` : ""}</td>`
       + `<td>${r.link ? `<a href="${esc(r.link)}">${esc(r.name)}</a>` : esc(r.name)}${r.maker ? `<div class="muted">${esc(r.maker)}${r.working ? "" : " · not working in MAME"}</div>` : ""}</td>`
       + `<td>${esc(r.type)}</td><td>${esc(r.platform)}</td><td class="num">${r.year ?? "?"}</td><td>${esc(r.coreName) || "–"}</td>`
       + `<td>${r.sup ? "supported" : '<span class="muted">not yet</span>'}</td></tr>`).join("");
