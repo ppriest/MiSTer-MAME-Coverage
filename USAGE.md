@@ -161,7 +161,8 @@ the steps, all in a work folder **outside the repository** (`<work>`):
    extension (so names cannot be guessed from MAME set names) and rewrites `data/images.json`
    ({set: {title: "<hash>.png", ingame: "<hash>.png"}}). `mmc report` (the daily build) merges it into each title
    of `coverage.json` as `img`, which the page uses to know what exists. Keep `IMAGE_SALT` private and
-   unchanged: a new salt renames every file.
+   unchanged: a new salt renames every file. Images in `<work>/src/alt/{title,ingame}/` replace the MAME ones
+   (libretro-thumbnails shots for NAOMI and Atomiswave games that MAME shows only a boot logo or an error for).
 3. `cd tools && npm install && BLOB_READ_WRITE_TOKEN=… node blob_upload.mjs <work>/upload` uploads the files
    `images.json` names to a public Blob store (hashed names, one-year cache; `--dry-run` counts, `--limit N`
    caps; each file is one Blob advanced operation, of which Hobby includes 2,000 a month, so the first upload of
