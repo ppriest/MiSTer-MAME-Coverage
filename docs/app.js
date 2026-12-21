@@ -121,10 +121,13 @@
     const tiles = [
       { v: pct(c.working_arcade_titles_covered, c.working_arcade_titles), l: "of working arcade titles on MiSTer", s: `${fmt(c.working_arcade_titles_covered)} of ${fmt(c.working_arcade_titles)}`, m: c.working_arcade_titles_covered / c.working_arcade_titles },
       { v: fmt(c.working_arcade_titles - c.working_arcade_titles_covered), l: "titles remaining", s: "parent sets with no MRA on any core" },
-      { v: pct(c.working_arcade_sets_covered, c.working_arcade_sets), l: "of working arcade sets on MiSTer", s: `${fmt(c.working_arcade_sets_covered)} of ${fmt(c.working_arcade_sets)} incl. clones`, m: c.working_arcade_sets_covered / c.working_arcade_sets },
       { v: fmt(c.cores), l: "arcade cores", s: "across all databases and repositories" },
     ];
     $("#tiles").innerHTML = tiles.map(t => `<div class="tile"><div class="v">${t.v}</div><div class="l">${t.l}</div><div class="s">${t.s}</div>${t.m != null ? `<div class="meter"><i style="width:${(100 * t.m).toFixed(1)}%"></i></div>` : ""}</div>`).join("");
+    // the last tile: how many titles the Pinedra Collection has (the Pinedra tab); it follows once its data is in
+    fetch("data/pinedra.json").then(r => r.json()).then(d => {
+      $("#tiles").insertAdjacentHTML("beforeend", `<div class="tile"><div class="v">${fmt(d.titles.length)}</div><div class="l">Pinedra titles</div><div class="s">in the Pinedra Collection (${esc(d.release)})</div></div>`);
+    }).catch(() => {});
   }
 
   // ---------- charts ----------

@@ -39,6 +39,7 @@ try { var t = localStorage.getItem("theme"), d = new Date(), hw = d.getMonth() =
     <button role="tab" data-tab="databases">Databases</button>
     <button role="tab" data-tab="wishlist">Wishlist<span class="tab-plus1" aria-hidden="true">+1</span></button>
     <button role="tab" data-tab="unmatched">Unmatched</button>
+    <button role="tab" data-tab="pinedra">Pinedra</button>
     <button role="tab" data-tab="about">About</button>
   </nav>
 
@@ -315,6 +316,28 @@ try { var t = localStorage.getItem("theme"), d = new Date(), hw = d.getMonth() =
     </div>
   </section>
 
+  <section id="tab-pinedra" class="tab" role="tabpanel" hidden>
+    <p class="muted" id="pn-intro">Loading the Pinedra Collection…</p>
+    <section class="tiles" id="pn-tiles" aria-label="Pinedra numbers"></section>
+    <form class="filters" onsubmit="return false">
+      <label>Search <input type="search" id="pn-q" placeholder="title, platform, manufacturer…"></label>
+      <label>Support <select id="pn-sup"><option value="yes" selected>supported by Pinedra</option><option value="no">not supported yet (Atomiswave, NAOMI, System SP)</option><option value="all">all</option></select></label>
+      <label>Type <select id="pn-type"><option value="">any</option><option>Console</option><option>Arcade</option><option>PC</option></select></label>
+      <label>Core <select id="pn-core"><option value="">any</option></select></label>
+      <label>Year <span class="row"><input type="number" id="pn-y0" placeholder="from" min="1970" max="2030" class="yr"> – <input type="number" id="pn-y1" placeholder="to" min="1970" max="2030" class="yr"></span></label>
+      <button type="button" id="pn-reset">Reset</button>
+    </form>
+    <section class="charts">
+      <figure class="chart"><figcaption><strong>Titles over time</strong><span class="muted">titles in the collection, by the date each was added (the repository's history starts 2026-12-02)</span></figcaption><div class="chart-body" id="pn-time"></div></figure>
+      <figure class="chart"><figcaption><strong>Titles by release year</strong><span class="muted">the original game's year, for the titles matching the filters</span></figcaption><div class="chart-body" id="pn-years"></div></figure>
+    </section>
+    <h3>Cores</h3>
+    <div class="tablewrap"><table class="grid" id="pn-cores"><thead><tr><th>Core</th><th>Tag</th><th>File on the card</th><th>What draws through it</th><th>Titles</th><th>Links</th></tr></thead><tbody></tbody></table></div>
+    <p class="count" id="pn-count"></p>
+    <div class="tablewrap"><table class="grid" id="pn-table"><thead><tr><th></th><th data-sort="name">Title</th><th data-sort="type">Type</th><th data-sort="platform">Platform</th><th data-sort="year">Year</th><th data-sort="core">Core</th><th data-sort="sup">Pinedra</th></tr></thead><tbody></tbody></table></div>
+    <p class="muted" id="pn-note"></p>
+  </section>
+
   <section id="tab-about" class="tab" role="tabpanel" hidden>
     <h2>What this is</h2>
     <p>A comparison of the arcade machines MAME emulates with the ROM sets MiSTer FPGA cores can load, to show what is still missing on MiSTer. Everything on this page is computed by a Python script (<a href="https://github.com/ppriest/MiSTer-MAME-Coverage">source</a>) and served as static files.</p>
@@ -374,6 +397,7 @@ allow_run = ['^\*\*launch:_Arcade/.*\.mra', '^\*\*launch\.title:Arcade/.*']</pre
       </div>
     </form>
   </dialog>
-<script src="app.js?v=769a64d4c0"></script>
+<script src="pinedra.js" defer></script>
+<script src="app.js?v=93667c2d0b"></script>
 </body>
 </html>

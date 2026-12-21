@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Build docs/data/pinedra.json for the Pinedra tab.
+
+Titles, their engines and the cores come from a clone of github.com/pinedra-collection/collection
+(ports/config/config.c GAMES, ports/launcher/cores.txt + CORE_FILES in config.c, ports/*/README.md,
+the git history of config.c for the count over time). MAME (docs/data/coverage.json) is used only to
+list every Atomiswave, NAOMI and System SP title, which Pinedra does not support yet, and for their
+screenshots. Original release years of the Pinedra titles are filled in by hand in YEARS below
+(the catalogue does not state them).
+
+usage: tools/pinedra.py COLLECTION_CLONE [SPEC_VR2_CLONE]
+"""
+import json, re, subprocess, sys, urllib.parse
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "docs/data/pinedra.json"
+COLL = "https://github.com/pinedra-collection/collection"
+SPEC = "https://github.com/pinedra-collection/pinedra-gpu-spec-vr2"
+LIBRETRO = "https://raw.githubusercontent.com/libretro-thumbnails/%s/master/Named_Snaps/%s.png"
+
+# id -> (year of the original game, [types], MAME set whose screenshot stands for it, libretro (system, name))
+# types: PC, Arcade, Console. The year is the original release's.
+INFO = {
+    "quake": (1996, ["PC"], None, ("DOS", "Quake")),
+    "armagon": (1997, ["PC"], None, ("DOS", "Quake Mission Pack No 1 Scourge of Armagon")),
+    "dissolution": (1997, ["PC"], None, ("DOS", "Quake Mission Pack No 2 Dissolution of Eternity")),
+    "q2": (1997, ["PC"], None, None),
+    "reckoning": (1998, ["PC"], None, None),
+    "groundzero": (1998, ["PC"], None, None),
+    "q3": (1999, ["PC"], None, None),
+    "teamarena": (2000, ["PC"], None, None),
+    "doom": (1993, ["PC"], None, ("DOS", "DOOM")),
+    "doom2": (1994, ["PC"], None, ("DOS", "DOOM II_ Hell on Earth")),
+    "plutonia": (1996, ["PC"], None, ("DOS", "Final DOOM")),
+    "tnt": (1996, ["PC"], None, ("DOS", "Final DOOM")),
+    "hexen": (1995, ["PC"], None, ("DOS", "Hexen_ Beyond Heretic")),
+    "deathkings": (1996, ["PC"], None, ("DOS", "Hexen_ Deathkings of the Dark Citadel")),
+    "heretic": (1994, ["PC"], None, ("DOS", "Heretic")),
+    "duke3d": (1996, ["PC"], None, ("DOS", "Duke Nukem 3D")),
+    "openlara": (1996, ["PC"], None, None),
+    "cavestory": (2004, ["PC"], None, None),
+    "glexcess": (2001, ["PC"], None, None),
+    "abuse": (1996, ["PC"], None, ("DOS", "Abuse")),
+    "tyrian": (1995, ["PC"], None, ("DOS", "Tyrian")),
+    "voodoo-lights": (1997, ["PC"], None, None),
+    "homeworld": (1999, ["PC"], None, None),
+    "mdk": (1997, ["PC"], None, ("DOS", "MDK")),
+    "super-geometry-dust": (None, ["PC"], None, None),
+    "mvc2": (2000, ["Arcade", "Console"], "mvsc2", ("Sega_-_Dreamcast", "Marvel vs. Capcom 2 (USA)")),
+    "cvs2": (2001, ["Arcade", "Console"], "cvs2", ("Sega_-_Dreamcast", "Capcom vs. SNK 2 - Millionaire Fighting 2001 (Japan)")),
+    "ikaruga": (2001, ["Arcade"], "ikaruga", None),
+    "underdefeat": (2005, ["Arcade"], "undefeat", None),
+    "crazytaxi": (1999, ["Arcade", "Console"], "crzytaxi", ("Sega_-_Dreamcast", "Crazy Taxi (USA)")),
+}
+PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "NAOMI", "underdefeat": "NAOMI",
+            "crazytaxi": "NAOMI, Dreamcast"}
+# which core a title draws through: the GL core unless named here (ports/CORES.md, config.c CORE_FILES)
+CORE_OF = {"crazytaxi": "pvr2"}
+DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
+
+
+def git(clone, *a):
+    return subprocess.run(["git", "-C", clone, *a], capture_output=True, text=True, check=True).stdout
+
+
+def games(src):
+    block = re.search(r"static const game GAMES\[\] = \{(.*?)\n\};", src, re.S).group(1)
+    return re.findall(r'^\s*\{ "([a-z0-9-]+)", "([^"]+)"', block, re.M)
+
+
+def main():
+    coll = sys.argv[1]
+    src = Path(coll, "ports/config/config.c").read_text()
+    cat = [(i, n) for i, n in games(src) if i != "crazytaxi-dc"]
+    missing = [i for i, _ in cat if i not in INFO]
+    if missing:
+        sys.exit("no INFO for: %s" % ", ".join(missing))
+
+    # titles over time: the GAMES table at each commit of config.c (the repository's history starts 2026-12-02)
+    series, prev = [], None
+    for line in git(coll, "log", "--reverse", "--format=%H %ad", "--date=short", "--", "ports/config/config.c").splitlines():
+        h, d = line.split()
+        ids = {i for i, _ in games(git(coll, "show", f"{h}:ports/config/config.c")) if i != "crazytaxi-dc"}
+        if ids != prev:
+            series.append([d, len(ids)]); prev = ids
+    merged = {}
+    for d, n in series: merged[d] = n
+    series = sorted(merged.items())
+
+    cov = json.load(open(ROOT / "docs/data/coverage.json"))
+    mame = {t["name"]: t for t in cov["titles"]}
+    titles = []
+    for i, name in cat:
+        year, types, mset, lr = INFO[i]
+        img = None
+        if mset and mset in mame and mame[mset]["img"].get("title"):
+            img = {"mame": mame[mset]["img"]}
+        elif lr:
+            img = {"url": LIBRETRO % (lr[0], urllib.parse.quote(lr[1]))}
+        titles.append({"id": i, "name": name, "year": year, "types": types, "core": CORE_OF.get(i, "gl"),
+                       "platform": PLATFORM.get(i, "PC"), "img": img,
+                       "readme": f"{COLL}/tree/main/ports/{i}"})
+
+    mine = {INFO[i][2] for i, _ in cat if INFO[i][2]}
+    unsupported = []
+    for t in cov["titles"]:
+        d = DRIVERS.get(t["sourcefile"])
+        if d and t["name"] not in mine:
+            unsupported.append({"name": t["name"], "desc": t["desc"], "year": t["year"], "manufacturer": t["manufacturer"],
+                                "platform": d, "working": t["working"], "img": t["img"]})
+    unsupported.sort(key=lambda u: u["desc"].lower())
+
+    ver = "?"
+    try:
+        ver = git(coll, "describe", "--tags", "--abbrev=0", "--match", "v2*").strip()
+    except Exception:
+        pass
+    spec_ver = None
+    if len(sys.argv) > 2:
+        spec_ver = git(sys.argv[2], "log", "-1", "--format=%s").strip()
+    out = {
+        "generated": subprocess.run(["date", "-u", "+%Y-%m-%dT%H:%M:%SZ"], capture_output=True, text=True).stdout.strip(),
+        "release": ver, "spec_vr2": spec_ver,
+        "mame_version": cov["meta"]["mame_version"],
+        "titles": titles, "unsupported": unsupported, "over_time": series,
+        "cores": [
+            {"id": "gl", "name": "Pinedra GPU (the GL core)", "tag": "PNDR", "file": "pinedra/config/Pinedra Collection.rbf",
+             "what": "Programs through the GL driver (libGL.so.1). The original core, shipped with the collection.",
+             "link": COLL + "/releases/latest", "repo": COLL},
+            {"id": "pvr2", "name": "Pinedra SPEC VR2", "tag": "PVR2", "file": "pinedra/vr2core/Pinedra SPEC VR2.rbf",
+             "what": "A game's own program that writes the Dreamcast's and NAOMI's graphics chip commands; no driver.",
+             "link": SPEC + "/releases", "repo": SPEC},
+            {"id": "es2", "name": "Pinedra GPU, OpenGL ES 2 profile", "tag": "PES2", "file": "pinedra/config/Pinedra ES2.rbf",
+             "what": "Programs through Mesa: OpenGL ES 2.0 and 1.1, desktop OpenGL 2.1. Not in the package yet; no title uses it.",
+             "link": COLL + "/blob/main/ports/CORES.md", "repo": COLL},
+        ],
+    }
+    OUT.write_text(json.dumps(out, separators=(",", ":"), ensure_ascii=False))
+    print(len(titles), "titles,", len(unsupported), "unsupported,", series[-1], ver)
+
+
+main()
