@@ -8,7 +8,11 @@ list every Atomiswave, NAOMI and System SP title, which Pinedra does not support
 screenshots. Original release years of the Pinedra titles are filled in by hand in YEARS below
 (the catalogue does not state them).
 
-usage: tools/pinedra.py COLLECTION_CLONE [SPEC_VR2_CLONE]
+usage: tools/pinedra.py COLLECTION_CLONE [SPEC_VR2_CLONE]      build from clones you have
+       tools/pinedra.py --if-new                               the daily refresh: when the collection has a release
+                                                               (a tag vYYYYMMDD[a-z]) newer than the one in
+                                                               pinedra.json, clone both repositories into work/pinedra
+                                                               and rebuild; otherwise do nothing
 """
 import json, re, subprocess, sys, urllib.parse
 from pathlib import Path
@@ -60,6 +64,12 @@ CORE_OF = {"crazytaxi": "pvr2"}
 DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
 
 
+def latest_tag():
+    out = subprocess.run(["git", "ls-remote", "--tags", "--refs", COLL + ".git", "v2*"], capture_output=True, text=True, check=True).stdout
+    tags = sorted(t for t in (l.split("refs/tags/")[-1] for l in out.splitlines()) if re.fullmatch(r"v\d{8}[a-z]?", t))
+    return tags[-1] if tags else None
+
+
 def git(clone, *a):
     return subprocess.run(["git", "-C", clone, *a], capture_output=True, text=True, check=True).stdout
 
@@ -70,6 +80,17 @@ def games(src):
 
 
 def main():
+    if sys.argv[1:2] == ["--if-new"]:
+        have = json.load(open(OUT))["release"] if OUT.exists() else None
+        new = latest_tag()
+        if not new or new == have:
+            print("Pinedra: no new release (have %s)" % have); return
+        print("Pinedra: new release %s (have %s)" % (new, have))
+        work = ROOT / "work/pinedra"
+        subprocess.run(["rm", "-rf", str(work)], check=True)
+        for n, u in (("collection", COLL), ("spec", SPEC)):
+            subprocess.run(["git", "clone", "-q", u + ".git", str(work / n)], check=True, env={**__import__("os").environ, "GIT_LFS_SKIP_SMUDGE": "1"})
+        sys.argv = [sys.argv[0], str(work / "collection"), str(work / "spec")]
     coll = sys.argv[1]
     src = Path(coll, "ports/config/config.c").read_text()
     cat = [(i, n) for i, n in games(src) if i != "crazytaxi-dc"]
@@ -96,8 +117,7 @@ def main():
         img = None
         if mset and mset in mame and mame[mset]["img"].get("title"):
             img = {"mame": mame[mset]["img"]}
-        elif lr:
-            img = {"url": LIBRETRO % (lr[0], urllib.parse.quote(lr[1]))}
+        # the others: docs/data/pinedra_images.json (title id -> bucket path), read by the page
         titles.append({"id": i, "name": name, "year": year, "types": types, "core": CORE_OF.get(i, "gl"),
                        "platform": PLATFORM.get(i, "PC"), "img": img,
                        "readme": f"{COLL}/tree/main/ports/{i}"})
@@ -111,16 +131,12 @@ def main():
                                 "platform": d, "working": t["working"], "img": t["img"]})
     unsupported.sort(key=lambda u: u["desc"].lower())
 
-    ver = "?"
-    try:
-        ver = git(coll, "describe", "--tags", "--abbrev=0", "--match", "v2*").strip()
-    except Exception:
-        pass
+    tags = sorted(t for t in git(coll, "tag", "--list", "v2*").split() if re.fullmatch(r"v\d{8}[a-z]?", t))
+    ver = tags[-1] if tags else "?"
     spec_ver = None
     if len(sys.argv) > 2:
         spec_ver = git(sys.argv[2], "log", "-1", "--format=%s").strip()
     out = {
-        "generated": subprocess.run(["date", "-u", "+%Y-%m-%dT%H:%M:%SZ"], capture_output=True, text=True).stdout.strip(),
         "release": ver, "spec_vr2": spec_ver,
         "mame_version": cov["meta"]["mame_version"],
         "titles": titles, "unsupported": unsupported, "over_time": series,

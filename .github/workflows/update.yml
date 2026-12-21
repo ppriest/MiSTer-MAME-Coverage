@@ -48,6 +48,8 @@ jobs:
           for attempt in 1 2 3; do
             python -m mmc build
             python tools/downloader_databases.py
+            # the Pinedra tab: rebuilt only when the Pinedra Collection has a new release (a failure here must not stop the refresh)
+            python tools/pinedra.py --if-new || echo "Pinedra update failed; kept the previous data"
             git add data docs/data docs/index.html docs/downloader-ini reports
             if git diff --cached --quiet; then echo "no change"; exit 0; fi
             git commit -m "Refresh coverage data"
