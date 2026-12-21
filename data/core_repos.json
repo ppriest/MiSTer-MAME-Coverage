@@ -94,6 +94,10 @@
  "bazset:expro02_bazset": [
   "bazset/MiSTer_BAZSET"
  ],
+ "bazset:expro02b96": [
+  "bazset/MiSTer_BAZSET",
+  "bazset/OpenFPGA_BAZSET"
+ ],
  "bazset:galmedes_bazset": [
   "bazset/MiSTer_BAZSET"
  ],
@@ -206,6 +210,9 @@
   "bazset/MiSTer_BAZSET"
  ],
  "bazset:timepilot84crt": [
+  "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:toki": [
   "bazset/MiSTer_BAZSET"
  ],
  "bazset:twinhawk_bazset": [
@@ -4027,6 +4034,7 @@
   "ppriest/Arcade-HyperNG64_MiSTer"
  ],
  "repo:ikacore_cv1k": [
+  "OngoGablogian/MiSTer_Ongo",
   "ika-musume/ikacore_CV1k"
  ],
  "repo:intrepid": [
@@ -4253,6 +4261,9 @@
  "repo:rallybike": [
   "va7deo/rallybike"
  ],
+ "repo:raycrisis": [
+  "bender65816/RayCrisis_MiSTer"
+ ],
  "repo:rayforce": [
   "spacestate1/Arcade-taitoF3_MiSTer"
  ],
@@ -4460,10 +4471,22 @@
  "rodimus:ballymidwaymcr_testbuild": [
   "RodimusFVC/Arcade-BallyMidwayMCR_MiSTer"
  ],
+ "rodimus:ballysentesac1_testbuild": [
+  "RodimusFVC/Arcade-BallySenteSAC1_MiSTer"
+ ],
  "rodimus:capcom6809": [
   "RodimusFVC/Arcade-Capcom6809_MiSTer"
  ],
+ "rodimus:capcom6809_testbuild": [
+  "RodimusFVC/Arcade-Capcom6809_MiSTer"
+ ],
+ "rodimus:capcom68k_testbuild": [
+  "RodimusFVC/Arcade-Capcom68K_MiSTer"
+ ],
  "rodimus:capcomz80": [
+  "RodimusFVC/Arcade-CapcomZ80_MiSTer"
+ ],
+ "rodimus:capcomz80_testbuild": [
   "RodimusFVC/Arcade-CapcomZ80_MiSTer"
  ],
  "rodimus:crazyclimber": [
@@ -4531,6 +4554,12 @@
  "rodimus:nintendo_testbuild": [
   "RodimusFVC/Arcade-Nintendo_MiSTer"
  ],
+ "rodimus:nintendopc_testbuild": [
+  "RodimusFVC/Arcade-NintendoPC_MiSTer"
+ ],
+ "rodimus:nintendovs_testbuild": [
+  "RodimusFVC/Arcade-NintendoVS_MiSTer"
+ ],
  "rodimus:punchout": [
   "RodimusFVC/Arcade-PunchOut_MiSTer"
  ],
@@ -4571,6 +4600,9 @@
  "rodimus:snkz80": [
   "RodimusFVC/Arcade-SNKZ80_MiSTer"
  ],
+ "rodimus:snkz80_testbuild": [
+  "RodimusFVC/Arcade-SNKZ80_MiSTer"
+ ],
  "rodimus:taitoz80": [
   "RodimusFVC/Arcade-TaitoZ80_MiSTer"
  ],
@@ -4584,6 +4616,9 @@
   "RodimusFVC/Arcade-Technos6502_MiSTer"
  ],
  "rodimus:tehkanz80": [
+  "RodimusFVC/Arcade-TehkanZ80_MiSTer"
+ ],
+ "rodimus:tehkanz80_testbuild": [
   "RodimusFVC/Arcade-TehkanZ80_MiSTer"
  ],
  "rodimus:universal_testbuild": [
