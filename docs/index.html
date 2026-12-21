@@ -334,6 +334,11 @@ try { var t = localStorage.getItem("theme"), d = new Date(), hw = d.getMonth() =
     <h3>Cores</h3>
     <div class="tablewrap"><table class="grid" id="pn-cores"><thead><tr><th>Core</th><th>Tag</th><th>File on the card</th><th>What draws through it</th><th>Titles</th><th>Links</th></tr></thead><tbody></tbody></table></div>
     <p class="count" id="pn-count"></p>
+    <div class="viewbar">
+      <span class="seg" id="pn-view" role="group" aria-label="Pinedra view"><button type="button" data-view="list" class="on" aria-pressed="true">List</button><button type="button" data-view="gallery" aria-pressed="false">Gallery</button></span>
+      <span class="seg" id="pn-kind" role="group" aria-label="Screenshot"><button type="button" data-kind="ingame" class="on" aria-pressed="true">In game</button><button type="button" data-kind="title" aria-pressed="false">Title screen</button></span>
+    </div>
+    <div id="pn-gallery" hidden></div>
     <div class="tablewrap"><table class="grid" id="pn-table"><thead><tr><th></th><th data-sort="name">Title</th><th data-sort="type">Type</th><th data-sort="platform">Platform</th><th data-sort="year">Year</th><th data-sort="core">Core</th><th data-sort="sup">Pinedra</th></tr></thead><tbody></tbody></table></div>
     <p class="muted" id="pn-note"></p>
   </section>

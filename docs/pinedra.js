@@ -5,16 +5,21 @@
   const $ = (s, r = document) => r.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const base = (($('meta[name="image-base"]') || {}).content || "").replace(/\/+$/, "");
-  let D = null, rows = [], loading = false, sort = { k: "name", d: 1 };
+  let D = null, IMG = {}, rows = [], loading = false, sort = { k: "name", d: 1 }, view = "list", kind = "ingame";
 
-  const imgUrl = img => !img ? "" : img.url ? img.url : (base && (img.mame || img).title ? base + "/" + (img.mame || img).title : "");
+  // arcade titles: MAME's snap (hash in the title's img.mame, same files as the Titles tab); the others: data/pinedra_images.json, by title id,
+  // whose paths ("pinedra/<hash>.png") are below the same image base
+  const imgUrl = (t, k) => {
+    const m = t.img && t.img.mame, o = IMG[t.id], p = o && (o[k] || o.ingame || o.title);
+    return !base ? "" : m ? (m[k] || m.ingame || m.title ? base + "/" + (m[k] || m.ingame || m.title) : "") : p ? base + "/" + p : "";
+  };
 
   function build() {
     const cores = Object.fromEntries(D.cores.map(c => [c.id, c]));
     rows = D.titles.map(t => ({ name: t.name, types: t.types, type: t.types.join(" + "), platform: t.platform, year: t.year, core: t.core,
-      coreName: cores[t.core].name, sup: true, img: imgUrl(t.img), link: t.readme, working: true }))
+      coreName: cores[t.core].name, sup: true, img: imgUrl(t, "ingame"), title: imgUrl(t, "title"), link: t.readme, working: true }))
       .concat(D.unsupported.map(u => ({ name: u.desc, types: ["Arcade"], type: "Arcade", platform: u.platform, year: +u.year || null, core: "",
-        coreName: "", sup: false, img: imgUrl(u.img), link: "", working: u.working, maker: u.manufacturer })));
+        coreName: "", sup: false, img: imgUrl({ img: { mame: u.img } }, "ingame"), title: imgUrl({ img: { mame: u.img } }, "title"), link: "", working: u.working, maker: u.manufacturer })));
     const sel = $("#pn-core");
     D.cores.forEach(c => sel.insertAdjacentHTML("beforeend", `<option value="${c.id}">${esc(c.name)}</option>`));
     const sup = rows.filter(r => r.sup), y = sup.map(r => r.year).filter(Boolean);
@@ -26,7 +31,7 @@
       [types("PC"), "PC titles", ""], [types("Console"), "Console titles", "Dreamcast"], [types("Arcade"), "Arcade titles", "NAOMI"],
       [D.unsupported.length, "arcade titles not supported yet", "Atomiswave, NAOMI, System SP"],
     ].map(([v, l, s]) => `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div><div class="s">${s}</div></div>`).join("");
-    $("#pn-note").innerHTML = `Screenshots: arcade titles from MAME's snap packs (the same images as the Titles tab), the rest from <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> where it has the game; a title without one shows a blank square. Release years are of the original game. “Not supported yet” lists every Atomiswave, NAOMI and System SP title in MAME ${esc(D.mame_version)} apart from the ones Pinedra has.`;
+    $("#pn-note").innerHTML = `Screenshots: arcade titles from MAME's snap packs (the same images as the Titles tab), the rest from our own copies (originally from <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> and other sources) in the image bucket; a title without one shows a blank square. Release years are of the original game. “Not supported yet” lists every Atomiswave, NAOMI and System SP title in MAME ${esc(D.mame_version)} apart from the ones Pinedra has.`;
     $("#pn-cores tbody").innerHTML = D.cores.map(c => {
       const n = sup.filter(r => r.core === c.id).length;
       return `<tr><td>${esc(c.name)}</td><td><code>${c.tag}</code></td><td><code>${esc(c.file)}</code></td><td>${esc(c.what)}</td><td class="num">${n}</td><td><a href="${esc(c.link)}">${c.id === "es2" ? "notes" : "releases"}</a> · <a href="${esc(c.repo)}">repository</a></td></tr>`;
@@ -68,7 +73,16 @@
     const f = filtered(), k = KEYS[sort.k];
     f.sort((a, b) => (k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : a.name.localeCompare(b.name)) * sort.d);
     $("#pn-count").textContent = `${f.length} titles`;
-    $("#pn-table tbody").innerHTML = f.map(r => `<tr><td>${r.img ? `<img src="${esc(r.img)}" alt="" loading="lazy" width="96" style="border-radius:4px;display:block" onerror="this.remove()">` : ""}</td>`
+    const g = view === "gallery";
+    document.querySelectorAll("#pn-view button").forEach(b => { const on = b.dataset.view === view; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+    document.querySelectorAll("#pn-kind button").forEach(b => { const on = b.dataset.kind === kind; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); b.disabled = !g; });
+    $("#pn-table").closest(".tablewrap").hidden = g; $("#pn-gallery").hidden = !g;
+    $("#pn-gallery").innerHTML = g ? `<div class="gallery tiles">${f.map(r => { const u = (kind === "title" ? r.title : r.img) || r.img || r.title; return u ? `<figure class="tile ${r.sup ? "covered" : "uncovered"}" title="${esc(r.name)}">
+      <img loading="lazy" src="${esc(u)}" alt="${esc(r.name)}" onerror="this.closest('figure').remove()">
+      <figcaption class="tt">${r.link ? `<a href="${esc(r.link)}">${esc(r.name)}</a>` : esc(r.name)}</figcaption>
+      <div class="pub">${esc(r.type)} · ${esc(r.platform)}${r.year ? ` · ${r.year}` : ""}</div>
+      <div class="sys set">${r.sup ? esc(r.coreName) : "not supported yet"}</div></figure>` : ""; }).join("")}</div>` : "";
+    $("#pn-table tbody").innerHTML = g ? "" : f.map(r => `<tr><td>${r.img ? `<img src="${esc(r.img)}" alt="" loading="lazy" width="96" style="border-radius:4px;display:block" onerror="this.remove()">` : ""}</td>`
       + `<td>${r.link ? `<a href="${esc(r.link)}">${esc(r.name)}</a>` : esc(r.name)}${r.maker ? `<div class="muted">${esc(r.maker)}${r.working ? "" : " · not working in MAME"}</div>` : ""}</td>`
       + `<td>${esc(r.type)}</td><td>${esc(r.platform)}</td><td class="num">${r.year ?? "?"}</td><td>${esc(r.coreName) || "–"}</td>`
       + `<td>${r.sup ? "supported" : '<span class="muted">not yet</span>'}</td></tr>`).join("");
@@ -83,10 +97,12 @@
 
   function load() {
     if (D || loading) return; loading = true;
-    fetch("data/pinedra.json").then(r => r.json()).then(d => { D = d; build(); }).catch(e => { $("#pn-intro").textContent = "Could not load the Pinedra data: " + e; });
+    Promise.all([fetch("data/pinedra.json").then(r => r.json()), fetch("data/pinedra_images.json").then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([d, im]) => { D = d; IMG = im; build(); }).catch(e => { $("#pn-intro").textContent = "Could not load the Pinedra data: " + e; });
   }
   ["#pn-q", "#pn-sup", "#pn-type", "#pn-core", "#pn-y0", "#pn-y1"].forEach(s => $(s).addEventListener("input", () => D && render()));
   $("#pn-reset").addEventListener("click", () => { $("#pn-q").value = ""; $("#pn-sup").value = "yes"; $("#pn-type").value = ""; $("#pn-core").value = ""; $("#pn-y0").value = $("#pn-y1").value = ""; D && render(); });
+  $("#pn-view").addEventListener("click", ev => { const b = ev.target.closest("button[data-view]"); if (b) { view = b.dataset.view; D && render(); } });
+  $("#pn-kind").addEventListener("click", ev => { const b = ev.target.closest("button[data-kind]"); if (b && !b.disabled) { kind = b.dataset.kind; D && render(); } });
   $("#pn-table thead").addEventListener("click", ev => { const th = ev.target.closest("th[data-sort]"); if (!th) return; sort = { k: th.dataset.sort, d: sort.k === th.dataset.sort ? -sort.d : 1 }; D && render(); });
   document.querySelector('.tabs [data-tab="pinedra"]').addEventListener("click", load);
   const check = () => { if ($("#tab-pinedra") && !$("#tab-pinedra").hidden) load(); };

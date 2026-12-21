@@ -117,8 +117,7 @@ def main():
         img = None
         if mset and mset in mame and mame[mset]["img"].get("title"):
             img = {"mame": mame[mset]["img"]}
-        elif lr:
-            img = {"url": LIBRETRO % (lr[0], urllib.parse.quote(lr[1]))}
+        # the others: docs/data/pinedra_images.json (title id -> bucket path), read by the page
         titles.append({"id": i, "name": name, "year": year, "types": types, "core": CORE_OF.get(i, "gl"),
                        "platform": PLATFORM.get(i, "PC"), "img": img,
                        "readme": f"{COLL}/tree/main/ports/{i}"})
