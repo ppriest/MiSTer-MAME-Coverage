@@ -112,6 +112,9 @@ for f in $(python3 -I -c "import json; d=json.load(open('data/images.json')); pr
 
 ## Notes
 
+- `$WORK/src/alt/{title,ingame}/<set>.png` replace the MAME images (`shots.py` applies them last): libretro-thumbnails
+  shots of NAOMI and Atomiswave games whose MAME shot is a boot logo, an error or a blank. Keep the folder when `src/`
+  is rebuilt; delete a file there once MAME's own shot is good.
 - File names hash kind and set, not content. An image that a later update replaces keeps its name and is
   overwritten in the store; the CDN serves the new one within about a minute, but a browser that cached the old
   one keeps it until its one-year cache runs out.

@@ -12,6 +12,10 @@ coverage.json (``img``), and the page builds ``<image-base>/<file>`` and never p
 Upload the files images.json names (``tools/blob_upload.mjs`` for Vercel Blob) and put the bucket's public URL in
 the ``image-base`` meta tag of ``docs/index.html``.
 
+``--src`` may also hold ``alt/title/`` and ``alt/ingame/``: images that replace the MAME ones, for games whose MAME
+shot is only a boot logo, an error or a blank screen (most NAOMI ones). They are hashed as ``"alt-<kind>/<set>"``, a
+new name, so no browser keeps the old picture from its cache.
+
 Keep IMAGE_SALT private (not in the repository): with it, the names are reproducible; without it they are not.
 Hashed names deter guessing and bulk scraping, not a determined visitor, who can still read the file names the
 page requests; add a referer rule on the bucket (e.g. Cloudflare WAF) if you want real hotlink protection.
@@ -53,9 +57,11 @@ def main() -> int:
     index: dict[str, dict[str, str]] = {}    # rebuilt from --src every run, so it names only files this run wrote
     os.makedirs(a.out, exist_ok=True)
     done = skipped = ignored = 0
-    for kind in KINDS:
-        folder = os.path.join(a.src, kind)
+    for kind, alt in [(k, alt) for alt in (False, True) for k in KINDS]:      # alt/ last: it replaces
+        folder = os.path.join(a.src, "alt", kind) if alt else os.path.join(a.src, kind)
         if not os.path.isdir(folder):
+            if alt:
+                continue
             print(f"no {kind}/ folder in {a.src}", file=sys.stderr)
             continue
         for fn in sorted(os.listdir(folder)):
@@ -66,7 +72,7 @@ def main() -> int:
             if titles is not None and key not in titles:
                 ignored += 1
                 continue
-            h = name_hash(salt, kind, key) + ext.lower()
+            h = name_hash(salt, f"alt-{kind}" if alt else kind, key) + ext.lower()
             dest = os.path.join(a.out, h)
             src = os.path.join(folder, fn)
             if not (os.path.exists(dest) and os.path.getmtime(dest) >= os.path.getmtime(src) and os.path.getsize(dest) == os.path.getsize(src)):
