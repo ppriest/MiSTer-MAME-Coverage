@@ -1,0 +1,74 @@
+{
+ "quake": {
+  "ingame": "pinedra/2ed4619a6e84f905e5606d0c.png",
+  "title": "pinedra/635e31fff4067a6480c3ea37.png"
+ },
+ "armagon": {
+  "ingame": "pinedra/c9fd6b5edc50bdead7720df0.png",
+  "title": "pinedra/291c14c87edb85751bb553df.png"
+ },
+ "dissolution": {
+  "ingame": "pinedra/a90f774a1877bb1e2bb6b426.png",
+  "title": "pinedra/e4de76b8f745ea843c6c8263.png"
+ },
+ "doom": {
+  "ingame": "pinedra/881cf99651b7d1686ac99cf8.png",
+  "title": "pinedra/4e849ce1c62376dff6271529.png"
+ },
+ "doom2": {
+  "ingame": "pinedra/a4c814f9f71f775d35b05c49.png",
+  "title": "pinedra/71c226ad99ed7b3b181fe323.png"
+ },
+ "plutonia": {
+  "ingame": "pinedra/82978bfebc97479b2bdd7582.png",
+  "title": "pinedra/95c89ba45ec3df169fd6008a.png"
+ },
+ "tnt": {
+  "ingame": "pinedra/2f38ea7492ff1eda0e1c1245.png",
+  "title": "pinedra/18fc0e15ce6e5ee2e7f0861f.png"
+ },
+ "hexen": {
+  "ingame": "pinedra/84ea2c97b2010bae20565477.png",
+  "title": "pinedra/36eaf19bfb2cae4e0929bcc9.png"
+ },
+ "deathkings": {
+  "ingame": "pinedra/15e0f1b9ebb91a2915ea330c.png",
+  "title": "pinedra/a0af8bca93a8b1eeca81e9cf.png"
+ },
+ "heretic": {
+  "ingame": "pinedra/d9f1ef4cb43a7f43405db3bc.png",
+  "title": "pinedra/fe084ddade8c84a89024ed46.png"
+ },
+ "duke3d": {
+  "ingame": "pinedra/38851aa68573c0439de0f484.png",
+  "title": "pinedra/7f9a854488db9293a03187b3.png"
+ },
+ "abuse": {
+  "ingame": "pinedra/d8d795caa65acb9fa3e60c77.gif",
+  "title": "pinedra/d36b9c65dabf7df3c2e48530.gif"
+ },
+ "tyrian": {
+  "ingame": "pinedra/95e5b7ad2c13e90a3bd4e34e.png",
+  "title": "pinedra/eca83f109f942fe686d02c50.png"
+ },
+ "mdk": {
+  "ingame": "pinedra/ab3aeedafeb9112a1bc480ff.png",
+  "title": "pinedra/ca2d3ab125ce701d150b1806.png"
+ },
+ "q2": {
+  "ingame": "pinedra/28ea99c5df0eed6f789094f1.png",
+  "title": "pinedra/4fc30d14bb7d48781cb159ca.png"
+ },
+ "q3": {
+  "ingame": "pinedra/2222dc9abe389d4ac330cb63.png",
+  "title": "pinedra/c8bd680319f8d5da1cf44fc5.png"
+ },
+ "openlara": {
+  "ingame": "pinedra/9821d5e51c65e77243c044a3.png",
+  "title": "pinedra/d7a665b3cbd839a47da0ccd2.png"
+ },
+ "cavestory": {
+  "ingame": "pinedra/114bb3a8927fd4543ed7f083.png",
+  "title": "pinedra/4bf88eccd47a3d7dfe88f4e2.png"
+ }
+}
