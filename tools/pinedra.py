@@ -55,12 +55,21 @@ INFO = {
     "cvs2": (2001, ["Arcade", "Console"], "cvs2", ("Sega_-_Dreamcast", "Capcom vs. SNK 2 - Millionaire Fighting 2001 (Japan)")),
     "ikaruga": (2001, ["Arcade"], "ikaruga", None),
     "underdefeat": (2005, ["Arcade"], "undefeat", None),
+    "th06": (2002, ["PC"], None, None),
+    "th07": (2003, ["PC"], None, None),
+    "animalcrossing": (2002, ["Console"], None, None),      # the USA GameCube disc the port needs (Japan: 2001)
+    "pilotwings64": (1996, ["Console"], None, None),
+    "darkforces": (1995, ["PC"], None, None),
+    "gigawing2": (2000, ["Arcade"], "gwing2", None),
+    "zerogunner2": (2001, ["Arcade"], "zerogu2", None),
+    "chaosfield": (2004, ["Arcade"], "cfield", None),
     "crazytaxi": (1999, ["Arcade", "Console"], "crzytaxi", ("Sega_-_Dreamcast", "Crazy Taxi (USA)")),
 }
 PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "NAOMI", "underdefeat": "NAOMI",
-            "crazytaxi": "NAOMI, Dreamcast"}
+            "crazytaxi": "NAOMI, Dreamcast", "gigawing2": "NAOMI", "zerogunner2": "NAOMI", "chaosfield": "NAOMI",
+            "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64"}
 # which core a title draws through: the GL core unless named here (ports/CORES.md, config.c CORE_FILES)
-CORE_OF = {"crazytaxi": "pvr2"}
+CORE_OF = {"crazytaxi": "pvr2", "gigawing2": "pvr2", "zerogunner2": "pvr2", "chaosfield": "pvr2"}
 DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
 
 
@@ -79,6 +88,19 @@ def games(src):
     return re.findall(r'^\s*\{ "([a-z0-9-]+)", "([^"]+)"', block, re.M)
 
 
+def guess(src, gid):
+    """What the catalogue itself says about a title that INFO does not know yet: its kind strings (config.c GAMES) give the
+    type and the platform, CORE_FILES the core. The year is not in the catalogue: it stays empty until INFO has it."""
+    block = re.search(r"static const game GAMES\[\] = \{(.*?)\n\};", src, re.S).group(1)
+    m = re.search(r'\{ "%s", "[^"]+".*?\{ ([^}]*) \}, \{ ([^}]*) \},' % re.escape(gid), block, re.S)
+    kinds = re.findall(r'"([^"]+)"', m.group(2)) if m else []
+    k = " ".join(kinds)
+    types = [t for t, w in (("Arcade", ("Arcade", "NAOMI")), ("Console", ("Dreamcast", "GameCube", "Nintendo", "N64", "PlayStation", "USA", "Japan", "Europe"))) if any(x in k for x in w)]
+    plat = ", ".join(x for x in ("NAOMI", "Dreamcast", "GameCube", "Nintendo 64", "PlayStation 2") if x.split()[0].lower() in k.lower())
+    cf = re.search(r'\{ "%s", VR2_CORE \}' % re.escape(gid), src)
+    return (None, types or ["PC"], None, None), (plat or "PC"), ("pvr2" if cf else "gl")
+
+
 def main():
     if sys.argv[1:2] == ["--if-new"]:
         have = json.load(open(OUT))["release"] if OUT.exists() else None
@@ -94,9 +116,11 @@ def main():
     coll = sys.argv[1]
     src = Path(coll, "ports/config/config.c").read_text()
     cat = [(i, n) for i, n in games(src) if i != "crazytaxi-dc"]
-    missing = [i for i, _ in cat if i not in INFO]
-    if missing:
-        sys.exit("no INFO for: %s" % ", ".join(missing))
+    guessed = {}
+    for i, _ in cat:
+        if i not in INFO:
+            guessed[i] = guess(src, i)
+            print("warning: no INFO for %s: using the catalogue (type %s, platform %s, core %s, no year); add it to INFO" % (i, guessed[i][0][1], guessed[i][1], guessed[i][2]))
 
     # titles over time: the GAMES table at each commit of config.c (the repository's history starts 2026-12-02)
     series, prev = [], None
@@ -113,16 +137,16 @@ def main():
     mame = {t["name"]: t for t in cov["titles"]}
     titles = []
     for i, name in cat:
-        year, types, mset, lr = INFO[i]
+        (year, types, mset, lr), plat, core = (INFO[i], PLATFORM.get(i, "PC"), CORE_OF.get(i, "gl")) if i in INFO else guessed[i]
         img = None
         if mset and mset in mame and mame[mset]["img"].get("title"):
             img = {"mame": mame[mset]["img"]}
         # the others: docs/data/pinedra_images.json (title id -> bucket path), read by the page
-        titles.append({"id": i, "name": name, "year": year, "types": types, "core": CORE_OF.get(i, "gl"),
-                       "platform": PLATFORM.get(i, "PC"), "img": img,
+        titles.append({"id": i, "name": name, "year": year, "types": types, "core": core,
+                       "platform": plat, "img": img,
                        "readme": f"{COLL}/tree/main/ports/{i}"})
 
-    mine = {INFO[i][2] for i, _ in cat if INFO[i][2]}
+    mine = {INFO[i][2] for i, _ in cat if i in INFO and INFO[i][2]}
     unsupported = []
     for t in cov["titles"]:
         d = DRIVERS.get(t["sourcefile"])
