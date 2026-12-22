@@ -1917,6 +1917,18 @@
   "MiSTer-devel/Arcade-TNKIII_MiSTer",
   "MiSTer-devel/Distribution_MiSTer"
  ],
+ "dist:toaplan1": [
+  "MiSTer-devel/Arcade-Toaplan1_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer"
+ ],
+ "dist:toaplan2": [
+  "MiSTer-devel/Arcade-Toaplan2_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer"
+ ],
+ "dist:toaplanv25": [
+  "MiSTer-devel/Arcade-ToaplanV25_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer"
+ ],
  "dist:toobin": [
   "MiSTer-devel/Arcade-Toobin_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
@@ -4464,6 +4476,9 @@
  ],
  "rodimus:atari68k_testbuild": [
   "RodimusFVC/Arcade-Atari68K_MiSTer"
+ ],
+ "rodimus:ballyastrocade": [
+  "RodimusFVC/Arcade-BallyAstrocade_MiSTer"
  ],
  "rodimus:ballymidwaymcr": [
   "RodimusFVC/Arcade-BallyMidwayMCR_MiSTer"

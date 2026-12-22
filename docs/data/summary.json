@@ -1,21 +1,12 @@
 {
  "meta": {
-  "generated": "2026-12-22T00:02:04+00:00",
+  "generated": "2026-12-22T12:32:23+00:00",
   "mame_version": "0289",
   "mame_build": "0.289 (mame0289)",
-  "mister_generated": "2026-12-22T00:01:56+00:00",
+  "mister_generated": "2026-12-22T12:32:07+00:00",
   "alamone_generated": "2026-12-21T10:59:54+00:00",
   "ledger_updated": "2026-12-22",
   "ledger_runs": [
-   {
-    "date": "2026-12-18",
-    "note": "alamone 2026-12-15",
-    "cores": 2,
-    "sets": 25,
-    "pairs": 87,
-    "dates_improved": 0,
-    "cores_removed": 0
-   },
    {
     "date": "2026-12-19",
     "note": "alamone 2026-12-15",
@@ -51,6 +42,15 @@
     "pairs": 1,
     "dates_improved": 0,
     "cores_removed": 0
+   },
+   {
+    "date": "2026-12-22",
+    "note": "alamone 2026-12-21",
+    "cores": 4,
+    "sets": 13,
+    "pairs": 85,
+    "dates_improved": 0,
+    "cores_removed": 0
    }
   ],
   "genre": {
@@ -59,7 +59,7 @@
    "catver": "mame2003plus: Based on CATVER.ini 0.239 / 01-Jan-22 / MAME 0.239 / http://www.progettosnaps.net/catver/ (5503 sets, 5503 used); mame2016: catver_mame2016.ini (37065 sets, 32538 used)",
    "catver_entries": 38041,
    "mad_entries": 2995,
-   "mra_entries": 5900,
+   "mra_entries": 5908,
    "unmapped": [
     {
      "raw": "not classified",
@@ -272,7 +272,7 @@
     "dirs": [
      "_Arcade"
     ],
-    "mras": 2243
+    "mras": 2315
    },
    {
     "source": "dist",
@@ -3228,7 +3228,7 @@
     "source": "ongo",
     "repo": "TheJesusFish/Slop-Core",
     "dirs": null,
-    "mras": 119
+    "mras": 88
    },
    {
     "source": "ongo",
@@ -3489,6 +3489,24 @@
     "mras": 101
    },
    {
+    "source": "dist",
+    "repo": "MiSTer-devel/Arcade-Toaplan1_MiSTer",
+    "dirs": null,
+    "mras": 33
+   },
+   {
+    "source": "dist",
+    "repo": "MiSTer-devel/Arcade-Toaplan2_MiSTer",
+    "dirs": null,
+    "mras": 12
+   },
+   {
+    "source": "dist",
+    "repo": "MiSTer-devel/Arcade-ToaplanV25_MiSTer",
+    "dirs": null,
+    "mras": 27
+   },
+   {
     "source": "repo",
     "repo": "rmonic79/Arcade-Darius_MiSTer",
     "dirs": null,
@@ -3621,6 +3639,12 @@
     "repo": "RodimusFVC/Arcade-Arabian_MiSTer",
     "dirs": null,
     "mras": 4
+   },
+   {
+    "source": "rodimus",
+    "repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+    "dirs": null,
+    "mras": 24
    },
    {
     "source": "rodimus",
@@ -4138,12 +4162,12 @@
   "counts": {
    "titles": 6828,
    "working_arcade_titles": 3725,
-   "working_arcade_titles_covered": 2760,
+   "working_arcade_titles_covered": 2762,
    "working_arcade_sets": 9981,
-   "working_arcade_sets_covered": 7407,
-   "working_arcade_titles_source": 2607,
-   "working_arcade_titles_binary_only": 153,
-   "cores": 1104,
+   "working_arcade_sets_covered": 7419,
+   "working_arcade_titles_source": 2613,
+   "working_arcade_titles_binary_only": 149,
+   "cores": 1108,
    "binary_only_cores": 473,
    "unmatched_sets": 562
   }
@@ -17200,6 +17224,91 @@
    "first_date": "2022-06-06"
   },
   {
+   "id": "dist:toaplan1",
+   "name": "Toaplan1",
+   "source": "dist",
+   "source_title": "MiSTer official distribution",
+   "channel": null,
+   "rbf": "Toaplan1.rbf",
+   "repo": "MiSTer-devel/Distribution_MiSTer",
+   "url": "https://github.com/MiSTer-devel/Distribution_MiSTer",
+   "build_date": null,
+   "status": null,
+   "reading": null,
+   "score": null,
+   "mame_drivers": [],
+   "note": null,
+   "first_recorded": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "binary_only": false,
+   "nsets": 32,
+   "ntitles": 8,
+   "first_date": "2026-12-21",
+   "drivers_loaded": [
+    "toaplan/toaplan1.cpp",
+    "toaplan/fireshrk.cpp",
+    "toaplan/rallybik.cpp"
+   ]
+  },
+  {
+   "id": "dist:toaplan2",
+   "name": "Toaplan2",
+   "source": "dist",
+   "source_title": "MiSTer official distribution",
+   "channel": null,
+   "rbf": "Toaplan2.rbf",
+   "repo": "MiSTer-devel/Distribution_MiSTer",
+   "url": "https://github.com/MiSTer-devel/Distribution_MiSTer",
+   "build_date": null,
+   "status": null,
+   "reading": null,
+   "score": null,
+   "mame_drivers": [],
+   "note": null,
+   "first_recorded": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "binary_only": false,
+   "nsets": 12,
+   "ntitles": 5,
+   "first_date": "2026-12-21",
+   "drivers_loaded": [
+    "toaplan/ghox.cpp",
+    "toaplan/pipibibi.cpp",
+    "toaplan/snowbro2.cpp",
+    "toaplan/tekipaki.cpp",
+    "toaplan/truxton2.cpp"
+   ]
+  },
+  {
+   "id": "dist:toaplanv25",
+   "name": "ToaplanV25",
+   "source": "dist",
+   "source_title": "MiSTer official distribution",
+   "channel": null,
+   "rbf": "ToaplanV25.rbf",
+   "repo": "MiSTer-devel/Distribution_MiSTer",
+   "url": "https://github.com/MiSTer-devel/Distribution_MiSTer",
+   "build_date": null,
+   "status": null,
+   "reading": null,
+   "score": null,
+   "mame_drivers": [],
+   "note": null,
+   "first_recorded": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "binary_only": false,
+   "nsets": 27,
+   "ntitles": 5,
+   "first_date": "2026-12-21",
+   "drivers_loaded": [
+    "toaplan/batsugun.cpp",
+    "toaplan/dogyuun.cpp",
+    "toaplan/fixeight.cpp",
+    "toaplan/kbash.cpp",
+    "toaplan/vfive.cpp"
+   ]
+  },
+  {
    "id": "dist:toobin",
    "name": "Toobin",
    "source": "dist",
@@ -28340,6 +28449,31 @@
    "first_date": "2026-12-01"
   },
   {
+   "id": "rodimus:ballyastrocade",
+   "name": "BallyAstrocade",
+   "source": "rodimus",
+   "source_title": "RodimusFVC",
+   "channel": null,
+   "rbf": "BallyAstrocade.rbf",
+   "repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+   "url": "https://github.com/RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+   "build_date": null,
+   "status": null,
+   "reading": null,
+   "score": null,
+   "mame_drivers": [],
+   "note": null,
+   "first_recorded": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "binary_only": false,
+   "nsets": 13,
+   "ntitles": 8,
+   "first_date": "2026-12-22",
+   "drivers_loaded": [
+    "bally/astrocde.cpp"
+   ]
+  },
+  {
    "id": "rodimus:ballymidwaymcr",
    "name": "BallyMidwayMCR",
    "source": "rodimus",
@@ -34101,11 +34235,12 @@
   {
    "sourcefile": "bally/astrocde.cpp",
    "titles": 8,
-   "covered": 6,
+   "covered": 8,
    "sets": 13,
-   "sets_covered": 6,
+   "sets_covered": 13,
    "cores": [
-    "dist:astrocade"
+    "dist:astrocade",
+    "rodimus:ballyastrocade"
    ],
    "first": "2020-03-30"
   },
@@ -42791,8 +42926,9 @@
    "titles": 1,
    "covered": 1,
    "sets": 6,
-   "sets_covered": 4,
+   "sets_covered": 5,
    "cores": [
+    "dist:toaplanv25",
     "slop:batsugun"
    ],
    "first": "2026-07-17"
@@ -42804,6 +42940,7 @@
    "sets": 6,
    "sets_covered": 4,
    "cores": [
+    "dist:toaplanv25",
     "slop:dogyuun"
    ],
    "first": "2026-07-30"
@@ -42825,6 +42962,7 @@
    "sets_covered": 8,
    "cores": [
     "coinop:vimana",
+    "dist:toaplan1",
     "va7deo:vimana"
    ],
    "first": "2022-01-27"
@@ -42836,6 +42974,7 @@
    "sets": 15,
    "sets_covered": 14,
    "cores": [
+    "dist:toaplanv25",
     "slop:fixeight"
    ],
    "first": "2026-09-02"
@@ -42847,6 +42986,7 @@
    "sets": 3,
    "sets_covered": 3,
    "cores": [
+    "dist:toaplan2",
     "slop:ghox"
    ],
    "first": "2026-09-03"
@@ -42858,6 +42998,7 @@
    "sets": 4,
    "sets_covered": 3,
    "cores": [
+    "dist:toaplanv25",
     "slop:knucklebash"
    ],
    "first": "2026-08-28"
@@ -42867,10 +43008,11 @@
    "titles": 1,
    "covered": 1,
    "sets": 6,
-   "sets_covered": 3,
+   "sets_covered": 4,
    "cores": [
     "coinop:pipibibs",
-    "coinop:tekipaki"
+    "coinop:tekipaki",
+    "dist:toaplan2"
    ],
    "first": "2022-12-25"
   },
@@ -42917,6 +43059,7 @@
    "sets_covered": 1,
    "cores": [
     "coinop:rallybike",
+    "dist:toaplan1",
     "va7deo:rallybike"
    ],
    "first": "2022-01-27"
@@ -42939,9 +43082,10 @@
    "titles": 1,
    "covered": 1,
    "sets": 5,
-   "sets_covered": 1,
+   "sets_covered": 2,
    "cores": [
-    "coinop:snowbro2"
+    "coinop:snowbro2",
+    "dist:toaplan2"
    ],
    "first": "2022-09-22"
   },
@@ -42959,9 +43103,10 @@
    "titles": 1,
    "covered": 1,
    "sets": 2,
-   "sets_covered": 1,
+   "sets_covered": 2,
    "cores": [
-    "coinop:tekipaki"
+    "coinop:tekipaki",
+    "dist:toaplan2"
    ],
    "first": "2024-05-19"
   },
@@ -42970,11 +43115,12 @@
    "titles": 6,
    "covered": 6,
    "sets": 23,
-   "sets_covered": 22,
+   "sets_covered": 23,
    "cores": [
     "coinop:demonwld",
     "coinop:vimana",
     "coinop:zerowing",
+    "dist:toaplan1",
     "va7deo:demonwld",
     "va7deo:vimana",
     "va7deo:zerowing"
@@ -42988,7 +43134,8 @@
    "sets": 1,
    "sets_covered": 1,
    "cores": [
-    "coinop:truxton2"
+    "coinop:truxton2",
+    "dist:toaplan2"
    ],
    "first": "2022-09-22"
   },
@@ -43013,6 +43160,7 @@
    "sets": 3,
    "sets_covered": 3,
    "cores": [
+    "dist:toaplanv25",
     "slop:grindstormer"
    ],
    "first": "2026-08-09"

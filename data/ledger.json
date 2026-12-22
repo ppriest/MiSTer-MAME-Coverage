@@ -4,15 +4,6 @@
 "updated": "2026-12-22",
 "runs": [
 {
-"date": "2026-11-05",
-"note": "alamone 2026-11-02",
-"cores": 1,
-"sets": 1,
-"pairs": 3,
-"dates_improved": 0,
-"cores_removed": 0
-},
-{
 "date": "2026-11-06",
 "note": "alamone 2026-11-02",
 "cores": 5,
@@ -459,6 +450,15 @@
 "cores": 0,
 "sets": 1,
 "pairs": 1,
+"dates_improved": 0,
+"cores_removed": 0
+},
+{
+"date": "2026-12-22",
+"note": "alamone 2026-12-21",
+"cores": 4,
+"sets": 13,
+"pairs": 85,
 "dates_improved": 0,
 "cores_removed": 0
 }
@@ -10719,6 +10719,60 @@
 "note": null,
 "first_recorded": "2026-10-04",
 "aliases": [],
+"last_seen": "2026-12-22"
+},
+"dist:toaplan1": {
+"id": "dist:toaplan1",
+"name": "Toaplan1",
+"source": "dist",
+"source_title": "MiSTer official distribution",
+"channel": null,
+"rbf": "Toaplan1.rbf",
+"repo": "MiSTer-devel/Distribution_MiSTer",
+"url": "https://github.com/MiSTer-devel/Distribution_MiSTer",
+"build_date": null,
+"status": null,
+"reading": null,
+"score": null,
+"mame_drivers": [],
+"note": null,
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
+"dist:toaplan2": {
+"id": "dist:toaplan2",
+"name": "Toaplan2",
+"source": "dist",
+"source_title": "MiSTer official distribution",
+"channel": null,
+"rbf": "Toaplan2.rbf",
+"repo": "MiSTer-devel/Distribution_MiSTer",
+"url": "https://github.com/MiSTer-devel/Distribution_MiSTer",
+"build_date": null,
+"status": null,
+"reading": null,
+"score": null,
+"mame_drivers": [],
+"note": null,
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
+"dist:toaplanv25": {
+"id": "dist:toaplanv25",
+"name": "ToaplanV25",
+"source": "dist",
+"source_title": "MiSTer official distribution",
+"channel": null,
+"rbf": "ToaplanV25.rbf",
+"repo": "MiSTer-devel/Distribution_MiSTer",
+"url": "https://github.com/MiSTer-devel/Distribution_MiSTer",
+"build_date": null,
+"status": null,
+"reading": null,
+"score": null,
+"mame_drivers": [],
+"note": null,
+"first_recorded": "2026-12-22",
 "last_seen": "2026-12-22"
 },
 "dist:toobin": {
@@ -24712,6 +24766,24 @@
 "rodimus:atari68k"
 ],
 "first_recorded": "2026-12-07",
+"last_seen": "2026-12-22"
+},
+"rodimus:ballyastrocade": {
+"id": "rodimus:ballyastrocade",
+"name": "BallyAstrocade",
+"source": "rodimus",
+"source_title": "RodimusFVC",
+"channel": null,
+"rbf": "BallyAstrocade.rbf",
+"repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"url": "https://github.com/RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"build_date": null,
+"status": null,
+"reading": null,
+"score": null,
+"mame_drivers": [],
+"note": null,
+"first_recorded": "2026-12-22",
 "last_seen": "2026-12-22"
 },
 "rodimus:ballymidwaymcr": {
@@ -42355,6 +42427,19 @@
 }
 },
 "batsugun": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "MiSTer-devel/Arcade-ToaplanV25_MiSTer",
+"first_path": "releases/Batsugun [MD].mra",
+"mra": "_Arcade/Batsugun [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:batsugun": {
 "core": "slop:batsugun",
 "date": "2026-07-17",
@@ -42370,6 +42455,19 @@
 }
 },
 "batsuguna": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "MiSTer-devel/Arcade-ToaplanV25_MiSTer",
+"first_path": "releases/_alternatives/_Batsugun/Batsugun (older, set 1) [MD].mra",
+"mra": "_Arcade/_alternatives/_Batsugun/Batsugun (older, set 1) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:batsugun": {
 "core": "slop:batsugun",
 "date": "2026-07-17",
@@ -42385,6 +42483,19 @@
 }
 },
 "batsugunb": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "MiSTer-devel/Arcade-ToaplanV25_MiSTer",
+"first_path": "releases/_alternatives/_Batsugun/Batsugun (Korean PCB) [MD].mra",
+"mra": "_Arcade/_alternatives/_Batsugun/Batsugun (Korean PCB) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:batsugun": {
 "core": "slop:batsugun",
 "date": "2026-07-17",
@@ -42399,7 +42510,35 @@
 "mra": "_Arcade/_Slop Cores/_alternatives/_Batsugun/Batsugun (Korean PCB).mra"
 }
 },
+"batsugunc": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "MiSTer-devel/Arcade-ToaplanV25_MiSTer",
+"first_path": "releases/_alternatives/_Batsugun/Batsugun (older, set 2) [MD].mra",
+"mra": "_Arcade/_alternatives/_Batsugun/Batsugun (older, set 2) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
 "batsugunsp": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "MiSTer-devel/Arcade-ToaplanV25_MiSTer",
+"first_path": "releases/_alternatives/_Batsugun/Batsugun (Special Version) [MD].mra",
+"mra": "_Arcade/_alternatives/_Batsugun/Batsugun (Special Version) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:batsugun": {
 "core": "slop:batsugun",
 "date": "2026-07-17",
@@ -69383,6 +69522,21 @@
 "last_seen": "2026-12-22"
 }
 },
+"demndrgn": {
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": false,
+"first_repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"first_path": "releases/Demons & Dragons.mra",
+"mra": "_Arcade/Demons & Dragons.mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
 "demoderb": {
 "repo:demoderby": {
 "core": "repo:demoderby",
@@ -69535,6 +69689,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 1).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "va7deo/demonswld",
+"first_path": "dev/mra/Demons World - Horror Story (Set 1).mra",
+"mra": "_Arcade/Demon's World - Horror Story (Set 1) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:demonwld": {
 "core": "va7deo:demonwld",
 "date": "2023-05-11",
@@ -69562,6 +69729,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 2).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/demonswld",
+"first_path": "releases/_alternatives/_Demon's World/Demons World - Horror Story (Set 2).mra",
+"mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 2) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:demonwld": {
 "core": "va7deo:demonwld",
@@ -69591,6 +69771,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Demon's World - Horror Story (Set 3).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/demonswld",
+"first_path": "dev/mra/_alternatives/_Demon's World/Demons World - Horror Story (Set 3).mra",
+"mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 3) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:demonwld": {
 "core": "va7deo:demonwld",
 "date": "2023-05-11",
@@ -69618,6 +69811,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 4).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/demonswld",
+"first_path": "dev/mra/_alternatives/_Demon's World/Demons World - Horror Story (Set 4).mra",
+"mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 4) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:demonwld": {
 "core": "va7deo:demonwld",
@@ -69647,6 +69853,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 5).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/demonswld",
+"first_path": "dev/mra/_alternatives/_Demon's World/Demons World - Horror Story (Set 5).mra",
+"mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 5) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:demonwld": {
 "core": "va7deo:demonwld",
 "date": "2023-05-11",
@@ -69674,6 +69893,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 6).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/demonswld",
+"first_path": "releases/_alternatives/_Demon's World/Demon's World - Horror Story (Set 6).mra",
+"mra": "_Arcade/_alternatives/_Demon's World/Demon's World - Horror Story (Set 6) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "denjinmk": {
@@ -73837,6 +74069,19 @@
 }
 },
 "dogyuun": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "TheJesusFish/Arcade-Dogyuun_MiSTer",
+"first_path": "releases/Dogyuun.mra",
+"mra": "_Arcade/Dogyuun [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:dogyuun": {
 "core": "slop:dogyuun",
 "date": "2026-07-30",
@@ -73852,6 +74097,19 @@
 }
 },
 "dogyuuna": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-Dogyuun_MiSTer",
+"first_path": "releases/alternatives/Dogyuun (older set).mra",
+"mra": "_Arcade/_alternatives/_Dogyuun/Dogyuun (older set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:dogyuun": {
 "core": "slop:dogyuun",
 "date": "2026-07-30",
@@ -73867,6 +74125,19 @@
 }
 },
 "dogyuunb": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-Dogyuun_MiSTer",
+"first_path": "releases/alternatives/Dogyuun (oldest set).mra",
+"mra": "_Arcade/_alternatives/_Dogyuun/Dogyuun (oldest set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:dogyuun": {
 "core": "slop:dogyuun",
 "date": "2026-07-30",
@@ -77420,6 +77691,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Extra Bases.mra"
+},
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": false,
+"first_repo": "MiSTer-devel/Arcade-Astrocade_MiSTer",
+"first_path": "releases/Extra Bases.mra",
+"mra": "_Arcade/Extra Bases.mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "ecofghtr": {
@@ -83738,6 +84022,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Fire Shark/Fire Shark.mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/Fire Shark.mra",
+"mra": "_Arcade/Fire Shark [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:vimana": {
 "core": "va7deo:vimana",
 "date": "2022-01-27",
@@ -83765,6 +84062,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Fire Shark/Fire Shark (Earlier).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Fire Shark/Fire Shark (earlier).mra",
+"mra": "_Arcade/_alternatives/_Fire Shark/Fire Shark (Earlier) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:vimana": {
 "core": "va7deo:vimana",
@@ -83794,6 +84104,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Fire Shark/Fire Shark (Korea, Set 1, Easier).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Fire Shark/Fire Shark (Korea, set 1, easier).mra",
+"mra": "_Arcade/_alternatives/_Fire Shark/Fire Shark (Korea, Set 1, Easier) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:vimana": {
 "core": "va7deo:vimana",
 "date": "2022-01-27",
@@ -83821,6 +84144,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Fire Shark/Fire Shark (Korea, Set 2, Harder).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Fire Shark/Fire Shark (Korea, set 2, harder).mra",
+"mra": "_Arcade/_alternatives/_Fire Shark/Fire Shark (Korea, Set 2, Harder) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:vimana": {
 "core": "va7deo:vimana",
@@ -84089,6 +84425,19 @@
 }
 },
 "fixeight": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/FixEight.mra",
+"mra": "_Arcade/FixEight [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84104,6 +84453,19 @@
 }
 },
 "fixeighta": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Southeast Asia).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Southeast Asia) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84119,6 +84481,19 @@
 }
 },
 "fixeightat": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Southeast Asia, Taito license).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Southeast Asia, Taito license) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84134,6 +84509,19 @@
 }
 },
 "fixeighth": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Hong Kong).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Hong Kong) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84149,6 +84537,19 @@
 }
 },
 "fixeightht": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Hong Kong, Taito license).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Hong Kong, Taito license) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84164,6 +84565,19 @@
 }
 },
 "fixeightj": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight - Jigoku no Eiyuu Densetsu (Japan).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Japan) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84179,6 +84593,19 @@
 }
 },
 "fixeightjt": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight - Jigoku no Eiyuu Densetsu (Japan, Taito license).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Japan, Taito license) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84194,6 +84621,19 @@
 }
 },
 "fixeightk": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Korea).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Korea) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84209,6 +84649,19 @@
 }
 },
 "fixeightkt": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Korea, Taito license).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Korea, Taito license) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84224,6 +84677,19 @@
 }
 },
 "fixeightt": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Europe, Taito license).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Europe, Taito license) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84239,6 +84705,19 @@
 }
 },
 "fixeighttw": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Taiwan).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Taiwan) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84254,6 +84733,19 @@
 }
 },
 "fixeighttwt": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (Taiwan, Taito license).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (Taiwan, Taito license) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84269,6 +84761,19 @@
 }
 },
 "fixeightu": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (USA).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (USA) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -84284,6 +84789,19 @@
 }
 },
 "fixeightut": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-FixEight_MiSTer",
+"first_path": "releases/alternatives/FixEight (USA, Taito license).mra",
+"mra": "_Arcade/_alternatives/_FixEight/FixEight (USA, Taito license) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:fixeight": {
 "core": "slop:fixeight",
 "date": "2026-09-02",
@@ -95048,6 +95566,19 @@
 }
 },
 "ghox": {
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "TheJesusFish/Arcade-Ghox_MiSTer",
+"first_path": "releases/Ghox.mra",
+"mra": "_Arcade/Ghox (spinner) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:ghox": {
 "core": "slop:ghox",
 "date": "2026-09-03",
@@ -95063,6 +95594,19 @@
 }
 },
 "ghoxj": {
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-Ghox_MiSTer",
+"first_path": "releases/Ghox (Joystick).mra",
+"mra": "_Arcade/_alternatives/_Ghox/Ghox (joystick) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:ghox": {
 "core": "slop:ghox",
 "date": "2026-09-03",
@@ -95078,6 +95622,19 @@
 }
 },
 "ghoxjo": {
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-Ghox_MiSTer",
+"first_path": "releases/Ghox (Joystick, Older).mra",
+"mra": "_Arcade/_alternatives/_Ghox/Ghox (joystick, older) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:ghox": {
 "core": "slop:ghox",
 "date": "2026-09-03",
@@ -97121,6 +97678,79 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Gorf.mra"
+},
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": false,
+"first_repo": "MiSTer-devel/MRA-Alternatives_MiSTer",
+"first_path": "_alternatives/_Gorf/Gorf (Program 1).mra",
+"mra": "_Arcade/Gorf.mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
+"gorfirec": {
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": true,
+"first_repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"first_path": "releases/_alternatives/_Gorf/Gorf (Spain, Irecsa License).mra",
+"mra": "_Arcade/Gorf (Spain, Irecsa License).mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
+"gorfpgm1": {
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": true,
+"first_repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"first_path": "releases/_alternatives/_Gorf/Gorf (Program 1).mra",
+"mra": "_Arcade/Gorf (Program 1).mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
+"gorfpgm1f": {
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": true,
+"first_repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"first_path": "releases/_alternatives/_Gorf/Gorf (Program 1, With French Language ROM).mra",
+"mra": "_Arcade/Gorf (Program 1, With French Language ROM).mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
+"gorfpgm1g": {
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": true,
+"first_repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"first_path": "releases/_alternatives/_Gorf/Gorf (Program 1, With German Language ROM).mra",
+"mra": "_Arcade/Gorf (Program 1, With German Language ROM).mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "gorkans": {
@@ -98148,6 +98778,19 @@
 }
 },
 "grindstm": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "TheJesusFish/Arcade-GrindStormer_MiSTer",
+"first_path": "releases/Grind Stormer.mra",
+"mra": "_Arcade/Grind Stormer [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:grindstormer": {
 "core": "slop:grindstormer",
 "date": "2026-08-09",
@@ -98163,6 +98806,19 @@
 }
 },
 "grindstma": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-GrindStormer_MiSTer",
+"first_path": "releases/_alternatives/_Grind Stormer/Grind Stormer (older set).mra",
+"mra": "_Arcade/_alternatives/_Grind Stormer/Grind Stormer (older set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:grindstormer": {
 "core": "slop:grindstormer",
 "date": "2026-08-09",
@@ -103857,6 +104513,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Hellfire (2P Set).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/Hellfire (2P set).mra",
+"mra": "_Arcade/Hellfire (2P Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
 "date": "2022-01-27",
@@ -103884,6 +104553,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Hellfire/Hellfire (1P Set).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Hellfire/Hellfire (1P set).mra",
+"mra": "_Arcade/_alternatives/_Hellfire/Hellfire (1P Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
@@ -103913,6 +104595,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Hellfire/Hellfire (1P Set, Older).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Hellfire/Hellfire (1P set, older).mra",
+"mra": "_Arcade/_alternatives/_Hellfire/Hellfire (1P Set, Older) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
 "date": "2022-01-27",
@@ -103940,6 +104635,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Hellfire/Hellfire (2P Set, Older).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Hellfire/Hellfire (2P set, older).mra",
+"mra": "_Arcade/_alternatives/_Hellfire/Hellfire (2P Set, Older) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
@@ -115257,6 +115965,19 @@
 }
 },
 "kbash": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "TheJesusFish/Arcade-KnuckleBash_MiSTer",
+"first_path": "releases/Knuckle Bash.mra",
+"mra": "_Arcade/Knuckle Bash [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:knucklebash": {
 "core": "slop:knucklebash",
 "date": "2026-08-28",
@@ -115272,6 +115993,19 @@
 }
 },
 "kbashk": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-KnuckleBash_MiSTer",
+"first_path": "releases/alternatives/Knuckle Bash (Korean PCB).mra",
+"mra": "_Arcade/_alternatives/_Knuckle Bash/Knuckle Bash (Korean PCB) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:knucklebash": {
 "core": "slop:knucklebash",
 "date": "2026-08-28",
@@ -150845,6 +151579,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Out Zone.mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/Out Zone.mra",
+"mra": "_Arcade/Out Zone [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
 "date": "2022-01-27",
@@ -150887,6 +151634,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Old Set).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Out Zone/Out Zone (old set).mra",
+"mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Old Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
@@ -150931,6 +151691,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Older set).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Out Zone/Out Zone (older set).mra",
+"mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Older Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
 "date": "2022-01-27",
@@ -150960,6 +151733,21 @@
 "mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Older set) (Visibility Mod) [v1.0].mra"
 }
 },
+"outzonec": {
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Out Zone/Out Zone (oldest set).mra",
+"mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Oldest Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
 "outzonecv": {
 "coinop:zerowing": {
 "core": "coinop:zerowing",
@@ -150973,6 +151761,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Zero Wing TP-015 PCB Conversion).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "releases/Out Zone (Zero Wing TP-015 PCB conversion).mra",
+"mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Zero Wing TP-015 PCB Conversion) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
@@ -151016,6 +151817,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Harder).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Out Zone/Out Zone (harder).mra",
+"mra": "_Arcade/_alternatives/_Out Zone/Out Zone (Harder) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
@@ -159192,6 +160006,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 1).mra"
+},
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "zakk4223/Distribution-MiSTerFPGA",
+"first_path": "_Arcade/Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 1).mra",
+"mra": "_Arcade/Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 1) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "pipibibsa": {
@@ -159207,6 +160034,34 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Pipi & Bibis/Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 2).mra"
+},
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "zakk4223/Distribution-MiSTerFPGA",
+"first_path": "_Arcade/_alternatives/_Pipi & Bibis/Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 2).mra",
+"mra": "_Arcade/_alternatives/_Pipi & Bibis/Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 2) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
+"pipibibsp": {
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "MiSTer-devel/Arcade-Toaplan2_MiSTer",
+"first_path": "releases/_alternatives/_Pipi & Bibis/Pipi & Bibis - Whoopee!! (prototype) [MD].mra",
+"mra": "_Arcade/_alternatives/_Pipi & Bibis/Pipi & Bibis - Whoopee!! (prototype) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "piranha": {
@@ -164567,6 +165422,21 @@
 "mra": "_Arcade/_Meatcores/_TaitoF3/_alternative/_Top Ranking Stars/Prime Time Fighter (Ver 2.1A 1993-05-21) (Old Version).mra",
 "first_recorded": "2026-11-05",
 "last_seen": "2026-11-08"
+}
+},
+"profpac": {
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": false,
+"first_repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"first_path": "releases/Professor Pac-Man.mra",
+"mra": "_Arcade/Professor Pac-Man.mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "progear": {
@@ -171261,6 +172131,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Rally Bike - Dash Yarou.mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/Rally Bike - Dash Yarou.mra",
+"mra": "_Arcade/Rally Bike - Dash Yarou [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:rallybike": {
 "core": "va7deo:rallybike",
 "date": "2022-01-27",
@@ -176873,6 +177756,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/The Adventures of Robby Roto!.mra"
+},
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": false,
+"first_repo": "MiSTer-devel/Arcade-Astrocade_MiSTer",
+"first_path": "releases/The Adventures of Robby Roto!.mra",
+"mra": "_Arcade/The Adventures Of Robby Roto!.mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "roboarmy": {
@@ -180885,6 +181781,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Fire Shark/Same! Same! Same! (1P Set).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Fire Shark/Same! Same! Same! (1P set).mra",
+"mra": "_Arcade/_alternatives/_Fire Shark/Same! Same! Same! (1P Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:vimana": {
 "core": "va7deo:vimana",
 "date": "2022-01-27",
@@ -180912,6 +181821,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Same! Same! Same! (2P Set).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Fire Shark/Same! Same! Same! (2P set).mra",
+"mra": "_Arcade/_alternatives/_Fire Shark/Same! Same! Same! (2P Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:vimana": {
 "core": "va7deo:vimana",
@@ -180941,6 +181863,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Fire Shark/Jiao! Jiao! Jiao! (Hong Kong, 2P set).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Fire Shark/Jiao! Jiao! Jiao! (China, 2P set).mra",
+"mra": "_Arcade/_alternatives/_Fire Shark/Jiao! Jiao! Jiao! (Hong Kong, 2P set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:vimana": {
 "core": "va7deo:vimana",
 "date": "2022-01-27",
@@ -180968,6 +181903,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Fire Shark/Same! Same! Same! (1P Set, New Ver.).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/vimana",
+"first_path": "releases/_alternatives/_Fire Shark/Same! Same! Same! (1P Set, New Ver.).mra",
+"mra": "_Arcade/_alternatives/_Fire Shark/Same! Same! Same! (1P Set, New Ver.) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:vimana": {
 "core": "va7deo:vimana",
@@ -185038,6 +185986,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Sea Wolf II.mra"
+},
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": false,
+"first_repo": "MiSTer-devel/Arcade-Astrocade_MiSTer",
+"first_path": "releases/Sea Wolf II.mra",
+"mra": "_Arcade/Sea Wolf II.mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "seawolfa": {
@@ -196944,6 +197905,34 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Snow Bros. 2 - With New Elves - Otenki Paradise (Hanafram).mra"
+},
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "zakk4223/Distribution-MiSTerFPGA",
+"first_path": "_Arcade/Snow Bros. 2 - With New Elves - Otenki Paradise (Hanafram).mra",
+"mra": "_Arcade/Snow Bros. 2 - With New Elves - Otenki Paradise (Hanafram) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
+"snowbro2ny": {
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "MiSTer-devel/Arcade-Toaplan2_MiSTer",
+"first_path": "releases/_alternatives/_Snow Bros. 2/Snow Bros. 2 - With New Elves - Otenki Paradise (Nyanko) [MD].mra",
+"mra": "_Arcade/_alternatives/_Snow Bros. 2/Snow Bros. 2 - With New Elves - Otenki Paradise (Nyanko) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "snowbros": {
@@ -200075,6 +201064,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Space Zap.mra"
+},
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": false,
+"first_repo": "MiSTer-devel/Arcade-Astrocade_MiSTer",
+"first_path": "releases/Space Zap.mra",
+"mra": "_Arcade/Space Zap.mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "spacfury": {
@@ -213890,6 +214892,34 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Teki Paki.mra"
+},
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "Coin-OpCollection/Distribution-MiSTerFPGA",
+"first_path": "_Arcade/Teki Paki.mra",
+"mra": "_Arcade/Teki Paki [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
+"tekipakit": {
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": true,
+"alt": true,
+"first_repo": "MiSTer-devel/Arcade-Toaplan2_MiSTer",
+"first_path": "releases/_alternatives/_Teki Paki/Teki Paki (location test) [MD].mra",
+"mra": "_Arcade/_alternatives/_Teki Paki/Teki Paki (location test) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "tekken": {
@@ -223738,6 +224768,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Truxton - Tatsujin.mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/Truxton - Tatsujin.mra",
+"mra": "_Arcade/Truxton - Tatsujin [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
 "date": "2022-01-27",
@@ -223765,6 +224808,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Truxton II - Tatsujin Oh.mra"
+},
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "zakk4223/Distribution-MiSTerFPGA",
+"first_path": "_Arcade/Truxton II - Tatsujin Oh.mra",
+"mra": "_Arcade/Truxton II - Tatsujin Oh [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "truxton2n": {
@@ -229138,6 +230194,19 @@
 }
 },
 "vfive": {
+"dist:toaplanv25": {
+"core": "dist:toaplanv25",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "TheJesusFish/Arcade-GrindStormer_MiSTer",
+"first_path": "releases/_alternatives/_Grind Stormer/V-Five (Japan).mra",
+"mra": "_Arcade/_alternatives/_Grind Stormer/V-Five [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "slop:grindstormer": {
 "core": "slop:grindstormer",
 "date": "2026-08-09",
@@ -230147,6 +231216,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Vimana/Vimana (World, Set 1).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/Vimana (World, set 1).mra",
+"mra": "_Arcade/Vimana (World, Set 1) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:vimana": {
 "core": "va7deo:vimana",
 "date": "2022-01-27",
@@ -230175,6 +231257,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Vimana (Japan).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Vimana/Vimana (Japan).mra",
+"mra": "_Arcade/_alternatives/_Vimana/Vimana (Japan) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:vimana": {
 "core": "va7deo:vimana",
 "date": "2022-01-27",
@@ -230202,6 +231297,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Vimana/Vimana (World, Set 2).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "dev/_Vimana/Vimana (World, set 2).mra",
+"mra": "_Arcade/_alternatives/_Vimana/Vimana (World, Set 2) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:vimana": {
 "core": "va7deo:vimana",
@@ -236215,6 +237323,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Pipi & Bibis/Pipi & Bibis - Whoopee!! (Teki Paki hardware).mra"
+},
+"dist:toaplan2": {
+"core": "dist:toaplan2",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "Coin-OpCollection/Distribution-MiSTerFPGA",
+"first_path": "_Arcade/_alternatives/_Pipi & Bibis/Pipi & Bibis - Whoopee!! (Teki Paki hardware).mra",
+"mra": "_Arcade/_alternatives/_Pipi & Bibis/Pipi & Bibis - Whoopee!! (Teki Paki hardware) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "whp": {
@@ -237680,6 +238801,34 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Wizard of Wor.mra"
+},
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": false,
+"first_repo": "MiSTer-devel/Arcade-Astrocade_MiSTer",
+"first_path": "releases/Wizard of Wor.mra",
+"mra": "_Arcade/Wizard Of Wor.mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+}
+},
+"wowg": {
+"rodimus:ballyastrocade": {
+"core": "rodimus:ballyastrocade",
+"date": "2026-12-22",
+"date_quality": "git",
+"via": "rodimus",
+"wip": false,
+"alt": true,
+"first_repo": "RodimusFVC/Arcade-BallyAstrocade_MiSTer",
+"first_path": "releases/_alternatives/_Wizard Of Wor/Wizard Of Wor (With German Language ROM).mra",
+"mra": "_Arcade/Wizard Of Wor (With German Language ROM).mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 }
 },
 "wownfant": {
@@ -242979,6 +244128,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/Zero Wing (2P Set).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": false,
+"first_repo": "va7deo/zerowing",
+"first_path": "releases/zerowing.mra",
+"mra": "_Arcade/Zero Wing (2P Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
 "date": "2022-01-21",
@@ -243007,6 +244169,19 @@
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Zero Wing/Zero Wing (1P Set).mra"
 },
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "releases/_alternatives/Zero Wing (1P set).mra",
+"mra": "_Arcade/_alternatives/_Zero Wing/Zero Wing (1P Set) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
+},
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
 "date": "2022-01-26",
@@ -243034,6 +244209,19 @@
 "first_recorded": "2026-10-04",
 "last_seen": "2026-12-22",
 "mra": "_Arcade/_alternatives/_Zero Wing/Zero Wing (2P Set, Williams License).mra"
+},
+"dist:toaplan1": {
+"core": "dist:toaplan1",
+"date": "2026-12-21",
+"date_quality": "git",
+"via": "dist",
+"wip": false,
+"alt": true,
+"first_repo": "va7deo/zerowing",
+"first_path": "releases/_alternatives/Zero Wing (2P set, Williams license).mra",
+"mra": "_Arcade/_alternatives/_Zero Wing/Zero Wing (2P Set, Williams License) [MD].mra",
+"first_recorded": "2026-12-22",
+"last_seen": "2026-12-22"
 },
 "va7deo:zerowing": {
 "core": "va7deo:zerowing",
@@ -245046,19 +246234,26 @@
 },
 "batsugun": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "batsuguna": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "batsugunb": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
+},
+"batsugunc": {
+"dist": "Shoot'em up"
 },
 "batsugunsp": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "battles2": {
 "dist": "Shooter - Vertical",
@@ -248143,6 +249338,9 @@
 "defndjeu": {
 "zakk": "Space / Defender"
 },
+"demndrgn": {
+"rodimus": "Shooter"
+},
 "demoderb": {
 "rodimus": "Driving"
 },
@@ -248664,15 +249862,18 @@
 },
 "dogyuun": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "dogyuuna": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "dogyuunb": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "dogyuunt": {
 "slop": "Shoot'em up",
@@ -249062,7 +250263,8 @@
 "rmcores": "Action"
 },
 "ebases": {
-"dist": "Sports"
+"dist": "Sports",
+"rodimus": "Sports"
 },
 "ecofghtr": {
 "coinop": "Shooter"
@@ -249816,59 +251018,73 @@
 },
 "fixeight": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeighta": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightat": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeighth": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightht": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightj": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightjt": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightk": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightkt": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightt": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeighttw": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeighttwt": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightu": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "fixeightut": {
 "slop": "Run and gun",
-"ongo": "Run and gun"
+"ongo": "Run and gun",
+"dist": "Run and gun"
 },
 "flamegun": {
 "ongo": "Action",
@@ -251059,7 +252275,20 @@
 "rodimus": "Platform"
 },
 "gorf": {
-"dist": "Shooter - Gallery"
+"dist": "Shooter - Gallery",
+"rodimus": "Shooter"
+},
+"gorfirec": {
+"rodimus": "Shooter"
+},
+"gorfpgm1": {
+"rodimus": "Shooter"
+},
+"gorfpgm1f": {
+"rodimus": "Shooter"
+},
+"gorfpgm1g": {
+"rodimus": "Shooter"
 },
 "gorkans": {
 "dist": "Maze",
@@ -251195,11 +252424,13 @@
 },
 "grindstm": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "grindstma": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "grmatch": {
 "gm0rk": "Sports / Wrestling",
@@ -253050,11 +254281,13 @@
 },
 "kbash": {
 "slop": "Beat 'em up",
-"ongo": "Beat 'em up"
+"ongo": "Beat 'em up",
+"dist": "Beat 'em up"
 },
 "kbashk": {
 "slop": "Beat 'em up",
-"ongo": "Beat 'em up"
+"ongo": "Beat 'em up",
+"dist": "Beat 'em up"
 },
 "kbashp": {
 "slop": "Beat 'em up",
@@ -258104,6 +259337,9 @@
 "meat": "Fighting",
 "xela": "Fighting"
 },
+"profpac": {
+"rodimus": "Puzzle"
+},
 "progear": {
 "coinop": "Shooter"
 },
@@ -259489,7 +260725,8 @@
 "rodimus": "Maze"
 },
 "robby": {
-"dist": "Maze"
+"dist": "Maze",
+"rodimus": "Maze"
 },
 "robocop2": {
 "coinop": "Run &amp; Gun"
@@ -260370,7 +261607,8 @@
 "rodimus": "Shooter"
 },
 "seawolf2": {
-"dist": "Shooter - Gallery"
+"dist": "Shooter - Gallery",
+"rodimus": "Shooter"
 },
 "seawolfa": {
 "repo": "Shooter",
@@ -261970,7 +263208,8 @@
 "rodimus": "Shooter"
 },
 "spacezap": {
-"dist": "Shooter - Multidirectional"
+"dist": "Shooter - Multidirectional",
+"rodimus": "Shooter"
 },
 "spacfury": {
 "dist": "Shooter",
@@ -264919,7 +266158,8 @@
 },
 "vfive": {
 "slop": "Shoot'em up",
-"ongo": "Shoot'em up"
+"ongo": "Shoot'em up",
+"dist": "Shoot'em up"
 },
 "vformula": {
 "ongo": "Driving",
@@ -265778,7 +267018,11 @@
 "repo": "Shooter"
 },
 "wow": {
-"dist": "Shooter - Multidirectional"
+"dist": "Shooter - Multidirectional",
+"rodimus": "Maze / Shooter"
+},
+"wowg": {
+"rodimus": "Maze / Shooter"
 },
 "wownfant": {
 "bazset": "Puzzle / Adult",
