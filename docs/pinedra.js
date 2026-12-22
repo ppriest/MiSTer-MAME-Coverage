@@ -28,7 +28,7 @@
     $("#pn-tiles").innerHTML = [
       [sup.length, "titles in the collection", `release ${D.release}`],
       [D.cores.length, "cores", D.cores.filter(c => sup.some(r => r.core === c.id)).length + " in use"],
-      [types("PC"), "PC titles", ""], [types("Console"), "Console titles", "Dreamcast"], [types("Arcade"), "Arcade titles", "NAOMI"],
+      [types("PC"), "PC titles", ""], [types("Console"), "Console titles", "Dreamcast, GameCube, N64"], [types("Arcade"), "Arcade titles", "NAOMI"],
       [D.unsupported.length, "arcade titles not supported yet", "Atomiswave, NAOMI, System SP"],
     ].map(([v, l, s]) => `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div><div class="s">${s}</div></div>`).join("");
     $("#pn-note").innerHTML = `Screenshots: arcade titles from MAME's snap packs (the same images as the Titles tab), the rest from our own copies (originally from <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> and other sources) in the image bucket; a title without one shows a blank square. Release years are of the original game. “Not supported yet” lists every Atomiswave, NAOMI and System SP title in MAME ${esc(D.mame_version)} apart from the ones Pinedra has.`;

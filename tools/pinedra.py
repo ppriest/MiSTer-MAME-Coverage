@@ -55,12 +55,21 @@ INFO = {
     "cvs2": (2001, ["Arcade", "Console"], "cvs2", ("Sega_-_Dreamcast", "Capcom vs. SNK 2 - Millionaire Fighting 2001 (Japan)")),
     "ikaruga": (2001, ["Arcade"], "ikaruga", None),
     "underdefeat": (2005, ["Arcade"], "undefeat", None),
+    "th06": (2002, ["PC"], None, None),
+    "th07": (2003, ["PC"], None, None),
+    "animalcrossing": (2002, ["Console"], None, None),      # the USA GameCube disc the port needs (Japan: 2001)
+    "pilotwings64": (1996, ["Console"], None, None),
+    "darkforces": (1995, ["PC"], None, None),
+    "gigawing2": (2000, ["Arcade"], "gwing2", None),
+    "zerogunner2": (2001, ["Arcade"], "zerogu2", None),
+    "chaosfield": (2004, ["Arcade"], "cfield", None),
     "crazytaxi": (1999, ["Arcade", "Console"], "crzytaxi", ("Sega_-_Dreamcast", "Crazy Taxi (USA)")),
 }
 PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "NAOMI", "underdefeat": "NAOMI",
-            "crazytaxi": "NAOMI, Dreamcast"}
+            "crazytaxi": "NAOMI, Dreamcast", "gigawing2": "NAOMI", "zerogunner2": "NAOMI", "chaosfield": "NAOMI",
+            "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64"}
 # which core a title draws through: the GL core unless named here (ports/CORES.md, config.c CORE_FILES)
-CORE_OF = {"crazytaxi": "pvr2"}
+CORE_OF = {"crazytaxi": "pvr2", "gigawing2": "pvr2", "zerogunner2": "pvr2", "chaosfield": "pvr2"}
 DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
 
 
