@@ -5,7 +5,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const base = (($('meta[name="image-base"]') || {}).content || "").replace(/\/+$/, "");
-  let D = null, IMG = {}, rows = [], loading = false, sort = { k: "name", d: 1 }, view = "list", kind = "ingame";
+  let D = null, IMG = {}, rows = [], loading = false, sort = { k: "name", d: 1 }, view = "gallery", kind = "ingame";
 
   // arcade titles: MAME's snap (hash in the title's img.mame, same files as the Titles tab); the others: data/pinedra_images.json, by title id,
   // whose paths ("pinedra/<hash>.png") are below the same image base
