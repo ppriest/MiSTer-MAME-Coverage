@@ -70,5 +70,25 @@
  "cavestory": {
   "ingame": "pinedra/114bb3a8927fd4543ed7f083.png",
   "title": "pinedra/4bf88eccd47a3d7dfe88f4e2.png"
+ },
+ "animalcrossing": {
+  "ingame": "pinedra/92bfc5ad477aff040e22c576.png",
+  "title": "pinedra/1513467456ec942d9db0e973.png"
+ },
+ "darkforces": {
+  "ingame": "pinedra/96f44f0a348ce5d90bf17245.png",
+  "title": "pinedra/2cf32a4121275df48a424423.png"
+ },
+ "pilotwings64": {
+  "ingame": "pinedra/db5dbcf17052f865d51310e1.png",
+  "title": "pinedra/156e6845cb16964d7c2fcbd7.png"
+ },
+ "th06": {
+  "ingame": "pinedra/cda1a6060fbe7a6971af7c80.jpg",
+  "title": "pinedra/48619a5d1330e3a6541e2ee7.jpg"
+ },
+ "th07": {
+  "ingame": "pinedra/e6871fee4d15082adf4bc2d3.jpg",
+  "title": "pinedra/5805e10766b7e45b616f186b.jpg"
  }
 }
