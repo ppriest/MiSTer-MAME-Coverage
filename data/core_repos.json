@@ -3918,6 +3918,8 @@
   "KrishRVH/faithful-breakout-rust"
  ],
  "repo:cinecolor": [
+  "MiSTer-devel/Arcade-CinematronicsColor_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer",
   "Videodr0me/Arcade-CinematronicsColor_MiSTer"
  ],
  "repo:cinematronics": [
@@ -4574,6 +4576,9 @@
  ],
  "rodimus:nintendovs_testbuild": [
   "RodimusFVC/Arcade-NintendoVS_MiSTer"
+ ],
+ "rodimus:pacificnovelty": [
+  "RodimusFVC/Arcade-PacificNovelty_MiSTer"
  ],
  "rodimus:punchout": [
   "RodimusFVC/Arcade-PunchOut_MiSTer"
