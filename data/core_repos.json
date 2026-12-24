@@ -3235,6 +3235,9 @@
  "ongo:dfjail": [
   "meathax/meatcores"
  ],
+ "ongo:diverboy": [
+  "bazset/MiSTer_BAZSET"
+ ],
  "ongo:djmain": [
   "OngoGablogian/MiSTer_Ongo",
   "kyledlester/Konami_Bemani_DJ-Main_MiSTer_FPGA"
@@ -4515,6 +4518,9 @@
  "rodimus:galaga": [
   "RodimusFVC/Arcade-Galaga_MiSTer"
  ],
+ "rodimus:gameplan": [
+  "RodimusFVC/Arcade-GamePlan_MiSTer"
+ ],
  "rodimus:gottlieb_testbuild": [
   "RodimusFVC/Arcade-Gottlieb_MiSTer"
  ],
@@ -4635,11 +4641,20 @@
  "rodimus:technos6502_testbuild": [
   "RodimusFVC/Arcade-Technos6502_MiSTer"
  ],
+ "rodimus:technos6809": [
+  "RodimusFVC/Arcade-Technos6809_MiSTer"
+ ],
+ "rodimus:technos68k": [
+  "RodimusFVC/Arcade-Technos68K_MiSTer"
+ ],
  "rodimus:tehkanz80": [
   "RodimusFVC/Arcade-TehkanZ80_MiSTer"
  ],
  "rodimus:tehkanz80_testbuild": [
   "RodimusFVC/Arcade-TehkanZ80_MiSTer"
+ ],
+ "rodimus:toaplanz80": [
+  "RodimusFVC/Arcade-ToaplanZ80_MiSTer"
  ],
  "rodimus:universal_testbuild": [
   "RodimusFVC/Arcade-Universal_MiSTer"
