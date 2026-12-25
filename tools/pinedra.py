@@ -70,6 +70,8 @@ INFO = {
     "maldita": (2012, ["PC"], None, None),
     "crazytaxi": (1999, ["Arcade", "Console"], "crzytaxi", ("Sega_-_Dreamcast", "Crazy Taxi (USA)")),
 }
+# names shown instead of the catalogue's
+NAME = {"kofneowave": "King of Fighters: Neowave"}
 PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "NAOMI", "underdefeat": "NAOMI",
             "crazytaxi": "NAOMI, Dreamcast", "gigawing2": "NAOMI", "zerogunner2": "NAOMI", "chaosfield": "NAOMI",
             "kofneowave": "Atomiswave", "borderdown": "NAOMI", "virtuatennis2": "NAOMI", "powerstone2": "Dreamcast",
@@ -149,7 +151,7 @@ def main():
         if mset and mset in mame and mame[mset]["img"].get("title"):
             img = {"mame": mame[mset]["img"]}
         # the others: docs/data/pinedra_images.json (title id -> bucket path), read by the page
-        titles.append({"id": i, "name": name, "year": year, "types": types, "core": core,
+        titles.append({"id": i, "name": NAME.get(i, name), "year": year, "types": types, "core": core,
                        "platform": plat, "img": img,
                        "readme": f"{COLL}/tree/main/ports/{i}"})
 
