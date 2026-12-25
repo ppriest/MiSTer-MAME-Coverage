@@ -31,7 +31,7 @@
       [types("PC"), "PC titles", ""], [types("Console"), "Console titles", "Dreamcast, GameCube, N64"], [types("Arcade"), "Arcade titles", "NAOMI"],
       [D.unsupported.length, "arcade titles not supported yet", "Atomiswave, NAOMI, System SP"],
     ].map(([v, l, s]) => `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div><div class="s">${s}</div></div>`).join("");
-    $("#pn-note").innerHTML = `Screenshots: arcade titles from MAME's snap packs (the same images as the Titles tab), the rest from our own copies (originally from <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> and other sources) in the image bucket; a title without one shows a blank square. Release years are of the original game. “Not supported yet” lists every Atomiswave, NAOMI and System SP title in MAME ${esc(D.mame_version)} apart from the ones Pinedra has.`;
+    $("#pn-note").innerHTML = `Screenshots: arcade titles from MAME's snap packs (the same images as the Titles tab), the rest from our own copies (originally from <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> and other sources) in the image bucket; a title without one shows “no screenshot”. Release years are of the original game. “Not supported yet” lists every Atomiswave, NAOMI and System SP title in MAME ${esc(D.mame_version)} apart from the ones Pinedra has.`;
     $("#pn-cores tbody").innerHTML = D.cores.map(c => {
       const n = sup.filter(r => r.core === c.id).length;
       return `<tr><td>${esc(c.name)}</td><td><code>${c.tag}</code></td><td><code>${esc(c.file)}</code></td><td>${esc(c.what)}</td><td class="num">${n}</td><td><a href="${esc(c.link)}">${c.id === "es2" ? "notes" : "releases"}</a> · <a href="${esc(c.repo)}">repository</a></td></tr>`;
@@ -72,6 +72,14 @@
   // the attributes app.js's click-to-zoom reads from a ".gallery figure": the shot, its kind, the other kind (T flips to it), a caption
   const zoomAttrs = (r, k) => { const a = k === "title" ? r.title : r.img, o = k === "title" ? r.img : r.title, u = a || o; return u ? `data-src="${esc(u)}" data-kind="${a ? k : (k === "title" ? "ingame" : "title")}" data-desc="${esc(r.name)}" data-n="1"${a && o && a !== o ? ` data-alt="${esc(o)}"` : ""}` : ""; };
 
+  // stands in for a shot that is missing or does not load: the title stays in the list either way
+  const NOSHOT = '<div class="noshot" role="img" aria-label="no screenshot">no screenshot</div>';
+  document.addEventListener("error", e => {      // error events do not bubble: caught on the way down
+    const f = e.target.tagName === "IMG" && e.target.closest("#pn-gallery figure, #pn-table figure"); if (!f) return;
+    ["src", "alt", "n"].forEach(k => delete f.dataset[k]);      // nothing to zoom
+    e.target.outerHTML = NOSHOT;
+  }, true);
+
   function render() {
     const f = filtered(), k = KEYS[sort.k];
     f.sort((a, b) => (k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : a.name.localeCompare(b.name)) * sort.d);
@@ -80,12 +88,12 @@
     document.querySelectorAll("#pn-view button").forEach(b => { const on = b.dataset.view === view; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
     document.querySelectorAll("#pn-kind button").forEach(b => { const on = b.dataset.kind === kind; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); b.disabled = !g; });
     $("#pn-table").closest(".tablewrap").hidden = g; $("#pn-gallery").hidden = !g;
-    $("#pn-gallery").innerHTML = g ? `<div class="gallery tiles">${f.map(r => { const u = (kind === "title" ? r.title : r.img) || r.img || r.title; return u ? `<figure class="tile ${r.sup ? "covered" : "uncovered"}" title="${esc(r.name)}" ${zoomAttrs(r, kind)}>
-      <img loading="lazy" src="${esc(u)}" alt="${esc(r.name)}" onerror="this.closest('figure').remove()">
+    $("#pn-gallery").innerHTML = g ? `<div class="gallery tiles">${f.map(r => { const u = (kind === "title" ? r.title : r.img) || r.img || r.title; return `<figure class="tile ${r.sup ? "covered" : "uncovered"}" title="${esc(r.name)}" ${zoomAttrs(r, kind)}>
+      ${u ? `<img loading="lazy" src="${esc(u)}" alt="${esc(r.name)}">` : NOSHOT}
       <figcaption class="tt">${r.link ? `<a href="${esc(r.link)}">${esc(r.name)}</a>` : esc(r.name)}</figcaption>
       <div class="pub">${esc(r.type)} · ${esc(r.platform)}${r.year ? ` · ${r.year}` : ""}</div>
-      <div class="sys set">${r.sup ? esc(r.coreName) : "not supported yet"}</div></figure>` : ""; }).join("")}</div>` : "";
-    $("#pn-table tbody").innerHTML = g ? "" : f.map(r => `<tr><td>${r.img || r.title ? `<div class="gallery pn-thumb"><figure ${zoomAttrs(r, "ingame")}><img src="${esc(r.img || r.title)}" alt="${esc(r.name)}" loading="lazy" width="96" onerror="this.closest('.pn-thumb').remove()"></figure></div>` : ""}</td>`
+      <div class="sys set">${r.sup ? esc(r.coreName) : "not supported yet"}</div></figure>`; }).join("")}</div>` : "";
+    $("#pn-table tbody").innerHTML = g ? "" : f.map(r => `<tr><td><div class="gallery pn-thumb"><figure ${zoomAttrs(r, "ingame")}>${r.img || r.title ? `<img src="${esc(r.img || r.title)}" alt="${esc(r.name)}" loading="lazy" width="96">` : NOSHOT}</figure></div></td>`
       + `<td>${r.link ? `<a href="${esc(r.link)}">${esc(r.name)}</a>` : esc(r.name)}${r.maker ? `<div class="muted">${esc(r.maker)}${r.working ? "" : " · not working in MAME"}</div>` : ""}</td>`
       + `<td>${esc(r.type)}</td><td>${esc(r.platform)}</td><td class="num">${r.year ?? "?"}</td><td>${esc(r.coreName) || "–"}</td>`
       + `<td>${r.sup ? "supported" : '<span class="muted">not yet</span>'}</td></tr>`).join("");

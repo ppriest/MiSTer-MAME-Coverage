@@ -1700,7 +1700,7 @@
     document.addEventListener("click", ev => {
       if (ev.target.closest("button, a")) return;                // a tile's Play and +1 are not a zoom
       const t = ev.target.closest(".gallery figure"); if (!t || !t.dataset.src) return;
-      set = Array.from(t.closest(".gallery").querySelectorAll("figure"));
+      set = Array.from(t.closest(".gallery").querySelectorAll("figure[data-src]"));
       dlg.classList.toggle("plain", !!t.dataset.plain);
       const from = thumbRect(t);
       applyInfo(); show(set.indexOf(t)); dlg.showModal(); neonSound("open"); openTween(from);
