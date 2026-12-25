@@ -63,13 +63,20 @@ INFO = {
     "gigawing2": (2000, ["Arcade"], "gwing2", None),
     "zerogunner2": (2001, ["Arcade"], "zerogu2", None),
     "chaosfield": (2004, ["Arcade"], "cfield", None),
+    "kofneowave": (2004, ["Arcade"], "kofnw", None),
+    "borderdown": (2003, ["Arcade"], "bdrdown", None),
+    "virtuatennis2": (2001, ["Arcade"], "vtennis2", None),
+    "powerstone2": (2000, ["Console"], "pstone2", None),    # the Dreamcast disc; the NAOMI set's pictures
+    "maldita": (2012, ["PC"], None, None),
     "crazytaxi": (1999, ["Arcade", "Console"], "crzytaxi", ("Sega_-_Dreamcast", "Crazy Taxi (USA)")),
 }
 PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "NAOMI", "underdefeat": "NAOMI",
             "crazytaxi": "NAOMI, Dreamcast", "gigawing2": "NAOMI", "zerogunner2": "NAOMI", "chaosfield": "NAOMI",
+            "kofneowave": "Atomiswave", "borderdown": "NAOMI", "virtuatennis2": "NAOMI", "powerstone2": "Dreamcast",
             "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64"}
 # which core a title draws through: the GL core unless named here (ports/CORES.md, config.c CORE_FILES)
-CORE_OF = {"crazytaxi": "pvr2", "gigawing2": "pvr2", "zerogunner2": "pvr2", "chaosfield": "pvr2"}
+CORE_OF = {"crazytaxi": "pvr2", "ikaruga": "pvr2", "underdefeat": "pvr2", "gigawing2": "pvr2", "zerogunner2": "pvr2", "chaosfield": "pvr2",
+           "kofneowave": "pvr2", "borderdown": "pvr2", "virtuatennis2": "pvr2", "powerstone2": "pvr2", "maldita": "es2"}
 DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
 
 
@@ -95,10 +102,10 @@ def guess(src, gid):
     m = re.search(r'\{ "%s", "[^"]+".*?\{ ([^}]*) \}, \{ ([^}]*) \},' % re.escape(gid), block, re.S)
     kinds = re.findall(r'"([^"]+)"', m.group(2)) if m else []
     k = " ".join(kinds)
-    types = [t for t, w in (("Arcade", ("Arcade", "NAOMI")), ("Console", ("Dreamcast", "GameCube", "Nintendo", "N64", "PlayStation", "USA", "Japan", "Europe"))) if any(x in k for x in w)]
-    plat = ", ".join(x for x in ("NAOMI", "Dreamcast", "GameCube", "Nintendo 64", "PlayStation 2") if x.split()[0].lower() in k.lower())
-    cf = re.search(r'\{ "%s", VR2_CORE \}' % re.escape(gid), src)
-    return (None, types or ["PC"], None, None), (plat or "PC"), ("pvr2" if cf else "gl")
+    types = [t for t, w in (("Arcade", ("Arcade", "NAOMI", "Atomiswave")), ("Console", ("Dreamcast", "GameCube", "Nintendo", "N64", "PlayStation", "USA", "Japan", "Europe"))) if any(x in k for x in w)]
+    plat = ", ".join(x for x in ("NAOMI", "Atomiswave", "Dreamcast", "GameCube", "Nintendo 64", "PlayStation 2") if x.split()[0].lower() in k.lower())
+    cf = re.search(r'\{ "%s", (VR2|ES2)_CORE \}' % re.escape(gid), src)
+    return (None, types or ["PC"], None, None), (plat or "PC"), ({"VR2": "pvr2", "ES2": "es2"}[cf.group(1)] if cf else "gl")
 
 
 def main():
@@ -171,8 +178,8 @@ def main():
             {"id": "pvr2", "name": "Pinedra SPEC VR2", "tag": "PVR2", "file": "pinedra/vr2core/Pinedra SPEC VR2.rbf",
              "what": "A game's own program that writes the Dreamcast's and NAOMI's graphics chip commands; no driver.",
              "link": SPEC + "/releases", "repo": SPEC},
-            {"id": "es2", "name": "Pinedra GPU, OpenGL ES 2 profile", "tag": "PES2", "file": "pinedra/config/Pinedra ES2.rbf",
-             "what": "Programs through Mesa: OpenGL ES 2.0 and 1.1, desktop OpenGL 2.1. Not in the package yet; no title uses it.",
+            {"id": "es2", "name": "Pinedra GPU, OpenGL ES 2 profile", "tag": "PES2", "file": "pinedra/es2core/Pinedra ES2.rbf",
+             "what": "Programs through Mesa: OpenGL ES 2.0 and 1.1, desktop OpenGL 2.1.",
              "link": COLL + "/blob/main/ports/CORES.md", "repo": COLL},
         ],
     }
