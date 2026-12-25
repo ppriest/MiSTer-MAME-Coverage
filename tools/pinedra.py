@@ -75,7 +75,7 @@ PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "
             "kofneowave": "Atomiswave", "borderdown": "NAOMI", "virtuatennis2": "NAOMI", "powerstone2": "Dreamcast",
             "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64"}
 # which core a title draws through: the GL core unless named here (ports/CORES.md, config.c CORE_FILES)
-CORE_OF = {"crazytaxi": "pvr2", "gigawing2": "pvr2", "zerogunner2": "pvr2", "chaosfield": "pvr2",
+CORE_OF = {"crazytaxi": "pvr2", "ikaruga": "pvr2", "underdefeat": "pvr2", "gigawing2": "pvr2", "zerogunner2": "pvr2", "chaosfield": "pvr2",
            "kofneowave": "pvr2", "borderdown": "pvr2", "virtuatennis2": "pvr2", "powerstone2": "pvr2", "maldita": "es2"}
 DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
 
