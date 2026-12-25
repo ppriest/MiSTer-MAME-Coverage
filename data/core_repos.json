@@ -1872,6 +1872,10 @@
   "RodimusFVC/Arcade-TaitoSJ_MiSTer",
   "Usquebagh/MiSTer_misc"
  ],
+ "dist:taitoz": [
+  "MiSTer-devel/Arcade-TaitoZ_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer"
+ ],
  "dist:tank": [
   "MiSTer-devel/Arcade-Tank_MiSTer",
   "MiSTer-devel/Distribution_MiSTer"
@@ -3686,6 +3690,9 @@
  "ongo:rmgalivan": [
   "rmonic79/rmcores"
  ],
+ "ongo:rmkanekopandora": [
+  "rmonic79/rmcores"
+ ],
  "ongo:rmpowerspikes": [
   "rmonic79/rmcores"
  ],
@@ -4652,6 +4659,9 @@
  ],
  "rodimus:tehkanz80_testbuild": [
   "RodimusFVC/Arcade-TehkanZ80_MiSTer"
+ ],
+ "rodimus:toaplan68k": [
+  "RodimusFVC/Arcade-Toaplan68K_MiSTer"
  ],
  "rodimus:toaplanz80": [
   "RodimusFVC/Arcade-ToaplanZ80_MiSTer"
