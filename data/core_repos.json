@@ -21,6 +21,9 @@
  "bazset:bazdiamrun": [
   "bazset/MiSTer_BAZSET"
  ],
+ "bazset:bazset.gp2test": [
+  "bazset/OpenFPGA_BAZSET"
+ ],
  "bazset:bazset_cvs": [
   "OngoGablogian/MiSTer_Ongo",
   "bazset/MiSTer_BAZSET"
@@ -165,6 +168,12 @@
  ],
  "bazset:plumppop_bazset_b01": [
   "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:primrag2_bios": [
+  "bazset/OpenFPGA_BAZSET"
+ ],
+ "bazset:primrag2_board": [
+  "bazset/OpenFPGA_BAZSET"
  ],
  "bazset:rainbow_islands_b02": [
   "bazset/MiSTer_BAZSET"
@@ -3686,6 +3695,9 @@
  ],
  "ongo:reaktor_bazset": [
   "bazset/MiSTer_BAZSET"
+ ],
+ "ongo:rmburgertime": [
+  "rmonic79/rmcores"
  ],
  "ongo:rmgalivan": [
   "rmonic79/rmcores"

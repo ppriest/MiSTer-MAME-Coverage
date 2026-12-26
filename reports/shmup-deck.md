@@ -1,12 +1,14 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-12-25 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-12-26 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
 ## New since the previous report
 
-Nothing new: the same titles disagree as before.
+**1 title(s) we deem Shmup that the deck does not list** (check each: add to the deck, or fix our genre):
+
+- `zoar` Zoar (1982; Shooter / Flying Vertical)
 
 ## A. Deck games our data does not call Shmup (2)
 
@@ -17,16 +19,17 @@ Grouped by the raw category our genre came from. Rows marked *kept* are vehicle 
 | `lastduel` | Last Duel (US New Ver.) | Shooter | Shooter / Driving Vertical (catver) | Last Duel |  |
 | `tndrcade` | Thundercade / Twin Formation | Shooter | Shooter / Driving Vertical (catver) | Thundercade |  |
 
-## B. Titles we call Shmup, on MiSTer, that the deck does not list (147)
+## B. Titles we call Shmup, on MiSTer, that the deck does not list (148)
 
 Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiSTer cores with an MRA for any set of the title.
 
 | Set | Title | Year | Raw category (source) | Cores |
 |---|---|---|---|---|
+| **NEW** `zoar` | Zoar | 1982 | Shooter / Flying Vertical (catver) | rmBurgerTime |
 | `pc_1942` | 1942 (PlayChoice-10) | 1987 | Shooter / Flying Vertical (catver) | PlayChoice10, NintendoPC_TestBuild (RodimusFVC) |
 | `1943mii` | 1943: The Battle of Midway Mark II (US) | 1987 | Shooter / Flying Vertical (catver) | jt1943, CapcomZ80, CapcomZ80_TestBuild (RodimusFVC) |
 | `dogfgt` | Acrobatic Dog-Fight | 1984 | Shooter / Flying (catver) | Technos6502, Technos6502_TestBuild (RodimusFVC) |
-| `afighter` | Action Fighter (FD1089A 317-0018) | 1986 | Shooter / Misc. Vertical (catver) | jts16, jts16b, SegaSystem16, SegaSystem16_TestBuild (RodimusFVC) |
+| `afighter` | Action Fighter (FD1089A 317-0018) | 1986 | Shooter / Misc. Vertical (catver) | ?, jts16, jts16b, SegaSystem16, SegaSystem16_TestBuild (RodimusFVC) |
 | `airbustr` | Air Buster: Trouble Specialty Raid Unit (World) | 1990 | Shooter / Flying Horizontal (catver) | AirBuster, rmKanekoPandora, TomSVR_djboy |
 | `aliensec` | Alien Sector | 1985 | Shooter / Flying Horizontal (catver) | jtthundr |
 | `alpha1v` | Alpha One (Vision Electronics) | 1988 | Shooter / Flying Horizontal (catver) | Irem1, Irem1_TestBuild (RodimusFVC), IremM52, IremM52_TestBuild (RodimusFVC) |
@@ -34,14 +37,14 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `asylum` | Asylum (prototype) | 1991 | Shooter / Walking (catver) | Leland, Leland |
 | `robokid` | Atomic Robo-kid (World, Type-2) | 1988 | Shooter / Flying Horizontal (catver) | ?, UPLFramebuffer |
 | `bwings` | B-Wings (Japan new Ver.) | 1984 | Shooter / Flying Vertical (catver) | DataEastLiberation |
-| `bakutotu` | Bakutotsu Kijuutei | 1988 | Shooter / Flying Horizontal (catver) | jtshouse, NamcoSystem1, NamcoSystem1_TestBuild (RodimusFVC) |
+| `bakutotu` | Bakutotsu Kijuutei | 1988 | Shooter / Flying Horizontal (catver) | ?, jtshouse, NamcoSystem1, NamcoSystem1_TestBuild (RodimusFVC) |
 | `baryon` | Baryon - Future Assault (set 1) | 1997 | Shooter / Flying Vertical (catver) | DreamWorld |
-| `bchopper` | Battle Chopper (World) | 1987 | Shooter / Flying (catver) | IremM72, IremM72_TestBuild (RodimusFVC) |
+| `bchopper` | Battle Chopper (World) | 1987 | Shooter / Flying (catver) | ?, IremM72, IremM72_TestBuild (RodimusFVC) |
 | `bermudat` | Bermuda Triangle (World?) | 1987 | Shooter / Flying Vertical (catver) | SNKTripleZ80, SNKZ80, SNKZ80_TestBuild (RodimusFVC) |
 | `boomrang` | Boomer Rang'r / Genesis (set 1) | 1983 | Shooter / Walking (catver) | DataEastLiberation |
 | `brkthru` | Break Thru (World) | 1986 | Shooter / Driving Horizontal (catver) | xnbrkthru (XelaNotPu) |
 | `bucky` | Bucky O'Hare (ver EAB) | 1992 | Shooter / Walking (catver) | Bucky |
-| `bullet` | Bullet (FD1094 317-0041) | 1987 | Shooter / Walking (catver) | jts16b, SegaSystem16, SegaSystem16_TestBuild (RodimusFVC) |
+| `bullet` | Bullet (FD1094 317-0041) | 1987 | Shooter / Walking (catver) | ?, jts16b, SegaSystem16, SegaSystem16_TestBuild (RodimusFVC) |
 | `butasan` | Butasan - Pig's & Bomber's (Japan, English) | 1987 | Shooter / Walking (catver) | jtargus, Argus |
 | `bygone` | Bygone (prototype) | 1985 | Shooter / Misc. Horizontal (catver) | TaitoZ80, TaitoZ80_TestBuild (RodimusFVC) |
 | `calibr50` | Caliber 50 (Ver. 1.01) | 1989 | Shooter / Walking (catver) | jtcal50, Caliber50TwinStick, SetaDowntown |
@@ -86,7 +89,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `lsasquad` | Land Sea Air Squad / Riku Kai Kuu Saizensen | 1986 | Shooter / Misc. Vertical (catver) | TaitoZ80, TaitoZ80_TestBuild (RodimusFVC) |
 | `lasthope` | Last Hope (bootleg AES to MVS conversion, no coin support) | 2005 | Shooter / Flying Horizontal (catver) | NeoGeo |
 | `liberate` | Liberation | 1984 | Shooter / Flying (catver) | DataEastLiberation |
-| `lockonph` | Lock On (Philko) | 1991 | Shooter / Flying Horizontal (catver) | SegaSystem16, SegaSystem16_TestBuild (RodimusFVC) |
+| `lockonph` | Lock On (Philko) | 1991 | Shooter / Flying Horizontal (catver) | ?, SegaSystem16, SegaSystem16_TestBuild (RodimusFVC) |
 | `marineb` | Marine Boy | 1982 | Shooter / Flying (catver) | Vastar |
 | `mariner` | Mariner | 1981 | Shooter / Misc. Horizontal (catver) | Galaxian, Galaxian_TestBuild (RodimusFVC) |
 | `markham` | Markham | 1983 | Shooter / Flying Horizontal (catver) | ?, Kangaroo, IkkiSunsoft |
@@ -158,10 +161,10 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `valkyrie` | Valkyrie no Densetsu (Japan) | 1989 | Shooter / Walking (catver) | NamcoS2_STD |
 | `vmetal` | Varia Metal | 1995 | Shooter / Flying Vertical (catver) | metro, metro (decoryah) |
 | `victroad` | Victory Road | 1986 | Shooter / Walking (catver) | IkariWarriors, SNKTripleZ80, SNKZ80, SNKZ80_TestBuild (RodimusFVC) |
-| `vsgradus` | Vs. Gradius (US, set GR E) | 1986 | Shooter / Flying Horizontal (catver) | NintendoVS_TestBuild (RodimusFVC) |
-| `bnglngby` | Vs. Raid on Bungeling Bay (RD4-2 B) | 1985 | Shooter / Flying (catver) | NintendoVS_TestBuild (RodimusFVC) |
-| `vsskykid` | Vs. Super SkyKid | 1985 | Shooter / Flying Horizontal (catver) | NintendoVS_TestBuild (RodimusFVC) |
-| `supxevs` | Vs. Super Xevious | 1986 | Shooter / Flying Vertical (catver) | NintendoVS_TestBuild (RodimusFVC) |
+| `vsgradus` | Vs. Gradius (US, set GR E) | 1986 | Shooter / Flying Horizontal (catver) | ?, NintendoVS_TestBuild (RodimusFVC) |
+| `bnglngby` | Vs. Raid on Bungeling Bay (RD4-2 B) | 1985 | Shooter / Flying (catver) | ?, NintendoVS_TestBuild (RodimusFVC) |
+| `vsskykid` | Vs. Super SkyKid | 1985 | Shooter / Flying Horizontal (catver) | ?, NintendoVS_TestBuild (RodimusFVC) |
+| `supxevs` | Vs. Super Xevious | 1986 | Shooter / Flying Vertical (catver) | ?, NintendoVS_TestBuild (RodimusFVC) |
 | `wwestern` | Wild Western (set 1) | 1982 | Shooter / Misc. Vertical (catver) | TaitoSJ, TaitoSJ_TestBuild (RodimusFVC) |
 | `wivernwg` | Wivern Wings | 2001 | Shooter / Flying Vertical (catver) | Vamphalf |
 | `worldwar` | World Wars (World?) | 1987 | Shooter / Flying Vertical (catver) | SNKTripleZ80, SNKZ80, SNKZ80_TestBuild (RodimusFVC) |
