@@ -1,14 +1,12 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-12-26 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-12-27 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
 ## New since the previous report
 
-**1 title(s) we deem Shmup that the deck does not list** (check each: add to the deck, or fix our genre):
-
-- `zoar` Zoar (1982; Shooter / Flying Vertical)
+Nothing new: the same titles disagree as before.
 
 ## A. Deck games our data does not call Shmup (2)
 
@@ -25,7 +23,6 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 
 | Set | Title | Year | Raw category (source) | Cores |
 |---|---|---|---|---|
-| **NEW** `zoar` | Zoar | 1982 | Shooter / Flying Vertical (catver) | rmBurgerTime |
 | `pc_1942` | 1942 (PlayChoice-10) | 1987 | Shooter / Flying Vertical (catver) | PlayChoice10, NintendoPC_TestBuild (RodimusFVC) |
 | `1943mii` | 1943: The Battle of Midway Mark II (US) | 1987 | Shooter / Flying Vertical (catver) | jt1943, CapcomZ80, CapcomZ80_TestBuild (RodimusFVC) |
 | `dogfgt` | Acrobatic Dog-Fight | 1984 | Shooter / Flying (catver) | Technos6502, Technos6502_TestBuild (RodimusFVC) |
@@ -33,7 +30,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `airbustr` | Air Buster: Trouble Specialty Raid Unit (World) | 1990 | Shooter / Flying Horizontal (catver) | AirBuster, rmKanekoPandora, TomSVR_djboy |
 | `aliensec` | Alien Sector | 1985 | Shooter / Flying Horizontal (catver) | jtthundr |
 | `alpha1v` | Alpha One (Vision Electronics) | 1988 | Shooter / Flying Horizontal (catver) | Irem1, Irem1_TestBuild (RodimusFVC), IremM52, IremM52_TestBuild (RodimusFVC) |
-| `argus` | Argus | 1986 | Shooter / Flying Vertical (catver) | jtargus, Argus |
+| `argus` | Argus | 1986 | Shooter / Flying Vertical (catver) | Argus |
 | `asylum` | Asylum (prototype) | 1991 | Shooter / Walking (catver) | Leland, Leland |
 | `robokid` | Atomic Robo-kid (World, Type-2) | 1988 | Shooter / Flying Horizontal (catver) | ?, UPLFramebuffer |
 | `bwings` | B-Wings (Japan new Ver.) | 1984 | Shooter / Flying Vertical (catver) | DataEastLiberation |
@@ -45,7 +42,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `brkthru` | Break Thru (World) | 1986 | Shooter / Driving Horizontal (catver) | xnbrkthru (XelaNotPu) |
 | `bucky` | Bucky O'Hare (ver EAB) | 1992 | Shooter / Walking (catver) | Bucky |
 | `bullet` | Bullet (FD1094 317-0041) | 1987 | Shooter / Walking (catver) | ?, jts16b, SegaSystem16, SegaSystem16_TestBuild (RodimusFVC) |
-| `butasan` | Butasan - Pig's & Bomber's (Japan, English) | 1987 | Shooter / Walking (catver) | jtargus, Argus |
+| `butasan` | Butasan - Pig's & Bomber's (Japan, English) | 1987 | Shooter / Walking (catver) | Argus |
 | `bygone` | Bygone (prototype) | 1985 | Shooter / Misc. Horizontal (catver) | TaitoZ80, TaitoZ80_TestBuild (RodimusFVC) |
 | `calibr50` | Caliber 50 (Ver. 1.01) | 1989 | Shooter / Walking (catver) | jtcal50, Caliber50TwinStick, SetaDowntown |
 | `pc_cshwk` | Captain Sky Hawk (PlayChoice-10) | 1989 | Shooter / Flying Vertical (catver) | PlayChoice10, NintendoPC_TestBuild (RodimusFVC) |
@@ -172,6 +169,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `ar_xeon` | Xenon (Arcadia, V 2.3) | 1988 | Shooter / Misc. Vertical (catver) | arcadiasystems (decoryah) |
 | `xxmissio` | XX Mission | 1986 | Shooter / Flying Vertical (catver) | UPLFramebuffer |
 | `zaviga` | Zaviga | 1984 | Shooter / Misc. Vertical (catver) | DataEastLiberation |
+| `zoar` | Zoar | 1982 | Shooter / Flying Vertical (catver) | rmBurgerTime |
 | `zodiack` | Zodiack | 1983 | Shooter / Flying Vertical (catver) | Vastar |
 
 ## C. Deck games with no set in MAME 0289 (4)
