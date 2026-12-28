@@ -68,15 +68,35 @@ INFO = {
     "virtuatennis2": (2001, ["Arcade"], "vtennis2", None),
     "powerstone2": (2000, ["Console"], "pstone2", None),    # the Dreamcast disc; the NAOMI set's pictures
     "maldita": (2012, ["PC"], None, None),
+    "cvspro": (2001, ["Arcade", "Console"], "cvsgd", None),
+    "lumines": (2004, ["Console"], None, None),
+    "lumines2": (2006, ["Console"], None, None),
+    "virtuafighter4": (2004, ["Arcade"], "vf4tuned", None),
+    "cursedcastilla": (2016, ["PC"], None, None),
+    "barhop": (2022, ["PC"], None, None),
+    "sunstreak": (2026, ["PC"], None, None),
+    "rrootage": (2003, ["PC"], None, None),
+    "gunroar": (2005, ["PC"], None, None),
+    "noiz2sa": (2002, ["PC"], None, None),
+    "tumiki": (2004, ["PC"], None, None),
+    "parsec47": (2003, ["PC"], None, None),
+    "torustrooper": (2004, ["PC"], None, None),
+    "donutdodo": (2022, ["PC"], None, None),
+    "cashcowdx": (2024, ["PC"], None, None),
+    "mw2": (1995, ["PC"], None, None),
+    "undertale": (2015, ["PC"], None, None),
+    "pvz": (2009, ["PC"], None, None),
     "crazytaxi": (1999, ["Arcade", "Console"], "crzytaxi", ("Sega_-_Dreamcast", "Crazy Taxi (USA)")),
 }
 PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "NAOMI", "underdefeat": "NAOMI",
             "crazytaxi": "NAOMI, Dreamcast", "gigawing2": "NAOMI", "zerogunner2": "NAOMI", "chaosfield": "NAOMI",
             "kofneowave": "Atomiswave", "borderdown": "NAOMI", "virtuatennis2": "NAOMI", "powerstone2": "Dreamcast",
-            "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64"}
+            "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64", "cvspro": "NAOMI, Dreamcast",
+            "lumines": "PSP", "lumines2": "PSP", "virtuafighter4": "NAOMI 2"}
 # which core a title draws through: the GL core unless named here (ports/CORES.md, config.c CORE_FILES)
 CORE_OF = {"crazytaxi": "pvr2", "ikaruga": "pvr2", "underdefeat": "pvr2", "gigawing2": "pvr2", "zerogunner2": "pvr2", "chaosfield": "pvr2",
-           "kofneowave": "pvr2", "borderdown": "pvr2", "virtuatennis2": "pvr2", "powerstone2": "pvr2", "maldita": "es2"}
+           "kofneowave": "pvr2", "borderdown": "pvr2", "virtuatennis2": "pvr2", "powerstone2": "pvr2", "maldita": "es2",
+           "virtuafighter4": "pvr2", "mw2": "pvr2", "cursedcastilla": "es2", "barhop": "es2", "donutdodo": "es2", "undertale": "es2", "pvz": "es2"}
 DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
 
 
@@ -92,7 +112,13 @@ def git(clone, *a):
 
 def games(src):
     block = re.search(r"static const game GAMES\[\] = \{(.*?)\n\};", src, re.S).group(1)
-    return re.findall(r'^\s*\{ "([a-z0-9-]+)", "([^"]+)"', block, re.M)
+    return re.findall(r'^\s*\{ "([a-z0-9-]+)", "([^"]+)", "[^"]*", "[^"]*",', block, re.M)
+
+
+def core_map(src):
+    """title id -> core, from config.c's CORE_FILES (the authority; the GL core is every title not in it)"""
+    block = re.search(r"CORE_FILES\[\] = \{(.*?)\{ NULL, NULL \}", src, re.S).group(1)
+    return {i: {"VR2_CORE": "pvr2", "ES2_CORE": "es2"}.get(c, "gl") for i, c in re.findall(r'^\s*\{ "([a-z0-9-]+)", (\w+) \}', block, re.M)}
 
 
 def guess(src, gid):
@@ -123,6 +149,7 @@ def main():
     coll = sys.argv[1]
     src = Path(coll, "ports/config/config.c").read_text()
     cat = [(i, n) for i, n in games(src) if i != "crazytaxi-dc"]
+    cores = core_map(src)
     guessed = {}
     for i, _ in cat:
         if i not in INFO:
@@ -149,7 +176,7 @@ def main():
         if mset and mset in mame and mame[mset]["img"].get("title"):
             img = {"mame": mame[mset]["img"]}
         # the others: docs/data/pinedra_images.json (title id -> bucket path), read by the page
-        titles.append({"id": i, "name": name, "year": year, "types": types, "core": core,
+        titles.append({"id": i, "name": name, "year": year, "types": types, "core": cores.get(i, "gl"),
                        "platform": plat, "img": img,
                        "readme": f"{COLL}/tree/main/ports/{i}"})
 
