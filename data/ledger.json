@@ -4,15 +4,6 @@
 "updated": "2026-12-29",
 "runs": [
 {
-"date": "2026-11-14",
-"note": "alamone 2026-11-09",
-"cores": 5,
-"sets": 40,
-"pairs": 67,
-"dates_improved": 0,
-"cores_removed": 0
-},
-{
 "date": "2026-11-15",
 "note": "alamone 2026-11-09",
 "cores": 1,
@@ -450,6 +441,15 @@
 "cores": 25,
 "sets": 23,
 "pairs": 394,
+"dates_improved": 0,
+"cores_removed": 0
+},
+{
+"date": "2026-12-29",
+"note": "alamone 2026-12-28",
+"cores": 0,
+"sets": 1,
+"pairs": 1,
 "dates_improved": 0,
 "cores_removed": 0
 },
