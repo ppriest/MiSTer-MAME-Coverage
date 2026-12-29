@@ -25,10 +25,11 @@
     const sup = rows.filter(r => r.sup), y = sup.map(r => r.year).filter(Boolean);
     $("#pn-intro").innerHTML = `The <a href="https://github.com/pinedra-collection/collection">Pinedra Collection</a> for the MiSTer: games, apps and demos drawn by the Pinedra GPU core. Titles, engines and cores are from the collection's own catalogue (release ${esc(D.release)}), not from MAME; MAME only lists the arcade machines Pinedra does not support yet.`;
     const types = t => sup.filter(r => r.types.includes(t)).length;
+    const plats = (t, not) => [...new Set(sup.filter(r => r.types.includes(t)).flatMap(r => r.platform.split(", ")))].filter(p => !not.test(p)).sort().join(", ");
     $("#pn-tiles").innerHTML = [
       [sup.length, "titles in the collection", `release ${D.release}`],
       [D.cores.length, "cores", D.cores.filter(c => sup.some(r => r.core === c.id)).length + " in use"],
-      [types("PC"), "PC titles", ""], [types("Console"), "Console titles", "Dreamcast, GameCube, N64"], [types("Arcade"), "Arcade titles", "NAOMI"],
+      [types("PC"), "PC titles", ""], [types("Console"), "Console titles", plats("Console", /NAOMI|Atomiswave/)], [types("Arcade"), "Arcade titles", plats("Arcade", /Dreamcast/)],
       [D.unsupported.length, "arcade titles not supported yet", "Atomiswave, NAOMI, System SP"],
     ].map(([v, l, s]) => `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div><div class="s">${s}</div></div>`).join("");
     $("#pn-note").innerHTML = `Screenshots: arcade titles from MAME's snap packs (the same images as the Titles tab), the rest from our own copies (originally from <a href="https://github.com/libretro-thumbnails">libretro-thumbnails</a> and other sources) in the image bucket; a title without one shows “no screenshot”. Release years are of the original game. “Not supported yet” lists every Atomiswave, NAOMI and System SP title in MAME ${esc(D.mame_version)} apart from the ones Pinedra has.`;
