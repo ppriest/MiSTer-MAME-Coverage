@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Build docs/data/pinedra.json for the Pinedra tab.
 
-Titles, their engines and the cores come from a clone of github.com/pinedra-collection/collection
-(ports/config/config.c GAMES, ports/launcher/cores.txt + CORE_FILES in config.c, ports/*/README.md,
-the git history of config.c for the count over time). MAME (docs/data/coverage.json) is used only to
+Titles and their cores come from a clone of github.com/pinedra-collection/collection, read at its newest release
+tag and not at the tip of its main, which can list titles that no release has. The catalogue is the
+ports/*/port.toml files; up to v20261228c it was ports/config/config.c (GAMES, CORE_FILES), which is still read for
+those releases and for the count over time. MAME (docs/data/coverage.json) is used only to
 list every Atomiswave, NAOMI and System SP title, which Pinedra does not support yet, and for their
-screenshots. Original release years of the Pinedra titles are filled in by hand in YEARS below
-(the catalogue does not state them).
+screenshots. INFO below holds what is filled in by hand; a title that is not in it takes its year, types and
+platform from its port.toml.
 
 usage: tools/pinedra.py COLLECTION_CLONE [SPEC_VR2_CLONE]      build from clones you have
        tools/pinedra.py --if-new                               the daily refresh: when the collection has a release
@@ -14,7 +15,7 @@ usage: tools/pinedra.py COLLECTION_CLONE [SPEC_VR2_CLONE]      build from clones
                                                                pinedra.json, clone both repositories into work/pinedra
                                                                and rebuild; otherwise do nothing
 """
-import json, re, subprocess, sys, urllib.parse
+import json, re, subprocess, sys, tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -88,15 +89,13 @@ INFO = {
     "pvz": (2009, ["PC"], None, None),
     "crazytaxi": (1999, ["Arcade", "Console"], "crzytaxi", ("Sega_-_Dreamcast", "Crazy Taxi (USA)")),
 }
+# names shown instead of the catalogue's
+NAME = {"kofneowave": "King of Fighters: Neowave"}
 PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "NAOMI", "underdefeat": "NAOMI",
             "crazytaxi": "NAOMI, Dreamcast", "gigawing2": "NAOMI", "zerogunner2": "NAOMI", "chaosfield": "NAOMI",
             "kofneowave": "Atomiswave", "borderdown": "NAOMI", "virtuatennis2": "NAOMI", "powerstone2": "Dreamcast",
             "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64", "cvspro": "NAOMI, Dreamcast",
             "lumines": "PSP", "lumines2": "PSP", "virtuafighter4": "NAOMI 2"}
-# which core a title draws through: the GL core unless named here (ports/CORES.md, config.c CORE_FILES)
-CORE_OF = {"crazytaxi": "pvr2", "ikaruga": "pvr2", "underdefeat": "pvr2", "gigawing2": "pvr2", "zerogunner2": "pvr2", "chaosfield": "pvr2",
-           "kofneowave": "pvr2", "borderdown": "pvr2", "virtuatennis2": "pvr2", "powerstone2": "pvr2", "maldita": "es2",
-           "virtuafighter4": "pvr2", "mw2": "pvr2", "cursedcastilla": "es2", "barhop": "es2", "donutdodo": "es2", "undertale": "es2", "pvz": "es2"}
 DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
 
 
@@ -107,36 +106,46 @@ def latest_tag():
 
 
 def git(clone, *a):
-    return subprocess.run(["git", "-C", clone, *a], capture_output=True, text=True, check=True).stdout
+    return subprocess.run(["git", "-C", clone, *a], capture_output=True, check=True).stdout.decode("utf-8")
 
 
-def games(src):
+NOT_GAMES = {"crazytaxi-dc"}      # a second entry of Crazy Taxi in early releases
+CORES = {"VR2": "pvr2", "ES2": "es2"}
+
+
+def tomls(clone, rev):
+    """the games of every ports/*/port.toml at a commit: id -> its [[game]] table"""
+    paths = [p for p in git(clone, "ls-tree", "-r", "--name-only", rev, "ports/").splitlines() if re.fullmatch(r"ports/[^/]+/port\.toml", p)]
+    out = {}
+    for p in paths:
+        d = tomllib.loads(git(clone, "show", f"{rev}:{p}"))
+        for g in d.get("game", []):
+            out[g.get("id", d["id"])] = g
+    return out
+
+
+def catalogue(clone, rev):
+    """a commit's titles, in the catalogue's order: [(id, name, core)]"""
+    src = git(clone, "show", f"{rev}:ports/config/config.c")
     block = re.search(r"static const game GAMES\[\] = \{(.*?)\n\};", src, re.S).group(1)
-    return re.findall(r'^\s*\{ "([a-z0-9-]+)", "([^"]+)", "[^"]*", "[^"]*",', block, re.M)
+    if "gen/games.inc" in block:      # generated from the port.toml files at build time
+        return [(i, g["title"], CORES.get(next((c["gpu"] for c in g.get("cores", []) if "gpu" in c), "").upper(), "gl"))
+                for i, g in tomls(clone, rev).items() if i not in NOT_GAMES]
+    core = dict(re.findall(r'\{ "([a-z0-9-]+)", (VR2|ES2)_CORE \}', src))
+    return [(i, n, CORES.get(core.get(i), "gl")) for i, n in re.findall(r'^\s*\{ "([a-z0-9-]+)", "([^"]+)", "[^"]+", "', block, re.M) if i not in NOT_GAMES]
 
 
-def core_map(src):
-    """title id -> core, from config.c's CORE_FILES (the authority; the GL core is every title not in it)"""
-    block = re.search(r"CORE_FILES\[\] = \{(.*?)\{ NULL, NULL \}", src, re.S).group(1)
-    return {i: {"VR2_CORE": "pvr2", "ES2_CORE": "es2"}.get(c, "gl") for i, c in re.findall(r'^\s*\{ "([a-z0-9-]+)", (\w+) \}', block, re.M)}
-
-
-def guess(src, gid):
-    """What the catalogue itself says about a title that INFO does not know yet: its kind strings (config.c GAMES) give the
-    type and the platform, CORE_FILES the core. The year is not in the catalogue: it stays empty until INFO has it."""
-    block = re.search(r"static const game GAMES\[\] = \{(.*?)\n\};", src, re.S).group(1)
-    m = re.search(r'\{ "%s", "[^"]+".*?\{ ([^}]*) \}, \{ ([^}]*) \},' % re.escape(gid), block, re.S)
-    kinds = re.findall(r'"([^"]+)"', m.group(2)) if m else []
-    k = " ".join(kinds)
-    types = [t for t, w in (("Arcade", ("Arcade", "NAOMI", "Atomiswave")), ("Console", ("Dreamcast", "GameCube", "Nintendo", "N64", "PlayStation", "USA", "Japan", "Europe"))) if any(x in k for x in w)]
-    plat = ", ".join(x for x in ("NAOMI", "Atomiswave", "Dreamcast", "GameCube", "Nintendo 64", "PlayStation 2") if x.split()[0].lower() in k.lower())
-    cf = re.search(r'\{ "%s", (VR2|ES2)_CORE \}' % re.escape(gid), src)
-    return (None, types or ["PC"], None, None), (plat or "PC"), ({"VR2": "pvr2", "ES2": "es2"}[cf.group(1)] if cf else "gl")
+def guess(g):
+    """(INFO's fields, platform) from a title's port.toml: platform is a list such as "Arcade (NAOMI)", "Dreamcast", "PC" """
+    plats = g.get("platform", [])
+    kind = lambda p: "Arcade" if p.startswith("Arcade") else "PC" if p in ("PC", "Browser", "OpenPandora", "RetroPie") else "Console"
+    names = [re.sub(r"^Arcade \((.*)\)$", r"\1", p) for p in plats]
+    return (g.get("year"), list(dict.fromkeys(map(kind, plats))) or ["PC"], None, None), ", ".join(names) or "PC"
 
 
 def main():
     if sys.argv[1:2] == ["--if-new"]:
-        have = json.load(open(OUT))["release"] if OUT.exists() else None
+        have = json.load(open(OUT, encoding="utf-8"))["release"] if OUT.exists() else None
         new = latest_tag()
         if not new or new == have:
             print("Pinedra: no new release (have %s)" % have); return
@@ -147,40 +156,41 @@ def main():
             subprocess.run(["git", "clone", "-q", u + ".git", str(work / n)], check=True, env={**__import__("os").environ, "GIT_LFS_SKIP_SMUDGE": "1"})
         sys.argv = [sys.argv[0], str(work / "collection"), str(work / "spec")]
     coll = sys.argv[1]
-    src = Path(coll, "ports/config/config.c").read_text()
-    cat = [(i, n) for i, n in games(src) if i != "crazytaxi-dc"]
-    cores = core_map(src)
-    guessed = {}
-    for i, _ in cat:
-        if i not in INFO:
-            guessed[i] = guess(src, i)
-            print("warning: no INFO for %s: using the catalogue (type %s, platform %s, core %s, no year); add it to INFO" % (i, guessed[i][0][1], guessed[i][1], guessed[i][2]))
+    tags = sorted(t for t in git(coll, "tag", "--list", "v2*").split() if re.fullmatch(r"v\d{8}[a-z]?", t))
+    ver = tags[-1]
+    cat = catalogue(coll, ver)
+    had = len(json.load(open(OUT, encoding="utf-8"))["titles"]) if OUT.exists() else 0
+    if len(cat) < max(1, had * 0.8):
+        sys.exit("Pinedra: %d titles read from %s, %d before: has the catalogue's format changed? Nothing written." % (len(cat), ver, had))
+    # the release's own port.toml files, or for a release from before them those of main
+    info = tomls(coll, ver) or tomls(coll, "origin/HEAD")
 
-    # titles over time: the GAMES table at each commit of config.c (the repository's history starts 2026-12-02)
+    # titles over time: the catalogue at each commit that touches it (the repository's history starts 2026-12-02)
     series, prev = [], None
-    for line in git(coll, "log", "--reverse", "--format=%H %ad", "--date=short", "--", "ports/config/config.c").splitlines():
+    for line in git(coll, "log", "--first-parent", "--reverse", "--format=%H %ad", "--date=short", ver, "--", "ports/config/config.c", "ports/*/port.toml").splitlines():
         h, d = line.split()
-        ids = {i for i, _ in games(git(coll, "show", f"{h}:ports/config/config.c")) if i != "crazytaxi-dc"}
+        ids = {i for i, _, _ in catalogue(coll, h)}
         if ids != prev:
             series.append([d, len(ids)]); prev = ids
     merged = {}
     for d, n in series: merged[d] = n
     series = sorted(merged.items())
 
-    cov = json.load(open(ROOT / "docs/data/coverage.json"))
+    cov = json.load(open(ROOT / "docs/data/coverage.json", encoding="utf-8"))
     mame = {t["name"]: t for t in cov["titles"]}
     titles = []
-    for i, name in cat:
-        (year, types, mset, lr), plat, core = (INFO[i], PLATFORM.get(i, "PC"), CORE_OF.get(i, "gl")) if i in INFO else guessed[i]
+    for i, name, core in cat:
+        (year, types, mset, lr), plat = (INFO[i], PLATFORM.get(i, "PC")) if i in INFO else guess(info.get(i, {}))
+        year = year or info.get(i, {}).get("year")
         img = None
         if mset and mset in mame and mame[mset]["img"].get("title"):
             img = {"mame": mame[mset]["img"]}
         # the others: docs/data/pinedra_images.json (title id -> bucket path), read by the page
-        titles.append({"id": i, "name": name, "year": year, "types": types, "core": cores.get(i, "gl"),
+        titles.append({"id": i, "name": NAME.get(i, name), "year": year, "types": types, "core": core,
                        "platform": plat, "img": img,
                        "readme": f"{COLL}/tree/main/ports/{i}"})
 
-    mine = {INFO[i][2] for i, _ in cat if i in INFO and INFO[i][2]}
+    mine = {INFO[i][2] for i, _, _ in cat if i in INFO and INFO[i][2]}
     unsupported = []
     for t in cov["titles"]:
         d = DRIVERS.get(t["sourcefile"])
@@ -189,8 +199,6 @@ def main():
                                 "platform": d, "working": t["working"], "img": t["img"]})
     unsupported.sort(key=lambda u: u["desc"].lower())
 
-    tags = sorted(t for t in git(coll, "tag", "--list", "v2*").split() if re.fullmatch(r"v\d{8}[a-z]?", t))
-    ver = tags[-1] if tags else "?"
     spec_ver = None
     if len(sys.argv) > 2:
         spec_ver = git(sys.argv[2], "log", "-1", "--format=%s").strip()
@@ -210,7 +218,7 @@ def main():
              "link": COLL + "/blob/main/ports/CORES.md", "repo": COLL},
         ],
     }
-    OUT.write_text(json.dumps(out, separators=(",", ":"), ensure_ascii=False))
+    OUT.write_text(json.dumps(out, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
     print(len(titles), "titles,", len(unsupported), "unsupported,", series[-1], ver)
 
 
