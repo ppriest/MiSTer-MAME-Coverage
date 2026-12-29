@@ -21,6 +21,9 @@
  "bazset:bazdiamrun": [
   "bazset/MiSTer_BAZSET"
  ],
+ "bazset:bazset.gp2test": [
+  "bazset/OpenFPGA_BAZSET"
+ ],
  "bazset:bazset_cvs": [
   "OngoGablogian/MiSTer_Ongo",
   "bazset/MiSTer_BAZSET"
@@ -165,6 +168,12 @@
  ],
  "bazset:plumppop_bazset_b01": [
   "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:primrag2_bios": [
+  "bazset/OpenFPGA_BAZSET"
+ ],
+ "bazset:primrag2_board": [
+  "bazset/OpenFPGA_BAZSET"
  ],
  "bazset:rainbow_islands_b02": [
   "bazset/MiSTer_BAZSET"
@@ -914,7 +923,8 @@
  "dist:arkanoid": [
   "MiSTer-devel/Arcade-Arkanoid_MISTer",
   "MiSTer-devel/Distribution_MiSTer",
-  "MiSTer-devel/MRA-Alternatives_MiSTer"
+  "MiSTer-devel/MRA-Alternatives_MiSTer",
+  "fes-system/fes"
  ],
  "dist:armedfmd": [
   "MiSTer-devel/Arcade-ArmedF_MiSTer",
@@ -1087,6 +1097,10 @@
   "MiSTer-devel/Arcade-ChinaGate_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
   "MiSTer-devel/MRA-Alternatives_MiSTer"
+ ],
+ "dist:cinecolor": [
+  "MiSTer-devel/Arcade-CinematronicsColor_MiSTer",
+  "MiSTer-devel/Distribution_MiSTer"
  ],
  "dist:cityconnection": [
   "MiSTer-devel/Arcade-CityConnection_MiSTer",
@@ -1407,7 +1421,8 @@
  "dist:ladybug": [
   "MiSTer-devel/Arcade-LadyBug_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
-  "MiSTer-devel/MRA-Alternatives_MiSTer"
+  "MiSTer-devel/MRA-Alternatives_MiSTer",
+  "fes-system/fes"
  ],
  "dist:laserdiscgames": [
   "MiSTer-devel/Arcade-LaserdiscGames_MiSTer",
@@ -1535,12 +1550,14 @@
   "OngoGablogian/MiSTer_Ongo",
   "RodimusFVC/Arcade-Pacman_MiSTer",
   "RodimusFVC/Arcade-Pacman_MiSTer_Old",
+  "fes-system/fes",
   "zakk4223/Mister-MRA"
  ],
  "dist:pengo": [
   "MiSTer-devel/Arcade-Pengo_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
-  "MiSTer-devel/MRA-Alternatives_MiSTer"
+  "MiSTer-devel/MRA-Alternatives_MiSTer",
+  "fes-system/fes"
  ],
  "dist:penguinkunwars": [
   "MiSTer-devel/Arcade-PenguinKunWars_MiSTer",
@@ -1870,7 +1887,8 @@
   "MiSTer-devel/Distribution_MiSTer",
   "MiSTer-devel/MRA-Alternatives_MiSTer",
   "RodimusFVC/Arcade-TaitoSJ_MiSTer",
-  "Usquebagh/MiSTer_misc"
+  "Usquebagh/MiSTer_misc",
+  "fes-system/fes"
  ],
  "dist:taitoz": [
   "MiSTer-devel/Arcade-TaitoZ_MiSTer",
@@ -1909,7 +1927,8 @@
  "dist:timepilot": [
   "MiSTer-devel/Arcade-TimePilot_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
-  "MiSTer-devel/MRA-Alternatives_MiSTer"
+  "MiSTer-devel/MRA-Alternatives_MiSTer",
+  "fes-system/fes"
  ],
  "dist:timepilot84": [
   "MiSTer-devel/Arcade-TimePilot84_MISTer",
@@ -2236,6 +2255,9 @@
   "jotego/jtbin",
   "meathax/meatcores"
  ],
+ "jt:jtargus": [
+  "jotego/jtbin"
+ ],
  "jt:jtbiocom": [
   "jotego/jtbin"
  ],
@@ -2278,7 +2300,8 @@
  "jt:jtcps1": [
   "Toryalai1/Arcade_Offset",
   "Usquebagh/MiSTer_misc",
-  "jotego/jtbin"
+  "jotego/jtbin",
+  "rmonic79/rmcores"
  ],
  "jt:jtcps15": [
   "OngoGablogian/MiSTer_Ongo",
@@ -2767,6 +2790,7 @@
  ],
  "meat:argus": [
   "OngoGablogian/MiSTer_Ongo",
+  "jotego/jtbin",
   "meathax/meatcores"
  ],
  "meat:battletoads": [
@@ -3687,6 +3711,9 @@
  "ongo:reaktor_bazset": [
   "bazset/MiSTer_BAZSET"
  ],
+ "ongo:rmburgertime": [
+  "rmonic79/rmcores"
+ ],
  "ongo:rmgalivan": [
   "rmonic79/rmcores"
  ],
@@ -3888,6 +3915,9 @@
  "repo:alpha68k": [
   "furrtek/Arcade-TMNT_MiSTer",
   "va7deo/alpha68k"
+ ],
+ "repo:astroblaster": [
+  "8bitDub/Arcade-AstroBlaster_MiSTer"
  ],
  "repo:atari-g1": [
   "Gm0rk/Arcade-Atari-G1_MiSTer",
@@ -4209,6 +4239,9 @@
   "decoryah/Arcade-MonsterMaulers_MiSTer",
   "robloasd/Arcade-MonsterMaulers_MiSTer"
  ],
+ "repo:monzagp": [
+  "pippazzu/MonzaGP_MiSTer"
+ ],
  "repo:namco_na1_na2": [
   "OngoGablogian/MiSTer_Ongo",
   "kyledlester/Namco_NA1_NA2_MiSTer"
@@ -4236,6 +4269,9 @@
   "OngoGablogian/MiSTer_Ongo",
   "kyledlester/MiSTer_Nostradamus",
   "kyledlester/Nostradamus_Magical_Cat_Adventure_MiSTer"
+ ],
+ "repo:nyny": [
+  "smojeFPGA/Arcade-NYNY_MiSTer"
  ],
  "repo:ohmygod": [
   "decoryah/Arcade-OhMyGod_MiSTer"
@@ -4296,8 +4332,20 @@
   "Usquebagh/MiSTer_misc",
   "spacestate1/Arcade-taitoF3_MiSTer"
  ],
+ "repo:rmburgertime": [
+  "rmonic79/rm-BurgerTime_MiSTer",
+  "rmonic79/rmcores"
+ ],
+ "repo:rmcps1": [
+  "rmonic79/rm-CPS1_MiSTer",
+  "rmonic79/rmcores"
+ ],
  "repo:rmgalivan": [
   "rmonic79/rm-Galivan_MiSTer",
+  "rmonic79/rmcores"
+ ],
+ "repo:rmkanekopandora": [
+  "rmonic79/rm-KanekoPandora_MiSTer",
   "rmonic79/rmcores"
  ],
  "repo:rmpowerspikes": [
@@ -4372,6 +4420,15 @@
  "repo:spaceduel": [
   "Videodr0me/Arcade-SpaceDuel_MiSTer"
  ],
+ "repo:speedupg3d": [
+  "Peixinho/Arcade-Gaelco3D_MiSTer"
+ ],
+ "repo:speedupg3d020": [
+  "Peixinho/Arcade-Gaelco3D_MiSTer"
+ ],
+ "repo:spiders": [
+  "pippazzu/Spiders-MiSTer"
+ ],
  "repo:srd": [
   "Eggsecutioner528/SRD-Super_Real_Darvin"
  ],
@@ -4445,6 +4502,9 @@
  "repo:tmnt": [
   "furrtek/Arcade-TMNT_MiSTer"
  ],
+ "repo:tvsuperflipper": [
+  "pippazzu/TVSuperFlipper-MiSTer"
+ ],
  "repo:twinhawk": [
   "bazset/Twin-Hawk-FPGA"
  ],
@@ -4492,6 +4552,9 @@
  "rodimus:ballyastrocade": [
   "RodimusFVC/Arcade-BallyAstrocade_MiSTer"
  ],
+ "rodimus:ballyastrocade_testbuild": [
+  "RodimusFVC/Arcade-BallyAstrocade_MiSTer"
+ ],
  "rodimus:ballymidwaymcr": [
   "RodimusFVC/Arcade-BallyMidwayMCR_MiSTer"
  ],
@@ -4526,6 +4589,9 @@
   "RodimusFVC/Arcade-Galaga_MiSTer"
  ],
  "rodimus:gameplan": [
+  "RodimusFVC/Arcade-GamePlan_MiSTer"
+ ],
+ "rodimus:gameplan_testbuild": [
   "RodimusFVC/Arcade-GamePlan_MiSTer"
  ],
  "rodimus:gottlieb_testbuild": [
@@ -4593,6 +4659,9 @@
  "rodimus:pacificnovelty": [
   "RodimusFVC/Arcade-PacificNovelty_MiSTer"
  ],
+ "rodimus:pacificnovelty_testbuild": [
+  "RodimusFVC/Arcade-PacificNovelty_MiSTer"
+ ],
  "rodimus:punchout": [
   "RodimusFVC/Arcade-PunchOut_MiSTer"
  ],
@@ -4651,7 +4720,13 @@
  "rodimus:technos6809": [
   "RodimusFVC/Arcade-Technos6809_MiSTer"
  ],
+ "rodimus:technos6809_testbuild": [
+  "RodimusFVC/Arcade-Technos6809_MiSTer"
+ ],
  "rodimus:technos68k": [
+  "RodimusFVC/Arcade-Technos68K_MiSTer"
+ ],
+ "rodimus:technos68k_testbuild": [
   "RodimusFVC/Arcade-Technos68K_MiSTer"
  ],
  "rodimus:tehkanz80": [
@@ -4663,7 +4738,13 @@
  "rodimus:toaplan68k": [
   "RodimusFVC/Arcade-Toaplan68K_MiSTer"
  ],
+ "rodimus:toaplan68k_testbuild": [
+  "RodimusFVC/Arcade-Toaplan68K_MiSTer"
+ ],
  "rodimus:toaplanz80": [
+  "RodimusFVC/Arcade-ToaplanZ80_MiSTer"
+ ],
+ "rodimus:toaplanz80_testbuild": [
   "RodimusFVC/Arcade-ToaplanZ80_MiSTer"
  ],
  "rodimus:universal_testbuild": [
