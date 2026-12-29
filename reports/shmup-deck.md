@@ -1,6 +1,6 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-12-28 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-12-29 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
@@ -30,7 +30,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `airbustr` | Air Buster: Trouble Specialty Raid Unit (World) | 1990 | Shooter / Flying Horizontal (catver) | AirBuster, rmKanekoPandora, TomSVR_djboy |
 | `aliensec` | Alien Sector | 1985 | Shooter / Flying Horizontal (catver) | jtthundr |
 | `alpha1v` | Alpha One (Vision Electronics) | 1988 | Shooter / Flying Horizontal (catver) | Irem1, Irem1_TestBuild (RodimusFVC), IremM52, IremM52_TestBuild (RodimusFVC) |
-| `argus` | Argus | 1986 | Shooter / Flying Vertical (catver) | Argus |
+| `argus` | Argus | 1986 | Shooter / Flying Vertical (catver) | jtargus, Argus |
 | `asylum` | Asylum (prototype) | 1991 | Shooter / Walking (catver) | Leland, Leland |
 | `robokid` | Atomic Robo-kid (World, Type-2) | 1988 | Shooter / Flying Horizontal (catver) | ?, UPLFramebuffer |
 | `bwings` | B-Wings (Japan new Ver.) | 1984 | Shooter / Flying Vertical (catver) | DataEastLiberation |
@@ -93,7 +93,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `mayday` | Mayday (set 1) | 1980 | Shooter / Flying Horizontal (catver) | Defender, Williams_TestBuild (RodimusFVC) |
 | `megaphx` | Mega Phoenix | 1991 | Shooter / Flying Vertical (catver) | ffmegaphx |
 | `meikyuh` | Meikyuu Hunter G (Japan) | 1987 | Shooter / Walking (catver) | DEC8 |
-| `mercs` | Mercs (World 900302) | 1990 | Shooter / Walking (catver) | mercs, jtcps1 |
+| `mercs` | Mercs (World 900302) | 1990 | Shooter / Walking (catver) | mercs, jtcps1, rmCPS1 (rmonic79) |
 | `metlhawk` | Metal Hawk (Rev C) | 1988 | Shooter / Flying (catver) | NamcoS2_MH |
 | `msisaac` | Metal Soldier Isaac II | 1985 | Shooter / Misc. Vertical (catver) | TaitoZ80, TaitoZ80_TestBuild (RodimusFVC) |
 | `mimonkey` | Mighty Monkey | 1982 | Shooter / Flying Horizontal (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
@@ -145,7 +145,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `tazmania` | Tazz-Mania (set 1) | 1982 | Shooter / Walking (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
 | `ghostb` | The Real Ghostbusters (US 2 Players, revision 2) | 1987 | Shooter / Walking (catver) | DEC8 |
 | `thndrbld` | Thunder Blade (upright) (FD1094 317-0056) | 1987 | Shooter / Flying (catver) | SegaXBoard |
-| `tstrike` | Thunder Strike (set 1) | 1991 | Shooter / Flying Horizontal (catver) | ?, Technos6809 |
+| `tstrike` | Thunder Strike (set 1) | 1991 | Shooter / Flying Horizontal (catver) | ?, Technos6809, Technos6809_TestBuild (RodimusFVC) |
 | `thndzone` | Thunder Zone (World, Rev 1) | 1991 | Shooter / Walking (catver) | thndzone |
 | `thunderj` | ThunderJaws (rev 3) | 1990 | Shooter / Misc. Horizontal (catver) | ThunderJaws |
 | `timefgtr` | Time Fighter (Time Pilot conversion on Galaxian hardware) | 198? | Shooter / Flying (catver) | Galaxian, Galaxian_TestBuild (RodimusFVC) |
