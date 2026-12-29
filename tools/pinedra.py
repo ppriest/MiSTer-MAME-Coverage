@@ -70,7 +70,23 @@ INFO = {
     "powerstone2": (2000, ["Console"], "pstone2", None),    # the Dreamcast disc; the NAOMI set's pictures
     "maldita": (2012, ["PC"], None, None),
     "cvspro": (2001, ["Arcade", "Console"], "cvsgd", None),
+    "lumines": (2004, ["Console"], None, None),
+    "lumines2": (2006, ["Console"], None, None),
     "virtuafighter4": (2004, ["Arcade"], "vf4tuned", None),
+    "cursedcastilla": (2016, ["PC"], None, None),
+    "barhop": (2022, ["PC"], None, None),
+    "sunstreak": (2026, ["PC"], None, None),
+    "rrootage": (2003, ["PC"], None, None),
+    "gunroar": (2005, ["PC"], None, None),
+    "noiz2sa": (2002, ["PC"], None, None),
+    "tumiki": (2004, ["PC"], None, None),
+    "parsec47": (2003, ["PC"], None, None),
+    "torustrooper": (2004, ["PC"], None, None),
+    "donutdodo": (2022, ["PC"], None, None),
+    "cashcowdx": (2024, ["PC"], None, None),
+    "mw2": (1995, ["PC"], None, None),
+    "undertale": (2015, ["PC"], None, None),
+    "pvz": (2009, ["PC"], None, None),
     "crazytaxi": (1999, ["Arcade", "Console"], "crzytaxi", ("Sega_-_Dreamcast", "Crazy Taxi (USA)")),
 }
 # names shown instead of the catalogue's
@@ -78,8 +94,8 @@ NAME = {"kofneowave": "King of Fighters: Neowave"}
 PLATFORM = {"mvc2": "NAOMI, Dreamcast", "cvs2": "NAOMI, Dreamcast", "ikaruga": "NAOMI", "underdefeat": "NAOMI",
             "crazytaxi": "NAOMI, Dreamcast", "gigawing2": "NAOMI", "zerogunner2": "NAOMI", "chaosfield": "NAOMI",
             "kofneowave": "Atomiswave", "borderdown": "NAOMI", "virtuatennis2": "NAOMI", "powerstone2": "Dreamcast",
-            "cvspro": "NAOMI, Dreamcast", "virtuafighter4": "NAOMI 2",
-            "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64"}
+            "animalcrossing": "GameCube", "pilotwings64": "Nintendo 64", "cvspro": "NAOMI, Dreamcast",
+            "lumines": "PSP", "lumines2": "PSP", "virtuafighter4": "NAOMI 2"}
 DRIVERS = {"sega/naomi.cpp": "NAOMI", "sega/dc_atomiswave.cpp": "Atomiswave", "sega/segasp.cpp": "System SP"}
 
 
