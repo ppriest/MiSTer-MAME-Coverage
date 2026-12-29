@@ -114,13 +114,13 @@ CORES = {"VR2": "pvr2", "ES2": "es2"}
 
 
 def tomls(clone, rev):
-    """the games of every ports/*/port.toml at a commit: id -> its [[game]] table"""
+    """the games of every ports/*/port.toml at a commit: id -> its [[game]] table, and "folder", the port's"""
     paths = [p for p in git(clone, "ls-tree", "-r", "--name-only", rev, "ports/").splitlines() if re.fullmatch(r"ports/[^/]+/port\.toml", p)]
     out = {}
     for p in paths:
         d = tomllib.loads(git(clone, "show", f"{rev}:{p}"))
         for g in d.get("game", []):
-            out[g.get("id", d["id"])] = g
+            out[g.get("id", d["id"])] = {**g, "folder": p.split("/")[1]}
     return out
 
 
@@ -188,7 +188,7 @@ def main():
         # the others: docs/data/pinedra_images.json (title id -> bucket path), read by the page
         titles.append({"id": i, "name": NAME.get(i, name), "year": year, "types": types, "core": core,
                        "platform": plat, "img": img,
-                       "readme": f"{COLL}/tree/main/ports/{i}"})
+                       "readme": f"{COLL}/tree/main/ports/{info.get(i, {}).get('folder', i)}"})      # Doom II is in ports/doom
 
     mine = {INFO[i][2] for i, _, _ in cat if i in INFO and INFO[i][2]}
     unsupported = []
