@@ -6,15 +6,6 @@
 {
 "date": "2026-11-14",
 "note": "alamone 2026-11-09",
-"cores": 3,
-"sets": 5,
-"pairs": 9,
-"dates_improved": 0,
-"cores_removed": 0
-},
-{
-"date": "2026-11-14",
-"note": "alamone 2026-11-09",
 "cores": 5,
 "sets": 40,
 "pairs": 67,
@@ -459,6 +450,15 @@
 "cores": 25,
 "sets": 23,
 "pairs": 394,
+"dates_improved": 0,
+"cores_removed": 0
+},
+{
+"date": "2026-12-29",
+"note": "alamone 2026-12-28",
+"cores": 0,
+"sets": 1,
+"pairs": 1,
 "dates_improved": 0,
 "cores_removed": 0
 }
@@ -7275,6 +7275,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "dist:cityconnection": {
@@ -12576,6 +12577,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "jt:jtbiocom": {
@@ -23153,6 +23155,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:base": {
@@ -23171,6 +23174,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:battlantis_20261018c": {
@@ -23276,6 +23280,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:cinecolor": {
@@ -23424,6 +23429,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:fes-de25-splash.core": {
@@ -23442,6 +23448,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:fes-fixture": {
@@ -23460,6 +23467,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:fes-splash": {
@@ -23478,6 +23486,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:fifelix": {
@@ -23660,6 +23669,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:jtmissw96": {
@@ -24095,6 +24105,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:nyny": {
@@ -24115,6 +24126,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:outrunners": {
@@ -24173,6 +24185,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:picmatic": {
@@ -24383,6 +24396,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:roundup": {
@@ -24594,6 +24608,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:speedupg3d020": {
@@ -24614,6 +24629,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:spiders": {
@@ -24634,6 +24650,7 @@
 ],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:srd": {
@@ -25011,6 +25028,7 @@
 "mame_drivers": [],
 "note": null,
 "first_recorded": "2026-12-29",
+"aliases": [],
 "last_seen": "2026-12-29"
 },
 "repo:twinhawk": {
