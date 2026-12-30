@@ -21,6 +21,9 @@
  "bazset:bazdiamrun": [
   "bazset/MiSTer_BAZSET"
  ],
+ "bazset:bazset.galspanicii": [
+  "bazset/OpenFPGA_BAZSET"
+ ],
  "bazset:bazset.gp2test": [
   "bazset/OpenFPGA_BAZSET"
  ],
@@ -162,6 +165,9 @@
  ],
  "bazset:ordyne_bazset": [
   "bazset/MiSTer_BAZSET"
+ ],
+ "bazset:pacificnovelty": [
+  "bazset/OpenFPGA_BAZSET"
  ],
  "bazset:packnbangbang": [
   "bazset/MiSTer_BAZSET"
@@ -751,6 +757,9 @@
  "decoryah:atomiswavedv1": [
   "decoryah/Arcade-Atomiswave_MiSTer"
  ],
+ "decoryah:atomiswavehdmi": [
+  "decoryah/Arcade-Atomiswave_MiSTer"
+ ],
  "decoryah:blockhl": [
   "decoryah/Arcade-BlockHole_MiSTer"
  ],
@@ -843,6 +852,9 @@
   "decoryah/Arcade-MysticWarriors_MiSTer"
  ],
  "decoryah:naomidv1": [
+  "decoryah/Arcade-Naomi_MiSTer"
+ ],
+ "decoryah:naomihdmi": [
   "decoryah/Arcade-Naomi_MiSTer"
  ],
  "decoryah:ohmygod": [
