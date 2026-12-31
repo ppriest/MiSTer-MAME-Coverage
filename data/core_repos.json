@@ -321,6 +321,7 @@
  ],
  "coinop:armedf": [
   "Coin-OpCollection/Distribution-MiSTerFPGA",
+  "bazset/OpenFPGA_BAZSET",
   "va7deo/ArmedF",
   "zakk4223/Distribution-MiSTerFPGA"
  ],
@@ -1450,6 +1451,7 @@
   "MiSTer-devel/Arcade-Leland_MiSTer",
   "MiSTer-devel/Distribution_MiSTer",
   "OngoGablogian/MiSTer_Ongo",
+  "bazset/OpenFPGA_BAZSET",
   "meathax/meatcores"
  ],
  "dist:lunarlander": [
@@ -1930,7 +1932,8 @@
  ],
  "dist:terracrestamd": [
   "MiSTer-devel/Arcade-TerraCresta_MiSTer",
-  "MiSTer-devel/Distribution_MiSTer"
+  "MiSTer-devel/Distribution_MiSTer",
+  "bazset/OpenFPGA_BAZSET"
  ],
  "dist:tiamc1": [
   "MiSTer-devel/Arcade-TIAMC1_MiSTer",
@@ -2312,18 +2315,21 @@
  "jt:jtcps1": [
   "Toryalai1/Arcade_Offset",
   "Usquebagh/MiSTer_misc",
+  "fes-system/fes",
   "jotego/jtbin",
   "rmonic79/rmcores"
  ],
  "jt:jtcps15": [
   "OngoGablogian/MiSTer_Ongo",
   "Toryalai1/Arcade_Offset",
+  "fes-system/fes",
   "jotego/jtbin"
  ],
  "jt:jtcps2": [
   "OngoGablogian/MiSTer_Ongo",
   "Toryalai1/Arcade_Offset",
   "Usquebagh/MiSTer_misc",
+  "fes-system/fes",
   "jotego/jtbin"
  ],
  "jt:jtcps3": [
@@ -2472,13 +2478,16 @@
   "jotego/jtbin"
  ],
  "jt:jts16": [
+  "fes-system/fes",
   "jotego/jtbin"
  ],
  "jt:jts16b": [
   "OngoGablogian/MiSTer_Ongo",
+  "fes-system/fes",
   "jotego/jtbin"
  ],
  "jt:jts18": [
+  "fes-system/fes",
   "jotego/jtbin"
  ],
  "jt:jtsarms": [
@@ -3671,6 +3680,9 @@
  "ongo:night_striker_bazset": [
   "bazset/MiSTer_BAZSET"
  ],
+ "ongo:nihon": [
+  "bazset/MiSTer_BAZSET"
+ ],
  "ongo:nintendo8080": [
   "meathax/meatcores"
  ],
@@ -3750,6 +3762,9 @@
  ],
  "ongo:sartwinstick": [
   "meathax/meatcores"
+ ],
+ "ongo:schmeiserrobo": [
+  "bazset/MiSTer_BAZSET"
  ],
  "ongo:sci_bazset": [
   "bazset/MiSTer_BAZSET"

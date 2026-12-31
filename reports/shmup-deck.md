@@ -1,6 +1,6 @@
 # Shmup genre vs shmup-deck
 
-Generated 2026-12-30 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
+Generated 2026-12-31 by `tools/reconcile_shmups.py` from MAME 0289 data and [shmup-deck](https://github.com/shmupfan/shmup-deck)'s `games.json` (318 games).
 
 **Agreement:** 308 of 310 deck titles are Shmup in our data (99.4%).
 
@@ -27,7 +27,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `1943mii` | 1943: The Battle of Midway Mark II (US) | 1987 | Shooter / Flying Vertical (catver) | ?, jt1943, CapcomZ80, CapcomZ80_TestBuild (RodimusFVC) |
 | `dogfgt` | Acrobatic Dog-Fight | 1984 | Shooter / Flying (catver) | ?, Technos6502, Technos6502_TestBuild (RodimusFVC) |
 | `afighter` | Action Fighter (FD1089A 317-0018) | 1986 | Shooter / Misc. Vertical (catver) | ?, jts16, jts16b, SegaSystem16, SegaSystem16_TestBuild (RodimusFVC) |
-| `airbustr` | Air Buster: Trouble Specialty Raid Unit (World) | 1990 | Shooter / Flying Horizontal (catver) | AirBuster, rmKanekoPandora, TomSVR_djboy |
+| `airbustr` | Air Buster: Trouble Specialty Raid Unit (World) | 1990 | Shooter / Flying Horizontal (catver) | ?, AirBuster, rmKanekoPandora, TomSVR_djboy |
 | `aliensec` | Alien Sector | 1985 | Shooter / Flying Horizontal (catver) | jtthundr |
 | `alpha1v` | Alpha One (Vision Electronics) | 1988 | Shooter / Flying Horizontal (catver) | Irem1, Irem1_TestBuild (RodimusFVC), IremM52, IremM52_TestBuild (RodimusFVC) |
 | `argus` | Argus | 1986 | Shooter / Flying Vertical (catver) | jtargus, Argus |
@@ -79,8 +79,8 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `hal21` | HAL21 | 1985 | Shooter / Flying Vertical (catver) | SNKTripleZ80, SNKZ80, SNKZ80_TestBuild (RodimusFVC) |
 | `heatbrl` | Heated Barrel (World version 3) | 1992 | Shooter / Walking (catver) | HeatedBarrel |
 | `hbarrel` | Heavy Barrel (World) | 1987 | Shooter / Walking (catver) | jtninja, HeavyBarrelTwinStick |
-| `hvyunit` | Heavy Unit (World) | 1988 | Shooter / Flying Horizontal (catver) | heavyunit (decoryah), HeavyUnit, rmKanekoPandora |
-| `ikari3` | Ikari III - The Rescue (World version 1, 8-Way Joystick) | 1989 | Shooter / Walking (catver) | SNK68, SNK68MD, IkariIIITwinStick, SNK68 (va7deo) |
+| `hvyunit` | Heavy Unit (World) | 1988 | Shooter / Flying Horizontal (catver) | ?, heavyunit (decoryah), HeavyUnit, rmKanekoPandora |
+| `ikari3` | Ikari III - The Rescue (World version 1, 8-Way Joystick) | 1989 | Shooter / Walking (catver) | ?, SNK68, SNK68MD, IkariIIITwinStick, SNK68 (va7deo) |
 | `ikari` | Ikari Warriors (US JAMMA) | 1986 | Shooter / Walking (catver) | IkariWarriors, SNKTripleZ80, SNKZ80, SNKZ80_TestBuild (RodimusFVC) |
 | `kikikai` | KiKi KaiKai | 1986 | Shooter / Walking (catver) | kikikai, Kikikaikai (alpuy) |
 | `lsasquad` | Land Sea Air Squad / Riku Kai Kuu Saizensen | 1986 | Shooter / Misc. Vertical (catver) | TaitoZ80, TaitoZ80_TestBuild (RodimusFVC) |
@@ -96,15 +96,15 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `mercs` | Mercs (World 900302) | 1990 | Shooter / Walking (catver) | mercs, jtcps1, rmCPS1 (rmonic79) |
 | `metlhawk` | Metal Hawk (Rev C) | 1988 | Shooter / Flying (catver) | NamcoS2_MH |
 | `msisaac` | Metal Soldier Isaac II | 1985 | Shooter / Misc. Vertical (catver) | TaitoZ80, TaitoZ80_TestBuild (RodimusFVC) |
-| `mimonkey` | Mighty Monkey | 1982 | Shooter / Flying Horizontal (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
-| `minefld` | Minefield | 1983 | Shooter / Driving Horizontal (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
+| `mimonkey` | Mighty Monkey | 1982 | Shooter / Flying Horizontal (catver) | ?, Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
+| `minefld` | Minefield | 1983 | Shooter / Driving Horizontal (catver) | ?, Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
 | `missile` | Missile Command (rev 3, A035467-02/04 PCBs) | 1980 | Shooter / Command (catver) | MissileCommand |
 | `misncrft` | Mission Craft (version 2.7) | 2000 | Shooter / Flying Vertical (catver) | Vamphalf |
 | `mrviking` | Mister Viking (315-5041) | 1984 | Shooter / Walking (catver) | ?, SEGASYS1_B23_FULL, SEGASYS1, jtsys1, SegaSystem1-2, SegaSystem1-2_TestBuild (RodimusFVC) |
 | `mpatrol` | Moon Patrol | 1982 | Shooter / Driving Horizontal (catver) | MoonPatrol, Irem1, Irem1_TestBuild (RodimusFVC), IremM52, IremM52_TestBuild (RodimusFVC) |
 | `mshuttle` | Moon Shuttle (US? set 1) | 1981 | Shooter / Flying Horizontal (catver) | Galaxian, Galaxian_TestBuild (RodimusFVC) |
 | `moonwarp` | Moon War (prototype on Frenzy hardware) | 1981 | Shooter / Flying (catver) | Exidy_TestBuild (RodimusFVC) |
-| `moonwar` | Moonwar | 1981 | Shooter / Flying (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
+| `moonwar` | Moonwar | 1981 | Shooter / Flying (catver) | ?, Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
 | `cnightst` | Night Star (DECO Cassette) (US) (set 1) | 1983 | Shooter / Flying Vertical (catver) | DECOCassette |
 | `ncommand` | Ninja Commando | 1992 | Shooter / Walking (catver) | NeoGeo |
 | `ninjemak` | Ninja Emaki (US) | 1986 | Shooter / Misc. Vertical (catver) | jtnnjema, rmGalivan |
@@ -118,8 +118,8 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `rabiolep` | Rabio Lepus (Japan) | 1987 | Shooter / Flying Horizontal (catver) | RabbitPunch (mlc4050) |
 | `rampart` | Rampart (Trackball) | 1990 | Shooter / Command (catver) | Rampart |
 | `redclash` | Red Clash | 1981 | Shooter / Flying Vertical (catver) | Universal_TestBuild (RodimusFVC) |
-| `rescue` | Rescue | 1982 | Shooter / Flying (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
-| `searchar` | SAR - Search And Rescue (World) | 1989 | Shooter / Walking (catver) | SNK68, SNK68MD, SARTwinStick, SNK68 (va7deo) |
+| `rescue` | Rescue | 1982 | Shooter / Flying (catver) | ?, Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
+| `searchar` | SAR - Search And Rescue (World) | 1989 | Shooter / Walking (catver) | ?, SNK68, SNK68MD, SARTwinStick, SNK68 (va7deo) |
 | `sauro` | Sauro (set 1) | 1987 | Shooter / Flying Horizontal (catver) | Sauro, ffsauro, Sauro (shimian5) |
 | `scion` | Scion | 1984 | Shooter / Flying Vertical (catver) | Scion |
 | `scotrsht` | Scooter Shooter | 1985 | Shooter / Flying (catver) | ScooterShooter |
@@ -133,7 +133,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `silvmil` | Silver Millennium | 1995 | Shooter / Flying Vertical (catver) | silvmil (decoryah) |
 | `skyalert` | Sky Alert | 1992 | Shooter / Flying Vertical (catver) | metro, metro (decoryah) |
 | `skyskipr` | Sky Skipper | 1981 | Shooter / Flying (catver) | Popeye, jtpopeye, Nintendo, Nintendo_TestBuild (RodimusFVC) |
-| `amazon` | Soldier Girl Amazon | 1986 | Shooter / Walking (catver) | terracresta, TerraCrestaMD |
+| `amazon` | Soldier Girl Amazon | 1986 | Shooter / Walking (catver) | ?, terracresta, TerraCrestaMD |
 | `ar_sprg` | Space Ranger (Arcadia, V 2.0) | 1987 | Shooter / Flying Horizontal (catver) | arcadiasystems (decoryah) |
 | `stargate` | Stargate | 1981 | Shooter / Flying (catver) | ?, Robotron, Williams_TestBuild (RodimusFVC) |
 | `stinger` | Stinger | 1983 | Shooter / Flying Horizontal (catver) | Stinger |
@@ -142,7 +142,7 @@ Candidates for the deck, or games our map wrongly calls Shmup. Cores are the MiS
 | `superbik` | Superbike | 1983 | Shooter / Driving Horizontal (catver) | BAZSET_CVS, Galaxian, Galaxian_TestBuild (RodimusFVC) |
 | `syvalion` | Syvalion (Japan) | 1988 | Shooter / Flying Horizontal (catver) | Syvalion (diegov-au) |
 | `tacscan` | Tac/Scan | 1982 | Shooter / Flying Vertical (catver) | SegaG80V, SegaG80 (RodimusFVC) |
-| `tazmania` | Tazz-Mania (set 1) | 1982 | Shooter / Walking (catver) | Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
+| `tazmania` | Tazz-Mania (set 1) | 1982 | Shooter / Walking (catver) | ?, Galaxian, Scramble, Galaxian_TestBuild (RodimusFVC) |
 | `ghostb` | The Real Ghostbusters (US 2 Players, revision 2) | 1987 | Shooter / Walking (catver) | DEC8 |
 | `thndrbld` | Thunder Blade (upright) (FD1094 317-0056) | 1987 | Shooter / Flying (catver) | SegaXBoard |
 | `tstrike` | Thunder Strike (set 1) | 1991 | Shooter / Flying Horizontal (catver) | ?, Technos6809, Technos6809_TestBuild (RodimusFVC) |
